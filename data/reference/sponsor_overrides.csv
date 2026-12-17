@@ -1,0 +1,266 @@
+sponsor,company,status,yahoo_symbol,parent_company,parent_yahoo,event_date,confidence,note
+Eli Lilly and Company,Eli Lilly,listed,LLY,,,,high,
+AstraZeneca,AstraZeneca,listed,AZN,,,,high,US: AZN; London: AZN.L
+Hoffmann-La Roche,Roche,listed,ROP.SW,,,,high,Genussschein ROP.SW (Yahoo dropped ROG.SW); US OTC ADR: RHHBY
+"Genentech, Inc.",Genentech,subsidiary,,Roche,ROP.SW,2009-03-26,high,Roche bought out minority (DNA) in 2009; before that Roche held majority
+Merck Sharp & Dohme LLC,Merck & Co.,listed,MRK,,,,high,
+Bristol-Myers Squibb,Bristol-Myers Squibb,listed,BMY,,,,high,
+Pfizer,Pfizer,listed,PFE,,,,high,
+Novartis Pharmaceuticals,Novartis,listed,NOVN.SW,,,,high,US: NVS
+Novartis,Novartis,listed,NOVN.SW,,,,high,US: NVS
+GlaxoSmithKline,GSK,listed,GSK.L,,,,high,US: GSK
+Sanofi,Sanofi,listed,SAN.PA,,,,high,US: SNY
+"Genzyme, a Sanofi Company",Genzyme,acquired,GENZ,Sanofi,SAN.PA,2011-04-04,high,
+Amgen,Amgen,listed,AMGN,,,,high,
+Boehringer Ingelheim,Boehringer Ingelheim,private,,,,,high,family-owned
+Daiichi Sankyo,Daiichi Sankyo,listed,4568.T,,,,high,
+Daiichi Pharmaceuticals,Daiichi Pharmaceutical,subsidiary,,Daiichi Sankyo,4568.T,2005-09-28,verify,merged into Daiichi Sankyo 2005
+Incyte Corporation,Incyte,listed,INCY,,,,high,
+Incyte Biosciences International Sàrl,Incyte,subsidiary,,Incyte,INCY,,high,
+"Janssen Research & Development, LLC",Johnson & Johnson,subsidiary,,Johnson & Johnson,JNJ,,high,
+Johnson & Johnson Enterprise Innovation Inc.,Johnson & Johnson,subsidiary,,Johnson & Johnson,JNJ,,high,
+Regeneron Pharmaceuticals,Regeneron,listed,REGN,,,,high,
+AbbVie,AbbVie,listed,ABBV,,,,high,
+"AbbVie (prior sponsor, Abbott)",AbbVie,listed,ABBV,,,,verify,assets moved from Abbott to AbbVie at the 2013-01-01 spin-off; pre-2013 events were Abbott (ABT) news
+Abbott,Abbott,listed,ABT,,,,high,
+Genmab,Genmab,listed,GMAB.CO,,,,high,US: GMAB
+Bayer,Bayer,listed,BAYN.DE,,,,high,
+Takeda,Takeda,listed,4502.T,,,,high,US: TAK
+"Millennium Pharmaceuticals, Inc.",Millennium,acquired,MLNM,Takeda,4502.T,2008-05-14,high,
+Celgene,Celgene,acquired,CELG,Bristol-Myers Squibb,BMY,2019-11-20,high,
+Celgene Corporation,Celgene,acquired,CELG,Bristol-Myers Squibb,BMY,2019-11-20,high,
+"Astellas Pharma Global Development, Inc.",Astellas,subsidiary,,Astellas,4503.T,,high,
+Astellas Pharma Inc,Astellas,listed,4503.T,,,,high,
+Eisai Inc.,Eisai,subsidiary,,Eisai,4523.T,,high,
+"Merck KGaA, Darmstadt, Germany",Merck KGaA,listed,MRK.DE,,,,high,
+"EMD Serono Research & Development Institute, Inc.",Merck KGaA,subsidiary,,Merck KGaA,MRK.DE,,high,
+EMD Serono,Merck KGaA,subsidiary,,Merck KGaA,MRK.DE,,high,
+Gilead Sciences,Gilead,listed,GILD,,,,high,
+Seagen Inc.,Seagen,acquired,SGEN,Pfizer,PFE,2023-12-14,high,
+"Seagen, a wholly owned subsidiary of Pfizer",Seagen,acquired,SGEN,Pfizer,PFE,2023-12-14,high,
+Cascadian Therapeutics Inc.,Cascadian,acquired,CASC,Seagen,SGEN,2018-03-16,verify,
+Mirati Therapeutics Inc.,Mirati,acquired,MRTX,Bristol-Myers Squibb,BMY,2024-01-23,high,
+"Revolution Medicines, Inc.",Revolution Medicines,listed,RVMD,,,,high,still listed in SEC list Dec 2026
+"EQRx International, Inc.",EQRx,acquired,EQRX,Revolution Medicines,RVMD,2023-11-09,verify,
+"Spectrum Pharmaceuticals, Inc",Spectrum,acquired,SPPI,Assertio,ASRT,2023-07-31,verify,
+"Clovis Oncology, Inc.",Clovis,delisted,CLVS,,,2022-12-12,verify,bankruptcy
+Hutchison Medipharma Limited,HUTCHMED,subsidiary,,HUTCHMED,0013.HK,,high,US: HCM
+Hutchmed,HUTCHMED,listed,0013.HK,,,,high,US: HCM
+"ImmunityBio, Inc.",ImmunityBio,listed,IBRX,,,,high,
+"NantCell, Inc.",NantCell,private,,,,,verify,merged into ImmunityBio 2021
+"Verastem, Inc.",Verastem,listed,VSTM,,,,high,
+Pharmacyclics LLC.,Pharmacyclics,acquired,PCYC,AbbVie,ABBV,2015-05-26,high,
+Pierre Fabre Medicament,Pierre Fabre,private,,,,,high,
+Telik,Telik,delisted,TELK,,,2014-08-06,verify,merged with MabVax
+BioNTech SE,BioNTech,listed,BNTX,,,,high,
+CureVac,CureVac,acquired,CVAC,BioNTech,BNTX,2025-12-01,verify,acquisition by BioNTech; check close date
+CTI BioPharma,CTI BioPharma,acquired,CTIC,Sobi,SOBI.ST,2023-06-26,verify,
+Swedish Orphan Biovitrum,Sobi,listed,SOBI.ST,,,,high,
+"Taiho Oncology, Inc.",Taiho,subsidiary,,Otsuka Holdings,4578.T,,high,
+"Taiho Pharmaceutical Co., Ltd.",Taiho,subsidiary,,Otsuka Holdings,4578.T,,high,
+"Astex Pharmaceuticals, Inc.",Astex,acquired,ASTX,Otsuka Holdings,4578.T,2013-10-11,verify,
+Synta Pharmaceuticals Corp.,Synta,delisted,SNTA,,,2016-07-22,verify,reverse merger with Madrigal (MDGL)
+NovoCure GmbH,Novocure,subsidiary,,Novocure,NVCR,,high,
+NovoCure Ltd.,Novocure,listed,NVCR,,,,high,
+Agennix,Agennix,delisted,,,,,verify,Frankfurt-listed; insolvent 2012
+"Iovance Biotherapeutics, Inc.",Iovance,listed,IOVA,,,,high,
+Peregrine Pharmaceuticals,Peregrine,delisted,PPHM,,,2018-01-01,verify,renamed Avid Bioservices (CDMO)
+OSI Pharmaceuticals,OSI,acquired,OSIP,Astellas,4503.T,2010-06-08,high,
+NewLink Genetics Corporation,NewLink,delisted,NLNK,,,2020-03-18,verify,merged with Lumos Pharma
+MedImmune LLC,MedImmune,subsidiary,,AstraZeneca,AZN,2007-06-18,high,acquired 2007 (MEDI)
+Acerta Pharma BV,Acerta,subsidiary,,AstraZeneca,AZN,,high,
+"Alexion Pharmaceuticals, Inc.",Alexion,acquired,ALXN,AstraZeneca,AZN,2021-07-21,high,
+"Kadmon Corporation, LLC",Kadmon,acquired,KDMN,Sanofi,SAN.PA,2021-11-09,high,
+Summit Therapeutics,Summit,listed,SMMT,,,,high,
+Nuvation Bio Inc.,Nuvation Bio,listed,NUVB,,,,high,
+Transgene,Transgene,listed,TNG.PA,,,,high,
+Hanmi Pharmaceutical Company Limited,Hanmi,listed,128940.KS,,,,high,
+Yuhan Corporation,Yuhan,listed,000100.KS,,,,high,
+Ariad Pharmaceuticals,Ariad,acquired,ARIA,Takeda,4502.T,2017-02-16,high,
+"Tango Therapeutics, Inc.",Tango,listed,TNGX,,,,high,
+Endocyte,Endocyte,acquired,ECYT,Novartis,NOVN.SW,2018-12-21,high,
+Advanced Accelerator Applications,AAA,acquired,AAAP,Novartis,NOVN.SW,2018-01-22,verify,
+Sandoz,Sandoz,listed,SDZ.SW,,,,verify,spun off 2023-10-04; earlier events -> NOVN.SW
+Achieve Life Sciences,Achieve,listed,QUIT,,,,verify,SEC list (Dec 2026) shows ticker QUIT; formerly ACHV
+Immuneering Corporation,Immuneering,listed,IMRX,,,,high,
+"AVEO Pharmaceuticals, Inc.",AVEO,acquired,AVEO,LG Chem,051910.KS,2023-01-19,verify,
+LG Chem,LG Chem,listed,051910.KS,,,,high,
+Syndax Pharmaceuticals,Syndax,listed,SNDX,,,,high,
+Rain Oncology Inc,Rain,delisted,RAIN,,,2024-01-01,verify,acquired by private Pathos AI
+CStone Pharmaceuticals,CStone,listed,2616.HK,,,,high,
+OSE Immunotherapeutics,OSE,listed,OSE.PA,,,,high,
+Exelixis,Exelixis,listed,EXEL,,,,high,
+"Ono Pharmaceutical Co., Ltd.",Ono,listed,4528.T,,,,high,
+"ArQule, Inc., a subsidiary of Merck Sharp & Dohme LLC, a subsidiary of Merck & Co., Inc. (Rahway, NJ USA)",ArQule,acquired,ARQL,Merck & Co.,MRK,2020-01-16,high,
+"VelosBio Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",VelosBio,subsidiary,,Merck & Co.,MRK,2020-12-01,high,private before acquisition
+"Puma Biotechnology, Inc.",Puma,listed,PBYI,,,,high,
+GTx,GTx,delisted,GTXI,,,2019-06-07,verify,reverse merger with Oncternal
+"Infinity Pharmaceuticals, Inc.",Infinity,delisted,INFI,,,2023-09-29,verify,bankruptcy
+BicycleTx Limited,Bicycle Therapeutics,subsidiary,,Bicycle Therapeutics,BCYC,,high,
+BerGenBio ASA,BerGenBio,listed,BGBIO.OL,,,,verify,
+Human Genome Sciences Inc.,Human Genome Sciences,acquired,HGSI,GSK,GSK.L,2012-08-03,high,
+"Tesaro, Inc.",Tesaro,acquired,TSRO,GSK,GSK.L,2019-01-22,high,
+Sierra Oncology LLC - a GSK company,Sierra Oncology,acquired,SRRA,GSK,GSK.L,2022-07-01,verify,
+"RAPT Therapeutics, Inc., a member of the GSK plc group of companies",RAPT,acquired,RAPT,GSK,GSK.L,2026-03-03,high,GSK closed acquisition 2026-03-03
+"BioAtla, Inc.",BioAtla,listed,BCAB,,,,high,
+"NKGen Biotech, Inc.",NKGen,listed,NKGN,,,,verify,not in SEC list Dec 2026: likely delisted/acquired/renamed
+CytomX Therapeutics,CytomX,listed,CTMX,,,,high,
+"Mural Oncology, Inc",Mural,listed,MURA,,,,verify,not in SEC list Dec 2026: likely delisted/acquired/renamed
+"Kyowa Kirin Co., Ltd.",Kyowa Kirin,listed,4151.T,,,,high,
+"Kyowa Kirin Korea Co., Ltd.",Kyowa Kirin,subsidiary,,Kyowa Kirin,4151.T,,high,
+"NGM Biopharmaceuticals, Inc",NGM,delisted,NGM,,,2024-05-01,verify,taken private
+"Calithera Biosciences, Inc",Calithera,delisted,CALA,,,2023-01-01,verify,dissolved
+"Sumitomo Pharma Co., Ltd.",Sumitomo Pharma,listed,4506.T,,,,high,
+"Sumitomo Pharma America, Inc.",Sumitomo Pharma,subsidiary,,Sumitomo Pharma,4506.T,,high,
+Philogen S.p.A.,Philogen,listed,PHIL.MI,,,,high,
+"Arcus Biosciences, Inc.",Arcus,listed,RCUS,,,,high,
+BeyondSpring Pharmaceuticals Inc.,BeyondSpring,listed,BYSI,,,,high,
+Achilles Therapeutics UK Limited,Achilles,delisted,ACHL,,,,verify,wound down 2025
+"Samsung Bioepis Co., Ltd.",Samsung Bioepis,subsidiary,,Samsung Biologics,207940.KS,,verify,
+Nektar Therapeutics,Nektar,listed,NKTR,,,,high,
+SciClone Pharmaceuticals,SciClone,delisted,SCLN,,,2017-10-01,verify,taken private
+SciClone Pharmaceuticals International (Cayman) Development Limited,SciClone,delisted,SCLN,,,2017-10-01,verify,taken private
+"Bridge Biotherapeutics, Inc.",Bridge Bio (KR),listed,288330.KQ,,,,verify,
+"Genprex, Inc.",Genprex,listed,GNPX,,,,high,
+"NextCure, Inc.",NextCure,listed,NXTC,,,,high,
+"ArriVent BioPharma, Inc.",ArriVent,listed,AVBP,,,,high,
+"Gritstone bio, Inc.",Gritstone,delisted,GRTS,,,2024-10-10,verify,bankruptcy
+MacroGenics,MacroGenics,listed,MGNX,,,,high,
+Bio-Thera Solutions,Bio-Thera,listed,688177.SS,,,,verify,
+"3D Medicines (Sichuan) Co., Ltd.",3D Medicines,listed,1244.HK,,,,verify,
+Chong Kun Dang Pharmaceutical,Chong Kun Dang,listed,185750.KS,,,,high,
+Symphogen A/S,Symphogen,private,,,,,high,acquired by Servier (private)
+Servier Bio-Innovation LLC,Servier,private,,,,,high,
+IO Biotech,IO Biotech,listed,IOBT,,,,verify,not in SEC list Dec 2026: likely delisted/acquired/renamed
+Cantargia AB,Cantargia,listed,CANTA.ST,,,,high,
+"Turning Point Therapeutics, Inc.",Turning Point,acquired,TPTX,Bristol-Myers Squibb,BMY,2022-08-17,high,
+Tularik,Tularik,acquired,TLRK,Amgen,AMGN,2004-08-13,high,
+"Suzhou Zelgen Biopharmaceuticals Co.,Ltd",Zelgen,listed,688266.SS,,,,high,
+"Cyclacel Pharmaceuticals, Inc.",Cyclacel,listed,CYCC,,,,verify,not in SEC list Dec 2026: likely delisted/acquired/renamed
+Immutep S.A.S.,Immutep,subsidiary,,Immutep,IMM.AX,,high,US: IMMP
+Maia Biotechnology,MAIA,listed,MAIA,,,,high,
+TCR2 Therapeutics,TCR2,acquired,TCRR,Adaptimmune,ADAP,2023-06-01,verify,
+"G1 Therapeutics, Inc.",G1,delisted,GTHX,,,2024-09-19,verify,acquired by private Pharmacosmos
+"CASI pharmaceuticals, Inc.",CASI,listed,CASIF,,,,verify,now OTC CASIF; formerly Nasdaq CASI
+BIND Therapeutics,BIND,delisted,BIND,,,2016-07-01,verify,bankruptcy
+Celltrion,Celltrion,listed,068270.KS,,,,high,
+QLT Inc.,QLT,delisted,QLTI,,,2016-11-29,verify,merged into Novelion
+"Candel Therapeutics, Inc.",Candel,listed,CADL,,,,high,
+Jazz Pharmaceuticals,Jazz,listed,JAZZ,,,,high,
+"MedPacto, Inc.",MedPacto,listed,235980.KQ,,,,verify,
+"Ionis Pharmaceuticals, Inc.",Ionis,listed,IONS,,,,high,
+Agenus Inc.,Agenus,listed,AGEN,,,,high,
+Arvinas Inc.,Arvinas,listed,ARVN,,,,high,
+Wyeth is now a wholly owned subsidiary of Pfizer,Wyeth,acquired,WYE,Pfizer,PFE,2009-10-15,high,
+"Array Biopharma, now a wholly owned subsidiary of Pfizer",Array,acquired,ARRY,Pfizer,PFE,2019-07-30,high,
+YM BioSciences,YM BioSciences,acquired,YMI,Gilead,GILD,2013-02-08,verify,
+"Exscientia AI Ltd., a wholly owned subsidiary of Recursion Pharmaceuticals, Inc.",Exscientia,acquired,EXAI,Recursion,RXRX,2024-11-20,verify,
+"ModeX Therapeutics, An OPKO Health Company",ModeX,subsidiary,,OPKO Health,OPK,,high,
+Allergan,Allergan,acquired,AGN,AbbVie,ABBV,2020-05-08,high,
+Mylan Pharmaceuticals Inc,Mylan,acquired,MYL,Viatris,VTRS,2020-11-16,high,
+"Ambrx, Inc.",Ambrx,acquired,AMAM,Johnson & Johnson,JNJ,2024-03-07,verify,
+"Jounce Therapeutics, Inc.",Jounce,delisted,JNCE,,,2023-05-01,verify,acquired by Concentra (private)
+UCB Pharma,UCB,listed,UCB.BR,,,,high,
+Shionogi,Shionogi,listed,4507.T,,,,high,
+"SK Chemicals Co., Ltd.",SK Chemicals,listed,285130.KS,,,,verify,
+"SK Life Science, Inc.",SK Biopharmaceuticals,subsidiary,,SK Biopharmaceuticals,326030.KS,,verify,
+"Orion Corporation, Orion Pharma",Orion,listed,ORNBV.HE,,,,high,
+CSL Behring,CSL,subsidiary,,CSL,CSL.AX,,high,
+PharmaMar,PharmaMar,listed,PHM.MC,,,,high,
+Innate Pharma,Innate Pharma,listed,IPH.PA,,,,high,US: IPHA
+"Fujifilm Pharmaceuticals U.S.A., Inc.",Fujifilm,subsidiary,,Fujifilm Holdings,4901.T,,high,
+Siemens Molecular Imaging,Siemens Healthineers,subsidiary,,Siemens Healthineers,SHL.DE,,verify,
+Telix Pharmaceuticals (Innovations) Pty Ltd,Telix,subsidiary,,Telix,TLX.AX,,high,
+"Radiopharm Theranostics, Ltd",Radiopharm,listed,RAD.AX,,,,verify,
+Nykode Therapeutics ASA,Nykode,listed,NYKD.OL,,,,verify,
+Ultimovacs ASA,Ultimovacs,listed,ULTI.OL,,,,verify,
+BioInvent International AB,BioInvent,listed,BINV.ST,,,,high,
+Formycon AG,Formycon,listed,FYB.DE,,,,high,
+Cipla BioTec Pvt. Ltd.,Cipla,subsidiary,,Cipla,CIPLA.NS,,verify,
+"OBI Pharma, Inc",OBI Pharma,listed,4174.TWO,,,,verify,
+PhytoHealth Corporation,PhytoHealth,listed,4108.TW,,,,verify,
+Prestige Biopharma Limited,Prestige Biopharma,listed,950210.KS,,,,verify,
+Eutilex,Eutilex,listed,263050.KQ,,,,verify,
+"CrystalGenomics, Inc.",CrystalGenomics,listed,083790.KQ,,,,verify,
+"Kael-GemVax Co., Ltd.",GemVax,listed,082270.KQ,,,,verify,
+"Jiangsu HengRui Medicine Co., Ltd.",Hengrui,listed,600276.SS,,,,high,also HK: 1276.HK (2025)
+"Shanghai Hengrui Pharmaceutical Co., Ltd.",Hengrui,subsidiary,,Hengrui,600276.SS,,high,
+"Suzhou Suncadia Biopharmaceuticals Co., Ltd.",Hengrui,subsidiary,,Hengrui,600276.SS,,high,
+"Shandong Suncadia Medicine Co., Ltd.",Hengrui,subsidiary,,Hengrui,600276.SS,,high,
+"Shanghai Shengdi Pharmaceutical Co., Ltd",Hengrui,subsidiary,,Hengrui,600276.SS,,verify,
+"Betta Pharmaceuticals Co., Ltd.",Betta,listed,300558.SZ,,,,high,
+"Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",Sino Biopharmaceutical,subsidiary,,Sino Biopharmaceutical,1177.HK,,high,
+"Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",Sino Biopharmaceutical,subsidiary,,Sino Biopharmaceutical,1177.HK,,high,
+"Chia Tai Tianqing Pharmaceutical Group Nanjing Shunxin Pharmaceutical Co., Ltd.",Sino Biopharmaceutical,subsidiary,,Sino Biopharmaceutical,1177.HK,,high,
+"Jiangsu Chia Tai Fenghai Pharmaceutical Co., Ltd.",Sino Biopharmaceutical,subsidiary,,Sino Biopharmaceutical,1177.HK,,verify,
+"Sichuan Baili Pharmaceutical Co., Ltd.",Biokin (Baili),subsidiary,,Sichuan Biokin,688506.SS,,verify,
+Akeso,Akeso,listed,9926.HK,,,,high,
+Shanghai Henlius Biotech,Henlius,listed,2696.HK,,,,verify,privatization by Fosun proposed 2024 (voted down)
+"Qilu Pharmaceutical Co., Ltd.",Qilu,private,,,,,high,
+"Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",Kelun-Biotech,listed,6990.HK,,,,high,IPO 2023-07-11; parent Kelun 002422.SZ
+"Jiangsu Hansoh Pharmaceutical Co., Ltd.",Hansoh,subsidiary,,Hansoh,3692.HK,,high,
+Hansoh BioMedical R&D Company,Hansoh,subsidiary,,Hansoh,3692.HK,,high,
+BeiGene,BeOne Medicines,listed,ONC,,,,high,former ticker BGNE (renamed 2025); HK 6160.HK
+BeOne Medicines,BeOne Medicines,listed,ONC,,,,high,
+Shanghai JMT-Bio Inc.,CSPC,subsidiary,,CSPC Pharmaceutical,1093.HK,,high,
+"CSPC Megalith Biopharmaceutical Co.,Ltd.",CSPC,subsidiary,,CSPC Pharmaceutical,1093.HK,,high,
+"CSPC ZhongQi Pharmaceutical Technology Co., Ltd.",CSPC,subsidiary,,CSPC Pharmaceutical,1093.HK,,high,
+"Allist Pharmaceuticals, Inc.",Allist,listed,688578.SS,,,,high,
+Innovent Biologics (Suzhou) Co. Ltd.,Innovent,subsidiary,,Innovent,1801.HK,,high,
+Dizal Pharmaceuticals,Dizal,listed,688192.SS,,,,high,
+"Dizal (Jiangsu) Pharmaceutical Co., Ltd.",Dizal,subsidiary,,Dizal,688192.SS,,high,
+"Jiangsu Alphamab Biopharmaceuticals Co., Ltd",Alphamab,subsidiary,,Alphamab Oncology,9966.HK,,high,
+"RemeGen Co., Ltd.",RemeGen,listed,9995.HK,,,,high,
+Sinocelltech Ltd.,Sinocelltech,listed,688520.SS,,,,high,
+"Abbisko Therapeutics Co, Ltd",Abbisko,listed,2256.HK,,,,high,
+"Jiangsu Aosaikang Pharmaceutical Co., Ltd.",Aosaikang,listed,002755.SZ,,,,verify,
+"Changchun GeneScience Pharmaceutical Co., Ltd.",GeneScience,subsidiary,,Changchun High-Tech,000661.SZ,,verify,
+"Chipscreen Biosciences, Ltd.",Chipscreen,listed,688321.SS,,,,high,
+"Shenyang Sunshine Pharmaceutical Co., LTD.",3SBio,subsidiary,,3SBio,1530.HK,,high,
+Shanghai Fosun Pharmaceutical Industrial Development Co. Ltd.,Fosun Pharma,subsidiary,,Fosun Pharma,600196.SS,,high,
+"Jacobio Pharmaceuticals Co., Ltd.",Jacobio,listed,1167.HK,,,,high,
+"Shandong Simcere-Medgenn Bio-pharmaceutical Co., Ltd",Simcere,subsidiary,,Simcere,2096.HK,,verify,
+"Genor Biopharma Co., Ltd.",Genor,listed,6998.HK,,,,verify,
+"Tasly Pharmaceuticals, Inc.",Tasly,subsidiary,,Tasly,600535.SS,,verify,
+"Tasly Biopharmaceuticals Co., Ltd.",Tasly,subsidiary,,Tasly,600535.SS,,verify,
+"Jiangsu Wuzhong Pharmaceutical Group Co., Ltd.",Wuzhong,subsidiary,,Jiangsu Wuzhong,600200.SS,,verify,
+"BOE Technology Group Co., Ltd.",BOE,listed,000725.SZ,,,,high,
+"Xiamen Amoytop Biotech Co., Ltd.",Amoytop,listed,688278.SS,,,,verify,
+Salubris Biotherapeutics Inc,Salubris,subsidiary,,Salubris,002294.SZ,,verify,
+"Mabwell (Shanghai) Bioscience Co., Ltd.",Mabwell,listed,688062.SS,,,,verify,
+Luye Pharma Group Ltd.,Luye,listed,2186.HK,,,,verify,
+"Lepu Biopharma Co., Ltd.",Lepu Biopharma,listed,2157.HK,,,,verify,
+"Gan and Lee Pharmaceuticals, USA",Gan & Lee,subsidiary,,Gan & Lee,603087.SS,,verify,
+I-Mab Biopharma US Limited,I-Mab,subsidiary,,I-Mab,IMAB,,verify,not in SEC list Dec 2026: likely delisted/acquired/renamed
+Apollomics Inc.,Apollomics,listed,APLM,,,,verify,
+"Hanlim Pharm. Co., Ltd.",Hanlim,private,,,,,verify,
+R-Pharm,R-Pharm,private,,,,,high,
+Biocad,Biocad,private,,,,,high,
+"Helsinn Therapeutics (U.S.), Inc",Helsinn,private,,,,,high,
+Helsinn Healthcare SA,Helsinn,private,,,,,high,
+mAbxience Research S.L.,mAbxience,private,,,,,high,
+Laboratorio Elea Phoenix S.A.,Elea,private,,,,,high,
+Cadila Pharnmaceuticals,Cadila Pharmaceuticals,private,,,,,verify,not Zydus Lifesciences
+Oncolytics Biotech,Oncolytics,listed,ONCY,,,,high,
+Celldex Therapeutics,Celldex,listed,CLDX,,,,high,
+Karyopharm Therapeutics Inc,Karyopharm,listed,KPTIQ,,,,verify,SEC list shows OTC KPTIQ (likely bankruptcy); formerly KPTI
+"Krystal Biotech, Inc.",Krystal,listed,KRYS,,,,high,
+"Replimune, Inc.",Replimune,listed,REPL,,,,high,
+"Sutro Biopharma, Inc.",Sutro,listed,STRO,,,,high,
+Mersana Therapeutics,Mersana,acquired,MRSN,Day One,DAWN,2026-01-15,verify,acquired by Day One Jan 2026 (exact date to check); Day One then delisted 2026-04-23
+Nuvalent Inc.,Nuvalent,acquired,NUVL,GSK,GSK.L,2026-07-15,high,GSK closed acquisition 2026-07-15
+"Day One Biopharmaceuticals, Inc.",Day One,delisted,DAWN,,,2026-04-23,high,acquired by Servier (private) 2026-04-23
+"Black Diamond Therapeutics, Inc.",Black Diamond,listed,BDTX,,,,high,
+Cullinan Therapeutics Inc.,Cullinan,listed,CGEM,,,,high,
+Prelude Therapeutics Incorporated,Prelude,listed,PRLD,,,,high,
+"Monte Rosa Therapeutics, Inc",Monte Rosa,listed,GLUE,,,,high,
+"Xencor, Inc.",Xencor,listed,XNCR,,,,high,
+Geron Corporation,Geron,listed,GERN,,,,high,
+Accuray Incorporated,Accuray,listed,ARAY,,,,high,
+"Angiodynamics, Inc.",AngioDynamics,listed,ANGO,,,,high,
+Merus B.V.,Merus,acquired,MRUS,Genmab,GMAB.CO,2025-12-12,high,Genmab closed tender offer 2025-12-12
+iTeos Therapeutics,iTeos,listed,ITOS,,,,verify,wind-down/acquisition 2025; check; not in SEC list Dec 2026: likely delisted/acquired/renamed
+Elevation Oncology,Elevation Oncology,listed,ELEV,,,,verify,acquired 2025; check; not in SEC list Dec 2026: likely delisted/acquired/renamed
+"Checkpoint Therapeutics, Inc.",Checkpoint,acquired,CKPT,Sun Pharma,SUNPHARMA.NS,2025-05-30,verify,
+Galecto Biotech AB,Galecto,listed,GLTO,,,,verify,not in SEC list Dec 2026: likely delisted/acquired/renamed
+Ascendis Pharma Oncology Division A/S,Ascendis,subsidiary,,Ascendis Pharma,ASND,,high,

@@ -1,0 +1,586 @@
+sponsor,company_id,method,confidence
+Eli Lilly and Company,eli-lilly,manual,high
+AstraZeneca,astrazeneca,manual,high
+Hoffmann-La Roche,roche,manual,high
+Merck Sharp & Dohme LLC,merck-co,manual,high
+Bristol-Myers Squibb,bristol-myers-squibb,manual,high
+Pfizer,pfizer,manual,high
+Novartis Pharmaceuticals,novartis,manual,high
+GlaxoSmithKline,gsk,manual,high
+"Betta Pharmaceuticals Co., Ltd.",betta,manual,high
+Sanofi,sanofi,manual,high
+"Jiangsu HengRui Medicine Co., Ltd.",hengrui,manual,high
+Amgen,amgen,manual,high
+Boehringer Ingelheim,boehringer-ingelheim,manual,high
+"Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",sino-biopharmaceutical,manual,high
+"Genentech, Inc.",genentech,manual,high
+Daiichi Sankyo,daiichi-sankyo,manual,high
+"Sichuan Baili Pharmaceutical Co., Ltd.",biokin-baili,manual,verify
+Incyte Corporation,incyte,manual,high
+Akeso,akeso,manual,high
+"Janssen Research & Development, LLC",johnson-johnson,manual,high
+Shanghai Henlius Biotech,henlius,manual,verify
+Regeneron Pharmaceuticals,regeneron,manual,high
+AbbVie,abbvie,manual,high
+"Suzhou Suncadia Biopharmaceuticals Co., Ltd.",hengrui,manual,high
+Genmab,genmab,manual,high
+Bayer,bayer,manual,high
+"Qilu Pharmaceutical Co., Ltd.",qilu,manual,high
+"Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",kelun-biotech,manual,high
+"Jiangsu Hansoh Pharmaceutical Co., Ltd.",hansoh,manual,high
+BeiGene,beone-medicines,manual,high
+"Genzyme, a Sanofi Company",genzyme,manual,high
+"EMD Serono Research & Development Institute, Inc.",merck-kgaa,manual,high
+Shanghai JMT-Bio Inc.,cspc,manual,high
+"Allist Pharmaceuticals, Inc.",allist,manual,high
+Takeda,takeda,manual,high
+Celgene,celgene,manual,high
+"Astellas Pharma Global Development, Inc.",astellas,manual,high
+Innovent Biologics (Suzhou) Co. Ltd.,innovent,manual,high
+Mirati Therapeutics Inc.,mirati,manual,high
+Eisai Inc.,eisai,manual,high
+"Merck KGaA, Darmstadt, Germany",merck-kgaa,manual,high
+Dizal Pharmaceuticals,dizal,manual,high
+Gilead Sciences,gilead,manual,high
+"Revolution Medicines, Inc.",revolution-medicines,manual,high
+"Spectrum Pharmaceuticals, Inc",spectrum,manual,verify
+"Jiangsu Alphamab Biopharmaceuticals Co., Ltd",alphamab,manual,high
+Astellas Pharma Inc,astellas,manual,high
+"Millennium Pharmaceuticals, Inc.",millennium,manual,high
+"Clovis Oncology, Inc.",clovis,manual,verify
+Hutchison Medipharma Limited,hutchmed,manual,high
+"Avistone Biotechnology Co., Ltd.",avistone-biotechnology-co-ltd,unmatched,
+"ImmunityBio, Inc.",immunitybio,manual,high
+"AbbVie (prior sponsor, Abbott)",abbvie,manual,verify
+"Verastem, Inc.",verastem,manual,high
+"RemeGen Co., Ltd.",remegen,manual,high
+Seagen Inc.,seagen,manual,high
+Pharmacyclics LLC.,pharmacyclics,manual,high
+Pierre Fabre Medicament,pierre-fabre,manual,high
+Telik,telik,manual,verify
+BioNTech SE,biontech,manual,high
+CTI BioPharma,cti-biopharma,manual,verify
+"Taiho Oncology, Inc.",taiho,manual,high
+"CSPC Megalith Biopharmaceutical Co.,Ltd.",cspc,manual,high
+Genfleet Therapeutics (Shanghai) Inc.,genfleet-therapeutics-shanghai-inc,unmatched,
+Synta Pharmaceuticals Corp.,synta,manual,verify
+Sinocelltech Ltd.,sinocelltech,manual,high
+"TYK Medicines, Inc",tyk-medicines-inc,unmatched,
+NovoCure GmbH,novocure,manual,high
+Agennix,agennix,manual,verify
+"Seagen, a wholly owned subsidiary of Pfizer",seagen,manual,high
+"Iovance Biotherapeutics, Inc.",iovance,manual,high
+Peregrine Pharmaceuticals,peregrine,manual,verify
+OSI Pharmaceuticals,osi,manual,high
+NewLink Genetics Corporation,newlink,manual,verify
+MedImmune LLC,medimmune,manual,high
+Incyte Biosciences International Sàrl,incyte,manual,high
+"Helsinn Therapeutics (U.S.), Inc",helsinn,manual,high
+"CSPC ZhongQi Pharmaceutical Technology Co., Ltd.",cspc,manual,high
+"Wayshine Biopharm, Inc.",wayshine-biopharm-inc,unmatched,
+"Kadmon Corporation, LLC",kadmon,manual,high
+Summit Therapeutics,summit,manual,high
+DualityBio Inc.,dualitybio-inc,unmatched,
+Nuvation Bio Inc.,nuvation-bio,manual,high
+Transgene,transgene,manual,high
+"Abbisko Therapeutics Co, Ltd",abbisko,manual,high
+Hanmi Pharmaceutical Company Limited,hanmi,manual,high
+Yuhan Corporation,yuhan,manual,high
+Beijing Pearl Biotechnology Limited Liability Company,beijing-pearl-biotechnology-limited-liability-company,unmatched,
+Ariad Pharmaceuticals,ariad,manual,high
+Hansoh BioMedical R&D Company,hansoh,manual,high
+"Tango Therapeutics, Inc.",tango,manual,high
+"Jiangsu Aosaikang Pharmaceutical Co., Ltd.",aosaikang,manual,verify
+"MediLink Therapeutics (Suzhou) Co., Ltd.",medilink-therapeutics-suzhou-co-ltd,unmatched_fuzzy_hint,
+"Suzhou Junjing BioSciences Co., Ltd.",suzhou-junjing-biosciences-co-ltd,unmatched,
+Biocad,biocad,manual,high
+Endocyte,endocyte,manual,high
+A2 Biotherapeutics Inc.,a2-biotherapeutics-inc,unmatched_fuzzy_hint,
+EMD Serono,merck-kgaa,manual,high
+"Suzhou Puhe Pharmaceutical Technology Co., LTD",suzhou-puhe-pharmaceutical-technology-co-ltd,unmatched,
+Achieve Life Sciences,achieve,manual,verify
+"CellSight Technologies, Inc.",cellsight-technologies-inc,unmatched_fuzzy_hint,
+Immuneering Corporation,immuneering,manual,high
+Beta Pharma Shanghai,beta-pharma-shanghai,unmatched,
+"AVEO Pharmaceuticals, Inc.",aveo,manual,verify
+Syndax Pharmaceuticals,syndax,manual,high
+"Changchun GeneScience Pharmaceutical Co., Ltd.",genescience,manual,verify
+"Xcovery Holdings, Inc.",xcovery-holdings-inc,unmatched,
+Rain Oncology Inc,rain,manual,verify
+"Astex Pharmaceuticals, Inc.",astex,manual,verify
+CStone Pharmaceuticals,cstone,manual,high
+OSE Immunotherapeutics,ose,manual,high
+Exelixis,exelixis,manual,high
+"Hangzhou ACEA Pharmaceutical Research Co., Ltd.",hangzhou-acea-pharmaceutical-research-co-ltd,unmatched,
+"Nanjing Sanhome Pharmaceutical, Co., Ltd.",nanjing-sanhome-pharmaceutical-co-ltd,unmatched,
+"Chipscreen Biosciences, Ltd.",chipscreen,manual,high
+"Ono Pharmaceutical Co., Ltd.",ono,manual,high
+"ArQule, Inc., a subsidiary of Merck Sharp & Dohme LLC, a subsidiary of Merck & Co., Inc. (Rahway, NJ USA)",arqule,manual,high
+Point Therapeutics,point-therapeutics,unmatched_fuzzy_hint,
+"Shenyang Sunshine Pharmaceutical Co., LTD.",3sbio,manual,high
+"Beijing Biostar Pharmaceuticals Co., Ltd.",beijing-biostar-pharmaceuticals-co-ltd,unmatched,
+"Xuanzhu Biopharmaceutical Co., Ltd.",xuanzhu-biopharmaceutical-co-ltd,unmatched,
+GV20 Therapeutics,gv20-therapeutics,unmatched,
+"Criterium, Inc.",criterium-inc,unmatched,
+Heat Biologics,heat-biologics,unmatched,
+Abbott,abbott,manual,high
+"Puma Biotechnology, Inc.",puma,manual,high
+GTx,gtx,manual,verify
+"TJ Biopharma Co., Ltd.",tj-biopharma-co-ltd,unmatched_fuzzy_hint,
+"Infinity Pharmaceuticals, Inc.",infinity,manual,verify
+"Shanghai Hengrui Pharmaceutical Co., Ltd.",hengrui,manual,high
+BicycleTx Limited,bicycle-therapeutics,manual,high
+"Guangzhou JOYO Pharma Co., Ltd",guangzhou-joyo-pharma-co-ltd,unmatched,
+Shanghai Fosun Pharmaceutical Industrial Development Co. Ltd.,fosun-pharma,manual,high
+"Jacobio Pharmaceuticals Co., Ltd.",jacobio,manual,high
+"Haihe Biopharma Co., Ltd.",haihe-biopharma-co-ltd,unmatched,
+BerGenBio ASA,bergenbio,manual,verify
+Human Genome Sciences Inc.,human-genome-sciences,manual,high
+"BioAtla, Inc.",bioatla,manual,high
+"NKGen Biotech, Inc.",nkgen,manual,verify
+"Advaxis, Inc.",advaxis-inc,unmatched,
+CytomX Therapeutics,cytomx,manual,high
+NovoCure Ltd.,novocure,manual,high
+Laboratorio Elea Phoenix S.A.,elea,manual,high
+R-Pharm,r-pharm,manual,high
+NeoImmuneTech,neoimmunetech,unmatched,
+"Mural Oncology, Inc",mural,manual,verify
+Celgene Corporation,celgene,manual,high
+Beijing Biotech,beijing-biotech,unmatched,
+"Adherex Technologies, Inc.",adherex-technologies-inc,unmatched,
+"OncoResponse, Inc.",oncoresponse-inc,unmatched,
+"Proacta, Incorporated",proacta-incorporated,unmatched,
+"Henan Genuine Biotech Co., Ltd.",henan-genuine-biotech-co-ltd,unmatched,
+"Kyowa Kirin Co., Ltd.",kyowa-kirin,manual,high
+"NGM Biopharmaceuticals, Inc",ngm,manual,verify
+Silverback Therapeutics,silverback-therapeutics,unmatched,
+Alentis Therapeutics AG,alentis-therapeutics-ag,unmatched,
+"Calithera Biosciences, Inc",calithera,manual,verify
+NovaRx Corporation,novarx-corporation,unmatched,
+"Sumitomo Pharma Co., Ltd.",sumitomo-pharma,manual,high
+Philogen S.p.A.,philogen,manual,high
+"Arcus Biosciences, Inc.",arcus,manual,high
+Multitude Therapeutics Inc.,multitude-therapeutics-inc,unmatched,
+BeyondSpring Pharmaceuticals Inc.,beyondspring,manual,high
+Achilles Therapeutics UK Limited,achilles,manual,verify
+Eikon Therapeutics,eikon-therapeutics-inc,sec_exact,medium
+Novacea,novacea,unmatched,
+"Samsung Bioepis Co., Ltd.",samsung-bioepis,manual,verify
+Nektar Therapeutics,nektar,manual,high
+SciClone Pharmaceuticals,sciclone,manual,verify
+"Bridge Biotherapeutics, Inc.",bridge-bio-kr,manual,verify
+"InventisBio Co., Ltd",inventisbio-co-ltd,unmatched,
+"Genprex, Inc.",genprex,manual,high
+"NextCure, Inc.",nextcure,manual,high
+Dragonfly Therapeutics,dragonfly-therapeutics,unmatched,
+"Iambic Therapeutics, Inc",iambic-therapeutics-inc,sec_exact,medium
+"ArriVent BioPharma, Inc.",arrivent,manual,high
+"Shenzhen TargetRx Co., Ltd.",shenzhen-targetrx-co-ltd,unmatched,
+"Gritstone bio, Inc.",gritstone,manual,verify
+MacroGenics,macrogenics,manual,high
+CatalYm GmbH,catalym-gmbh,unmatched,
+"Shanghai Gopherwood Biotech Co., Ltd.",shanghai-gopherwood-biotech-co-ltd,unmatched,
+RedCloud Bio,redcloud-bio,unmatched,
+Bio-Thera Solutions,bio-thera,manual,verify
+"3D Medicines (Sichuan) Co., Ltd.",3d-medicines,manual,verify
+Chong Kun Dang Pharmaceutical,chong-kun-dang,manual,high
+Symphogen A/S,symphogen,manual,high
+IO Biotech,io-biotech,manual,verify
+BeBetter Med Inc,bebetter-med-inc,unmatched,
+Helsinn Healthcare SA,helsinn,manual,high
+"GI Innovation, Inc.",gi-innovation-inc,unmatched,
+Klus Pharma Inc.,klus-pharma-inc,unmatched,
+Cantargia AB,cantargia,manual,high
+"HUYABIO International, LLC.",huyabio-international-llc,unmatched_fuzzy_hint,
+Servier Bio-Innovation LLC,servier,manual,high
+"Turning Point Therapeutics, Inc.",turning-point,manual,high
+Tularik,tularik,manual,high
+"PersonGen BioTherapeutics (Suzhou) Co., Ltd.",persongen-biotherapeutics-suzhou-co-ltd,unmatched,
+mAbxience Research S.L.,mabxience,manual,high
+"Suzhou Zelgen Biopharmaceuticals Co.,Ltd",zelgen,manual,high
+"Cyclacel Pharmaceuticals, Inc.",cyclacel,manual,verify
+Hummingbird Bioscience,hummingbird-bioscience,unmatched,
+Immutep S.A.S.,immutep,manual,high
+Bioven Europe,bioven-europe,unmatched,
+Maia Biotechnology,maia,manual,high
+"Tesaro, Inc.",tesaro,manual,high
+TCR2 Therapeutics,tcr2,manual,verify
+"Sunshine Lake Pharma Co., Ltd.",sunshine-lake-pharma-co-ltd,unmatched,
+"G1 Therapeutics, Inc.",g1,manual,verify
+"Sumitomo Pharma America, Inc.",sumitomo-pharma,manual,high
+"Shenzhen Hornetcorn Bio-technology Company, LTD",shenzhen-hornetcorn-bio-technology-company-ltd,unmatched,
+"CASI pharmaceuticals, Inc.",casi,manual,verify
+Cellxpert Biotechnology Corp.,cellxpert-biotechnology-corp,unmatched,
+BIND Therapeutics,bind,manual,verify
+Celltrion,celltrion,manual,high
+QLT Inc.,qlt,manual,verify
+"Candel Therapeutics, Inc.",candel,manual,high
+"Shanghai EpimAb Biotherapeutics Co., Ltd.",shanghai-epimab-biotherapeutics-co-ltd,unmatched,
+"Shanghai Allink Biotherapeutics Co., Ltd.",shanghai-allink-biotherapeutics-co-ltd,unmatched,
+Jazz Pharmaceuticals,jazz,manual,high
+"MedPacto, Inc.",medpacto,manual,verify
+"Ionis Pharmaceuticals, Inc.",ionis,manual,high
+Agenus Inc.,agenus,manual,high
+Arvinas Inc.,arvinas,manual,high
+Wyeth is now a wholly owned subsidiary of Pfizer,wyeth,manual,high
+Teligene US,teligene-us,unmatched,
+YM BioSciences,ym-biosciences,manual,verify
+"NantCell, Inc.",nantcell,manual,verify
+"OncoC4, Inc.",oncoc4-inc,unmatched,
+"HiberCell, Inc.",hibercell-inc,unmatched,
+"Shanghai Huaota Biopharmaceutical Co., Ltd.",shanghai-huaota-biopharmaceutical-co-ltd,unmatched,
+"Sensei Biotherapeutics, Inc.",sensei-biotherapeutics-inc,unmatched,
+"Shandong Simcere-Medgenn Bio-pharmaceutical Co., Ltd",simcere,manual,verify
+Advanced Accelerator Applications,aaa,manual,verify
+Genelux Corporation,genelux-corp,sec_exact,medium
+Oncolytics Biotech,oncolytics,manual,high
+"Volastra Therapeutics, Inc.",volastra-therapeutics-inc,unmatched,
+Antisoma Research,antisoma-research,unmatched,
+Accuray Incorporated,accuray,manual,high
+"SK Life Science, Inc.",sk-biopharmaceuticals,manual,verify
+Cascadian Therapeutics Inc.,cascadian,manual,verify
+"NanoCarrier Co., Ltd.",nanocarrier-co-ltd,unmatched,
+"Shanghai Yizhong Pharmaceutical Co., Ltd.",shanghai-yizhong-pharmaceutical-co-ltd,unmatched,
+"Turnstone Biologics, Corp.",turnstone-biologics-corp,unmatched,
+"Beijing Protgen Biotechnology Development Co., Ltd.",beijing-protgen-biotechnology-development-co-ltd,unmatched,
+"Elpiscience (Suzhou) Biopharma, Ltd.",elpiscience-suzhou-biopharma-ltd,unmatched,
+NeoTX Therapeutics Ltd.,neotx-therapeutics-ltd,unmatched_fuzzy_hint,
+"EpicentRx, Inc.",epicentrx-inc,unmatched,
+Tiziana Life Sciences LTD,tiziana-life-sciences-ltd,sec_exact,medium
+Ryan Dackor,ryan-dackor,unmatched,
+UCB Pharma,ucb,manual,high
+"Cellectar Biosciences, Inc.",cellectar-biosciences-inc,sec_exact,medium
+"Therapex Co., Ltd",therapex-co-ltd,unmatched,
+"Ambrx, Inc.",ambrx,manual,verify
+Vicus Therapeutics,vicus-therapeutics,unmatched_fuzzy_hint,
+"NuRx Pharmaceuticals, Inc.",nurx-pharmaceuticals-inc,unmatched_fuzzy_hint,
+"Cyteir Therapeutics, Inc.",cyteir-therapeutics-inc,unmatched_fuzzy_hint,
+Galecto Biotech AB,galecto,manual,verify
+Titan Pharmaceuticals,titan-pharmaceuticals,unmatched_fuzzy_hint,
+Karyopharm Therapeutics Inc,karyopharm,manual,verify
+Lumara Bio Oncologics GmbH,lumara-bio-oncologics-gmbh,unmatched,
+"Tasly Pharmaceuticals, Inc.",tasly,manual,verify
+"Genor Biopharma Co., Ltd.",genor,manual,verify
+Alaunos Therapeutics,alaunos-therapeutics-inc,sec_exact,medium
+BlossomHill Therapeutics,blossomhill-therapeutics-inc,sec_exact,medium
+CellAct Pharma GmbH,cellact-pharma-gmbh,unmatched,
+"Jounce Therapeutics, Inc.",jounce,manual,verify
+Cell>Point LLC,cell-point-llc,unmatched,
+"Concordia Pharmaceuticals, Inc",concordia-pharmaceuticals-inc,unmatched,
+"Radiopharm Theranostics, Ltd",radiopharm,manual,verify
+AnewPharma,anewpharma,unmatched,
+"Imbioray (Hangzhou) Biomedicine Co., Ltd.",imbioray-hangzhou-biomedicine-co-ltd,unmatched,
+"Vyriad, Inc.",vyriad-inc,unmatched,
+Flame Biosciences,flame-biosciences,unmatched,
+One-carbon Therapeutics AB,one-carbon-therapeutics-ab,unmatched,
+iOnctura,ionctura,unmatched,
+SOTIO a.s.,sotio-a-s,unmatched,
+SN BioScience,sn-bioscience,unmatched,
+"BioMarck Pharmaceuticals, Ltd.",biomarck-pharmaceuticals-ltd,unmatched_fuzzy_hint,
+Gemin X,gemin-x,unmatched,
+"Kael-GemVax Co., Ltd.",gemvax,manual,verify
+"Alexion Pharmaceuticals, Inc.",alexion,manual,high
+RaND Biosciences,rand-biosciences,unmatched,
+Aposense Ltd.,aposense-ltd,unmatched,
+"Mabscale, LLC",mabscale-llc,unmatched,
+"ModeX Therapeutics, An OPKO Health Company",modex,manual,high
+"Krystal Biotech, Inc.",krystal,manual,high
+"Replimune, Inc.",replimune,manual,high
+CBA Research,cba-research,unmatched,
+Actimed Therapeutics Ltd,actimed-therapeutics-ltd,unmatched_fuzzy_hint,
+Vion Pharmaceuticals,vion-pharmaceuticals,unmatched_fuzzy_hint,
+ToLymph Inc.,tolymph-inc,unmatched,
+Shanghai Juncell Therapeutics,shanghai-juncell-therapeutics,unmatched,
+Innate Pharma,innate-pharma,manual,high
+Chroma Therapeutics,chroma-therapeutics,unmatched_fuzzy_hint,
+"OBI Pharma, Inc",obi-pharma,manual,verify
+Promontory Therapeutics Inc.,promontory-therapeutics-inc,unmatched,
+Integro Theranostics,integro-theranostics,unmatched,
+Axelar AB,axelar-ab,unmatched,
+Auricula Biosciences Inc.,auricula-biosciences-inc,unmatched_fuzzy_hint,
+Phanes Therapeutics,phanes-therapeutics,unmatched,
+Mylan Pharmaceuticals Inc,mylan,manual,high
+"Crescent Biopharma, Inc.",crescent-biopharma-inc,sec_exact,medium
+"Shanghai Kechow Pharma, Inc.",shanghai-kechow-pharma-inc,unmatched,
+"Marengo Therapeutics, Inc.",marengo-therapeutics-inc,unmatched_fuzzy_hint,
+Novartis,novartis,manual,high
+Imunon,imunon-inc,sec_exact,medium
+"BOE Technology Group Co., Ltd.",boe,manual,high
+"Beijing Immunochina Medical Science & Technology Co., Ltd.",beijing-immunochina-medical-science-technology-co-ltd,unmatched,
+"Jiangsu Wuzhong Pharmaceutical Group Co., Ltd.",wuzhong,manual,verify
+"Vivace Therapeutics, Inc",vivace-therapeutics-inc,unmatched,
+NanoMab Technology (UK) Limited,nanomab-technology-uk-limited,unmatched,
+"STCube, Inc.",stcube-inc,unmatched,
+"TRIANA Biomedicines, Inc.",triana-biomedicines-inc,unmatched,
+PharmaMar,pharmamar,manual,high
+"Linnaeus Therapeutics, Inc.",linnaeus-therapeutics-inc,unmatched,
+"Tamir Biotechnology, Inc.",tamir-biotechnology-inc,unmatched_fuzzy_hint,
+"VM Oncology, LLC",vm-oncology-llc,unmatched,
+Innolake Biopharm,innolake-biopharm,unmatched,
+Advenchen Laboratories Nanjing Ltd.,advenchen-laboratories-nanjing-ltd,unmatched,
+"Monte Rosa Therapeutics, Inc",monte-rosa,manual,high
+"Xiamen Amoytop Biotech Co., Ltd.",amoytop,manual,verify
+Celldex Therapeutics,celldex,manual,high
+Daiichi Pharmaceuticals,daiichi-pharmaceutical,manual,verify
+"Jiangsu Chia Tai Fenghai Pharmaceutical Co., Ltd.",sino-biopharmaceutical,manual,verify
+"Wuhan YZY Biopharma Co., Ltd.",wuhan-yzy-biopharma-co-ltd,unmatched,
+UbiVac,ubivac,unmatched,
+"Ivy Life Sciences, Co., Ltd",ivy-life-sciences-co-ltd,unmatched,
+Ella Therapeutics Ltd,ella-therapeutics-ltd,unmatched_fuzzy_hint,
+"iLeukon Therapeutics, Inc.",ileukon-therapeutics-inc,unmatched_fuzzy_hint,
+Shanghai Miracogen Inc.,shanghai-miracogen-inc,unmatched,
+"Neonc Technologies, Inc.",neonc-technologies-holdings-inc,sec_exact,medium
+Medolution Ltd.,medolution-ltd,unmatched,
+Humanetics Corporation,humanetics-corporation,unmatched,
+"Sutro Biopharma, Inc.",sutro,manual,high
+"Shenzhen Ionova Life Sciences Co., Ltd.",shenzhen-ionova-life-sciences-co-ltd,unmatched,
+Pharmatech,pharmatech,unmatched,
+Genta Incorporated,genta-incorporated,unmatched,
+"Ocellaris Pharma, Inc.",ocellaris-pharma-inc,unmatched,
+Telix Pharmaceuticals (Innovations) Pty Ltd,telix,manual,high
+ImmunoGenesis,immunogenesis,unmatched,
+Frontier Medicines Corporation,frontier-medicines-corporation,unmatched,
+Siemens Molecular Imaging,siemens-healthineers,manual,verify
+"Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",sino-biopharmaceutical,manual,high
+Zhejiang Teruisi Pharmaceutical Inc.,zhejiang-teruisi-pharmaceutical-inc,unmatched,
+ValiSeek Limited,valiseek-limited,unmatched,
+Famewave Ltd.,famewave-ltd,unmatched,
+"Avistone Pharmaceutical（Ningbo）Co., LTD.",avistone-pharmaceutical-ningbo-co-ltd,unmatched,
+HC Biopharma Inc.,hc-biopharma-inc,unmatched_fuzzy_hint,
+Tyligand Pharmaceuticals (Suzhou) Limited,tyligand-pharmaceuticals-suzhou-limited,unmatched_fuzzy_hint,
+Apollomics Inc.,apollomics,manual,verify
+Prestige Biopharma Limited,prestige-biopharma,manual,verify
+"Shenzhen SiBiono GeneTech Co.,Ltd",shenzhen-sibiono-genetech-co-ltd,unmatched,
+"Bolt Biotherapeutics, Inc.",bolt-biotherapeutics-inc,sec_exact,medium
+Tasca Therapeutics,tasca-therapeutics,unmatched_fuzzy_hint,
+"Shanghai Jeyou Pharmaceutical Co., Ltd.",shanghai-jeyou-pharmaceutical-co-ltd,unmatched,
+Sierra Oncology LLC - a GSK company,sierra-oncology,manual,verify
+Arrys Therapeutics,arrys-therapeutics,unmatched,
+"RAPT Therapeutics, Inc., a member of the GSK plc group of companies",rapt,manual,high
+"Eddingpharm (Zhuhai) Co., Ltd.",eddingpharm-zhuhai-co-ltd,unmatched,
+"Arog Pharmaceuticals, Inc.",arog-pharmaceuticals-inc,unmatched_fuzzy_hint,
+Ascendis Pharma Oncology Division A/S,ascendis,manual,high
+"Kyowa Kirin Korea Co., Ltd.",kyowa-kirin,manual,high
+PDC*line Pharma SAS,pdc-line-pharma-sas,unmatched,
+Vaccinex Inc.,vaccinex-inc,sec_exact,medium
+"Beijing Dongfang Biotech Co., Ltd.",beijing-dongfang-biotech-co-ltd,unmatched,
+"Tasly Biopharmaceuticals Co., Ltd.",tasly,manual,verify
+Prelude Therapeutics Incorporated,prelude,manual,high
+Precision Biotech Taiwan Corp.,precision-biotech-taiwan-corp,unmatched,
+"BioNumerik Pharmaceuticals, Inc.",bionumerik-pharmaceuticals-inc,unmatched,
+"Intima Bioscience, Inc.",intima-bioscience-inc,unmatched,
+"OncoNano Medicine, Inc.",onconano-medicine-inc,unmatched,
+"Alpha Biopharma (Jiangsu) Co., Ltd.",alpha-biopharma-jiangsu-co-ltd,unmatched,
+Teclison Ltd.,teclison-ltd,unmatched,
+Formation Biologics,formation-biologics,unmatched,
+"Xilio Development, Inc.",xilio-development-inc,unmatched,
+MedicalLogic,medicallogic,unmatched,
+Ensem Therapeutics,ensem-therapeutics,unmatched,
+Synthekine,synthekine,unmatched,
+Threshold Pharmaceuticals,threshold-pharmaceuticals,unmatched,
+Vaxon Biotech,vaxon-biotech,unmatched,
+Michael Har-Noy,michael-har-noy,unmatched,
+LG Chem,lg-chem,manual,high
+"EQRx International, Inc.",eqrx,manual,verify
+"Elpiscience Biopharma, Ltd.",elpiscience-biopharma-ltd,unmatched,
+Nykode Therapeutics ASA,nykode,manual,verify
+Salubris Biotherapeutics Inc,salubris,manual,verify
+"Doma Biopharmaceutical（Suzhou）Co., Ltd.",doma-biopharmaceutical-suzhou-co-ltd,unmatched,
+Hutchmed,hutchmed,manual,high
+Shionogi,shionogi,manual,high
+Cullinan Therapeutics Inc.,cullinan,manual,high
+Aprea Therapeutics,aprea-therapeutics-inc,sec_exact,medium
+"Ribon Therapeutics, Inc.",ribon-therapeutics-inc,unmatched_fuzzy_hint,
+Sandoz,sandoz,manual,verify
+Aegera Therapeutics,aegera-therapeutics,unmatched_fuzzy_hint,
+BrightPath Biotherapeutics,brightpath-biotherapeutics,unmatched,
+4D pharma plc,4d-pharma-plc,unmatched,
+Theradex,theradex,unmatched,
+"Day One Biopharmaceuticals, Inc.",day-one,manual,high
+"Black Diamond Therapeutics, Inc.",black-diamond,manual,high
+"Beijing Mabworks Biotech Co., Ltd.",beijing-mabworks-biotech-co-ltd,unmatched,
+"Genocea Biosciences, Inc.",genocea-biosciences-inc,unmatched,
+"Simcha IL-18, Inc.",simcha-il-18-inc,unmatched,
+"AmMax Bio, Inc.",ammax-bio-inc,unmatched,
+"Precision Biologics, Inc",precision-biologics-inc,unmatched,
+SOTIO Biotech AG,sotio-biotech-ag,unmatched,
+"Shenzhen Celconta Life Science Co., Ltd.",shenzhen-celconta-life-science-co-ltd,unmatched,
+"Array Biopharma, now a wholly owned subsidiary of Pfizer",array,manual,high
+Taizhou Hanzhong biomedical co. LTD,taizhou-hanzhong-biomedical-co-ltd,unmatched,
+"Kartos Therapeutics, Inc.",kartos-therapeutics-inc,unmatched_fuzzy_hint,
+Xemed LLC,xemed-llc,unmatched,
+"Medicine Invention Design, Inc",medicine-invention-design-inc,unmatched,
+Oshadi Drug Administration,oshadi-drug-administration,unmatched,
+"Careseng Biotech Co., Ltd.",careseng-biotech-co-ltd,unmatched,
+LYZZ Alpha Holding Ltd,lyzz-alpha-holding-ltd,unmatched,
+"Obsidian Therapeutics, Inc.",obsidian-therapeutics-inc,sec_exact,medium
+"InduPro, Inc.",indupro-inc,unmatched,
+Rubius Therapeutics,rubius-therapeutics,unmatched,
+"Aulos Bioscience, Inc.",aulos-bioscience-inc,unmatched,
+"Convalife (Shanghai) Co., Ltd.",convalife-shanghai-co-ltd,unmatched,
+"Angiodynamics, Inc.",angiodynamics,manual,high
+"Shanghai Best-Link Bioscience, LLC",shanghai-best-link-bioscience-llc,unmatched,
+PTS International Inc.,pts-international-inc,unmatched_fuzzy_hint,
+"Nimbus Saturn, Inc.",nimbus-saturn-inc,unmatched,
+Yantai LNC Biotechnology Singapore PTE. LTD.,yantai-lnc-biotechnology-singapore-pte-ltd,unmatched,
+AGC Biologics S.p.A.,agc-biologics-s-p-a,unmatched,
+Accent Therapeutics,accent-therapeutics,unmatched,
+Golden Biotechnology Corporation,golden-biotechnology-corporation,unmatched,
+WindMIL Therapeutics,windmil-therapeutics,unmatched,
+"Symphony Evolution, Inc.",symphony-evolution-inc,unmatched,
+"ImaginAb, Inc.",imaginab-inc,unmatched,
+"Nob Hill Therapeutics, Inc.",nob-hill-therapeutics-inc,unmatched,
+"Eucure (Beijing) Biopharma Co., Ltd",eucure-beijing-biopharma-co-ltd,unmatched_fuzzy_hint,
+Kymab Limited,kymab-limited,unmatched,
+Mersana Therapeutics,mersana,manual,verify
+Cybrexa Therapeutics,cybrexa-therapeutics,unmatched,
+CureVac,curevac,manual,verify
+"NanOlogy, LLC (doing business as Intryx Therapeutics, LLC)",nanology-llc-doing-business-as-intryx-therapeutics-llc,unmatched,
+"Orion Corporation, Orion Pharma",orion,manual,high
+"Shandong Suncadia Medicine Co., Ltd.",hengrui,manual,high
+"XYone Therapeutics, Inc",xyone-therapeutics-inc,unmatched_fuzzy_hint,
+Nuvalent Inc.,nuvalent,manual,high
+"American Regent, Inc.",american-regent-inc,unmatched,
+iTeos Therapeutics,iteos,manual,verify
+CanBas Co. Ltd.,canbas-co-ltd,unmatched,
+INSYS Therapeutics Inc,insys-therapeutics-inc,unmatched,
+"Taiho Pharmaceutical Co., Ltd.",taiho,manual,high
+Qu Biologics Inc.,qu-biologics-inc,unmatched,
+Johnson & Johnson Enterprise Innovation Inc.,johnson-johnson,manual,high
+Portage Biotech,portage-biotech,unmatched,
+"Voronoi, Inc",voronoi-inc,unmatched,
+"SUNHO（China）BioPharmaceutical CO., Ltd.",sunho-china-biopharmaceutical-co-ltd,unmatched,
+CellCentric Ltd.,cellcentric-ltd,unmatched,
+"Fujifilm Pharmaceuticals U.S.A., Inc.",fujifilm,manual,high
+Strand Therapeutics Inc.,strand-therapeutics-inc,unmatched_fuzzy_hint,
+Ability Pharmaceuticals SL,ability-pharmaceuticals-sl,unmatched,
+PhytoHealth Corporation,phytohealth,manual,verify
+Lantern Pharma Inc.,lantern-pharma-inc,sec_exact,medium
+"Xencor, Inc.",xencor,manual,high
+"Gan and Lee Pharmaceuticals, USA",gan-lee,manual,verify
+Immunotec Inc.,immunotec-inc,unmatched,
+"Partner Therapeutics, Inc.",partner-therapeutics-inc,unmatched,
+BeOne Medicines,beone-medicines,manual,high
+"Hanlim Pharm. Co., Ltd.",hanlim,manual,verify
+SignalChem Lifesciences Corporation,signalchem-lifesciences-corporation,unmatched,
+Onchilles Pharma Inc,onchilles-pharma-inc,unmatched,
+Epimmune,epimmune,unmatched,
+Jemincare,jemincare,unmatched,
+Kahr Medical,kahr-medical,unmatched,
+Stella Pharma Corporation,stella-pharma-corporation,unmatched,
+"Exscientia AI Ltd., a wholly owned subsidiary of Recursion Pharmaceuticals, Inc.",exscientia,manual,verify
+Uman Pharma,uman-pharma,unmatched,
+"7 Hills Pharma, LLC",7-hills-pharma-llc,unmatched,
+Geron Corporation,geron,manual,high
+"Shanghai Gebaide Biotechnology Co., Ltd.",shanghai-gebaide-biotechnology-co-ltd,unmatched,
+"Anbogen Therapeutics, Inc.",anbogen-therapeutics-inc,unmatched,
+"Chia Tai Tianqing Pharmaceutical Group Nanjing Shunxin Pharmaceutical Co., Ltd.",sino-biopharmaceutical,manual,high
+"Dizal (Jiangsu) Pharmaceutical Co., Ltd.",dizal,manual,high
+"SBPharmaceutical IND, Co., LTD",sbpharmaceutical-ind-co-ltd,unmatched,
+"Indaptus Therapeutics, Inc",indaptus-therapeutics-inc,sec_exact,medium
+Mateon Therapeutics,mateon-therapeutics,unmatched_fuzzy_hint,
+J Ints Bio,j-ints-bio,unmatched,
+BioInvent International AB,bioinvent,manual,high
+"Optimum Therapeutics, LLC",optimum-therapeutics-llc,unmatched,
+Cell Genesys,cell-genesys,unmatched,
+Alethia Biotherapeutics,alethia-biotherapeutics,unmatched_fuzzy_hint,
+US Oncology Research,us-oncology-research,unmatched,
+iOx Therapeutics,iox-therapeutics,unmatched_fuzzy_hint,
+"InxMed (Shanghai) Co., Ltd.",inxmed-shanghai-co-ltd,unmatched,
+Numab Therapeutics AG,numab-therapeutics-ag,unmatched_fuzzy_hint,
+"CrystalGenomics, Inc.",crystalgenomics,manual,verify
+Evopoint Biosciences Inc.,evopoint-biosciences-inc,unmatched,
+KangLaiTe USA,kanglaite-usa,unmatched,
+Merus B.V.,merus,manual,high
+Full-Life Technologies UK Limited,full-life-technologies-uk-limited,unmatched,
+Ascenta Therapeutics,ascenta-therapeutics,unmatched,
+"Palleon Pharmaceuticals, Inc.",palleon-pharmaceuticals-inc,unmatched_fuzzy_hint,
+"Tragara Pharmaceuticals, Inc.",tragara-pharmaceuticals-inc,unmatched,
+"VM Discovery, Inc.",vm-discovery-inc,unmatched,
+"Hope Cancer Institute, Inc.",hope-cancer-institute-inc,unmatched,
+"Apexigen America, Inc.",apexigen-america-inc,unmatched,
+Rgene Corporation,rgene-corporation,unmatched,
+Recombio SL,recombio-sl,unmatched,
+"Guangzhou Gloria Biosciences Co., Ltd.",guangzhou-gloria-biosciences-co-ltd,unmatched,
+Pinnacle Biologics Inc.,pinnacle-biologics-inc,unmatched,
+"Jiangsu Healthy Life Innovation Medical Technology Co., Ltd",jiangsu-healthy-life-innovation-medical-technology-co-ltd,unmatched,
+Acerta Pharma BV,acerta,manual,high
+Merrimack Pharmaceuticals,merrimack-pharmaceuticals,unmatched,
+"Immunophotonics, Inc.",immunophotonics-inc,unmatched,
+AEterna Zentaris,aeterna-zentaris,unmatched,
+Bioven Sdn. Bhd.,bioven-sdn-bhd,unmatched,
+"Gradalis, Inc.",gradalis-inc,unmatched,
+"Tanabe Pharma America, Inc.",tanabe-pharma-america-inc,unmatched,
+"Shandong New Time Pharmaceutical Co., LTD",shandong-new-time-pharmaceutical-co-ltd,unmatched,
+Helix BioPharma Corporation,helix-biopharma-corporation,unmatched,
+Oncozyme Pharma Inc.,oncozyme-pharma-inc,unmatched,
+InSightec,insightec,unmatched,
+"Affini-T Therapeutics, Inc.",affini-t-therapeutics-inc,unmatched,
+Formycon AG,formycon,manual,high
+"Beijing Tide Pharmaceutical Co., Ltd",beijing-tide-pharmaceutical-co-ltd,unmatched,
+Elevation Oncology,elevation-oncology,manual,verify
+"Dracen Pharmaceuticals, Inc.",dracen-pharmaceuticals-inc,unmatched_fuzzy_hint,
+"Shanghai Shengdi Pharmaceutical Co., Ltd",hengrui,manual,verify
+Shanghai Institute Of Biological Products,shanghai-institute-of-biological-products,unmatched,
+Therakos LLC,therakos-llc,unmatched,
+"CytosinLab Therapeutics Co., Ltd.",cytosinlab-therapeutics-co-ltd,unmatched,
+"Mabwell (Shanghai) Bioscience Co., Ltd.",mabwell,manual,verify
+"VelosBio Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",velosbio,manual,high
+"Medicenna Therapeutics, Inc.",medicenna-therapeutics-corp,sec_exact,medium
+MBrace Therapeutics,mbrace-therapeutics,unmatched_fuzzy_hint,
+Centus Biotherapeutics Limited,centus-biotherapeutics-limited,unmatched,
+Angiochem Inc,angiochem-inc,unmatched,
+"Forward Pharmaceuticals Co., Ltd.",forward-pharmaceuticals-co-ltd,unmatched_fuzzy_hint,
+Faeth Therapeutics,faeth-therapeutics-inc,sec_exact,medium
+GlobeImmune,globeimmune,unmatched,
+Acrotech Biopharma Inc.,acrotech-biopharma-inc,unmatched,
+"Checkpoint Therapeutics, Inc.",checkpoint,manual,verify
+"Advenchen Pharmaceuticals, LLC.",advenchen-pharmaceuticals-llc,unmatched,
+"Aminex Therapeutics, Inc.",aminex-therapeutics-inc,unmatched_fuzzy_hint,
+Akamis Bio,akamis-bio,unmatched,
+Cadila Pharnmaceuticals,cadila-pharmaceuticals,manual,verify
+"Nereus Pharmaceuticals, Inc.",nereus-pharmaceuticals-inc,unmatched,
+"BioDlink Biopharm Co., Ltd.",biodlink-biopharm-co-ltd,unmatched,
+ImmuneSensor Therapeutics Inc.,immunesensor-therapeutics-inc,unmatched,
+Luye Pharma Group Ltd.,luye,manual,verify
+CytRx,cytrx,unmatched,
+SciClone Pharmaceuticals International (Cayman) Development Limited,sciclone,manual,verify
+"SK Chemicals Co., Ltd.",sk-chemicals,manual,verify
+Txinno Bioscience Inc.,txinno-bioscience-inc,unmatched,
+"PMV Pharmaceuticals, Inc",pmv-pharmaceuticals-inc,sec_exact,medium
+I-Mab Biopharma US Limited,i-mab,manual,verify
+Samyang Biopharmaceuticals Corporation,samyang-biopharmaceuticals-corporation,unmatched,
+AVAX Technologies,avax-technologies,unmatched_fuzzy_hint,
+"NKMAX Co., Ltd.",nkmax-co-ltd,unmatched,
+"ILEX Oncology Services, Incorporated",ilex-oncology-services-incorporated,unmatched,
+Ultimovacs ASA,ultimovacs,manual,verify
+Immunitas Therapeutics,immunitas-therapeutics,unmatched,
+Rapa Therapeutics LLC,rapa-therapeutics-llc,unmatched_fuzzy_hint,
+TC Biopharm,tc-biopharm,unmatched,
+"Lepu Biopharma Co., Ltd.",lepu-biopharma,manual,verify
+Cipla BioTec Pvt. Ltd.,cipla,manual,verify
+"Galera Therapeutics, Inc.",galera-therapeutics-inc,unmatched_fuzzy_hint,
+"ImmunoVaccine Technologies, Inc. (IMV Inc.)",immunovaccine-technologies-inc-imv-inc,unmatched,
+Effector Therapeutics,effector-therapeutics,unmatched,
+Sunesis Pharmaceuticals,sunesis-pharmaceuticals,unmatched,
+"OncoMed Pharmaceuticals, Inc.",oncomed-pharmaceuticals-inc,unmatched_fuzzy_hint,
+Frame Pharmaceuticals B.V.,frame-pharmaceuticals-b-v,unmatched,
+"MultiVir, Inc.",multivir-inc,unmatched,
+EverImmune,everimmune,unmatched,
+"Suzhou BlueHorse Therapeutics Co., Ltd.",suzhou-bluehorse-therapeutics-co-ltd,unmatched,
+Eutilex,eutilex,manual,verify
+CSL Behring,csl,manual,high
+"Inhibrx Biosciences, Inc",inhibrx-biosciences-inc,sec_exact,medium
+Andarix Pharmaceuticals,andarix-pharmaceuticals,unmatched_fuzzy_hint,
+ZhuGuangYing,zhuguangying,unmatched,
+Academic Thoracic Oncology Medical Investigators Consortium,academic-thoracic-oncology-medical-investigators-consortium,unmatched,
+Anaborex,anaborex,unmatched,
+Zivena,zivena,unmatched,
+"Xynomic Pharmaceuticals, Inc.",xynomic-pharmaceuticals-inc,unmatched_fuzzy_hint,
+Inhatarget Therapeutics,inhatarget-therapeutics,unmatched,
+AmpliMed Corporation,amplimed-corporation,unmatched,
+Immunicom Inc,immunicom-inc,unmatched,
+Allergan,allergan,manual,high
+Second Life Therapeutics,second-life-therapeutics,unmatched,
+Swedish Orphan Biovitrum,sobi,manual,high
+AP Biosciences Inc.,ap-biosciences-inc,unmatched,

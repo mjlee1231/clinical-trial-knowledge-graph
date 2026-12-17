@@ -1,0 +1,263 @@
+mesh_id,name
+D006258,Head and Neck Neoplasms
+D001943,Breast Neoplasms
+D003110,Colonic Neoplasms
+D010190,Pancreatic Neoplasms
+D013274,Stomach Neoplasms
+D004938,Esophageal Neoplasms
+D011471,Prostatic Neoplasms
+D014594,Uterine Neoplasms
+D002583,Uterine Cervical Neoplasms
+D010051,Ovarian Neoplasms
+D007680,Kidney Neoplasms
+D001749,Urinary Bladder Neoplasms
+D013964,Thyroid Neoplasms
+D008545,Melanoma
+D012509,Sarcoma
+D009362,Neoplasm Metastasis
+D009369,Neoplasms
+D002289,"Carcinoma, Non-Small-Cell Lung"
+D015266,"Carcinoma, Merkel Cell"
+D055752,Small Cell Lung Carcinoma
+D002295,"Carcinoma, Transitional Cell"
+D000077195,Squamous Cell Carcinoma of Head and Neck
+D002292,"Carcinoma, Renal Cell"
+D006528,"Carcinoma, Hepatocellular"
+D053842,Microsatellite Instability
+C536928,Turcot syndrome
+D015179,Colorectal Neoplasms
+D008175,Lung Neoplasms
+D000230,Adenocarcinoma
+D014615,Vaccinia
+D009371,Neoplasms by Site
+D002277,Carcinoma
+D009370,Neoplasms by Histologic Type
+D016889,Endometrial Neoplasms
+D064726,Triple Negative Breast Neoplasms
+D012008,Recurrence
+D016403,"Lymphoma, Large B-Cell, Diffuse"
+D043171,Chromosomal Instability
+C565324,"Parkinson Disease 4, Autosomal Dominant Lewy Body"
+D012004,Rectal Neoplasms
+D008654,Mesothelioma
+D000086002,"Mesothelioma, Malignant"
+D000077192,Adenocarcinoma of Lung
+D005909,Glioblastoma
+D009477,Hereditary Sensory and Autonomic Neuropathies
+D001932,Brain Neoplasms
+D000096142,"Melanoma, Cutaneous Malignant"
+D018288,"Carcinoma, Small Cell"
+D018358,Neuroendocrine Tumors
+D000077216,"Carcinoma, Ovarian Epithelial"
+D008113,Liver Neoplasms
+D002294,"Carcinoma, Squamous Cell"
+D018268,Adrenocortical Carcinoma
+D010996,Pleural Effusion
+D010490,Pericardial Effusion
+D000077274,Nasopharyngeal Carcinoma
+D007890,Leiomyosarcoma
+D008080,Liposarcoma
+D055756,Meningeal Carcinomatosis
+D001661,Biliary Tract Neoplasms
+D018281,Cholangiocarcinoma
+D002100,Cachexia
+D000855,Anorexia
+D000077277,Esophageal Squamous Cell Carcinoma
+D005221,Fatigue
+D015431,Weight Loss
+D008228,"Lymphoma, Non-Hodgkin"
+D009101,Multiple Myeloma
+D020522,"Lymphoma, Mantle-Cell"
+D008224,"Lymphoma, Follicular"
+D020246,Venous Thrombosis
+D013899,Thoracic Neoplasms
+D001063,Appendiceal Neoplasms
+D001984,Bronchial Neoplasms
+D012142,Respiratory Tract Neoplasms
+D008171,Lung Diseases
+D012140,Respiratory Tract Diseases
+D021441,"Carcinoma, Pancreatic Ductal"
+D005770,Gastrointestinal Neoplasms
+D007414,Intestinal Neoplasms
+D018278,"Carcinoma, Neuroendocrine"
+D002283,"Carcinoma, Bronchogenic"
+D015451,"Leukemia, Lymphocytic, Chronic, B-Cell"
+D016399,"Lymphoma, T-Cell"
+D016410,"Lymphoma, T-Cell, Cutaneous"
+D016393,"Lymphoma, B-Cell"
+D007938,Leukemia
+D000092122,Bronchiolitis Obliterans Syndrome
+D003966,Camurati-Engelmann Syndrome
+D005706,Gallbladder Neoplasms
+D019337,Hematologic Neoplasms
+D015470,"Leukemia, Myeloid, Acute"
+D046152,Gastrointestinal Stromal Tumors
+D005910,Glioma
+D009503,Neutropenia
+D064147,Febrile Neutropenia
+D014571,Urologic Neoplasms
+D009364,"Neoplasm Recurrence, Local"
+D018287,"Carcinoma, Large Cell"
+D009385,Neoplastic Processes
+D005833,"Genital Neoplasms, Female"
+D014565,Urogenital Neoplasms
+D030361,Papillomavirus Infections
+D020031,Epstein-Barr Virus Infections
+D014846,Vulvar Neoplasms
+D014845,Vulvar Diseases
+D000008,Abdominal Neoplasms
+D009303,Nasopharyngeal Neoplasms
+D002280,"Carcinoma, Basal Cell"
+C562390,Humoral Hypercalcemia Of Malignancy
+D010146,Pain
+D001859,Bone Neoplasms
+D000740,Anemia
+D016066,"Pleural Effusion, Malignant"
+D001005,Anus Neoplasms
+D018813,Multiple Endocrine Neoplasia Type 2a
+D018323,"Hemangioendothelioma, Epithelioid"
+D000236,Adenoma
+D009375,"Neoplasms, Glandular and Epithelial"
+D018301,"Neoplasms, Mesothelial"
+D000098943,Uveal Melanoma
+D019282,Wasting Syndrome
+D004614,Emaciation
+D003528,"Carcinoma, Adenoid Cystic"
+D012468,Salivary Gland Neoplasms
+D007818,Laryngeal Diseases
+D014133,Tracheal Diseases
+D001650,Bile Duct Neoplasms
+C564369,Lethal Congenital Contracture Syndrome 2
+C563326,"Diabetes Mellitus, Insulin-Dependent, 12"
+D054219,"Neoplasms, Plasma Cell"
+D002813,Chondrosarcoma
+D018276,"Carcinoma, Medullary"
+C562730,Adenocarcinoma Of Esophagus
+D004194,Disease
+D008223,Lymphoma
+D001254,Astrocytoma
+D016543,Central Nervous System Neoplasms
+D002282,"Adenocarcinoma, Bronchiolo-Alveolar"
+C548083,Noonan Syndrome 5
+D017728,"Lymphoma, Large-Cell, Anaplastic"
+D064129,"Prostatic Neoplasms, Castration-Resistant"
+D000077273,"Thyroid Cancer, Papillary"
+D008258,Waldenstrom Macroglobulinemia
+D018196,"Carcinoma, Adenosquamous"
+D005199,Fanconi Anemia
+D009133,Muscular Atrophy
+D009634,Noonan Syndrome
+D002051,Burkitt Lymphoma
+D009190,Myelodysplastic Syndromes
+D009196,Myeloproliferative Disorders
+D055728,Primary Myelofibrosis
+D004941,Esophagitis
+D011014,Pneumonia
+D000860,Hypoxia
+C564265,"Deafness, Autosomal Recessive 39"
+D009389,"Neovascularization, Pathologic"
+D013921,Thrombocytopenia
+D051437,Renal Insufficiency
+D012878,Skin Neoplasms
+C566602,"Diabetes Mellitus, Insulin-Dependent, 10"
+D002547,Cerebral Palsy
+D018307,"Neoplasms, Squamous Cell"
+D000095384,Pathologic Complete Response
+D007266,"Inhibition, Psychological"
+D001982,Bronchial Diseases
+D009373,"Neoplasms, Germ Cell and Embryonal"
+D009380,"Neoplasms, Nerve Tissue"
+D013959,Thyroid Diseases
+D004700,Endocrine System Diseases
+D004067,Digestive System Neoplasms
+D005767,Gastrointestinal Diseases
+D003108,Colonic Diseases
+D007410,Intestinal Diseases
+D004701,Endocrine Gland Neoplasms
+D017599,Neuroectodermal Tumors
+D000013,Congenital Abnormalities
+D015465,"Leukemia, Myeloid, Accelerated Phase"
+D001752,Blast Crisis
+D015477,"Leukemia, Myelomonocytic, Chronic"
+D015466,"Leukemia, Myeloid, Chronic-Phase"
+D016400,"Lymphoma, Large-Cell, Immunoblastic"
+D054198,Precursor Cell Lymphoblastic Leukemia-Lymphoma
+D018442,"Lymphoma, B-Cell, Marginal Zone"
+D006689,Hodgkin Disease
+D009182,Mycosis Fungoides
+D012751,Sezary Syndrome
+D054438,"Leukemia, Myeloid, Chronic, Atypical, BCR-ABL Negative"
+D007119,Immunoblastic Lymphadenopathy
+D054218,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma
+C580364,Pdgfra-Associated Chronic Eosinophilic Leukemia
+D015467,"Leukemia, Neutrophilic, Chronic"
+D013920,"Thrombocythemia, Essential"
+D011087,Polycythemia Vera
+D054066,"Leukemia, Large Granular Lymphocytic"
+D015456,"Leukemia, Biphenotypic, Acute"
+D007943,"Leukemia, Hairy Cell"
+D015463,"Leukemia, Prolymphocytic"
+D008998,Monoclonal Gammopathy of Undetermined Significance
+D000075363,Immunoglobulin Light-chain Amyloidosis
+D064090,Intraocular Lymphoma
+D018304,"Esthesioneuroblastoma, Olfactory"
+D016545,Choroid Plexus Neoplasms
+D003397,Craniopharyngioma
+D004806,Ependymoma
+D010871,Pinealoma
+D018315,"Glioma, Subependymal"
+D009837,Oligodendroglioma
+D008527,Medulloblastoma
+D018242,"Neuroectodermal Tumors, Primitive"
+D018316,Gliosarcoma
+D008579,Meningioma
+D005185,Fallopian Tube Neoplasms
+D014523,Urethral Neoplasms
+D015408,Gastrinoma
+D007340,Insulinoma
+D003969,Vipoma
+D005935,Glucagonoma
+D013005,Somatostatinoma
+D018273,"Carcinoma, Islet Cell"
+D018201,"Nephroma, Mesoblastic"
+D018567,"Breast Neoplasms, Male"
+D000071960,Breast Carcinoma In Situ
+D012516,Osteosarcoma
+D018241,"Neuroectodermal Tumors, Primitive, Peripheral"
+D018222,Desmoid Tumors
+D013945,Thymoma
+D013736,Testicular Neoplasms
+D010412,Penile Neoplasms
+D014625,Vaginal Neoplasms
+D002276,Carcinoid Tumor
+D001835,Body Weight
+C537340,Simpson-Golabi-Behmel syndrome
+D017564,Radiation Pneumonitis
+D018319,Neurofibrosarcoma
+D065646,"Thyroid Carcinoma, Anaplastic"
+D017484,"Dermatitis, Phototoxic"
+D000168,Acrocephalosyndactylia
+C566096,"Syndactyly, Type I"
+D001260,Ataxia Telangiectasia
+C565323,"Fibromatosis, Gingival, 2"
+C564816,"Insulin-Like Growth Factor I, Resistance To"
+D013132,Spinocerebellar Degenerations
+D010335,Pathologic Processes
+C563236,Testicular Germ Cell Tumor
+D000080443,Diffuse Intrinsic Pontine Glioma
+D000231,"Adenocarcinoma, Papillary"
+D004066,Digestive System Diseases
+C537356,Metatropic dwarfism
+D008207,Lymphatic Metastasis
+D009959,Oropharyngeal Neoplasms
+D007012,Hypopharyngeal Neoplasms
+D009062,Mouth Neoplasms
+D018224,Myofibromatosis
+C538445,Clear-cell metastatic renal cell carcinoma
+D012907,Smoking
+D053120,Respiratory Aspiration
+D031249,Erdheim-Chester Disease
+D005076,Exanthema
+D003680,Deglutition Disorders
+D010282,Parathyroid Neoplasms
+D006934,Hypercalcemia

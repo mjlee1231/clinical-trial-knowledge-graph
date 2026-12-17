@@ -1,0 +1,586 @@
+sponsor,n_trials,company,status,yahoo_symbol,parent_company,parent_yahoo,event_date,match_method,confidence,sec_check,note
+Eli Lilly and Company,116,Eli Lilly,listed,LLY,,,,manual,high,ok,
+AstraZeneca,100,AstraZeneca,listed,AZN,,,,manual,high,ok,US: AZN; London: AZN.L
+Hoffmann-La Roche,95,Roche,listed,ROP.SW,,,,manual,high,,Genussschein ROP.SW (Yahoo dropped ROG.SW); US OTC ADR: RHHBY
+Merck Sharp & Dohme LLC,75,Merck & Co.,listed,MRK,,,,manual,high,ok,
+Bristol-Myers Squibb,66,Bristol-Myers Squibb,listed,BMY,,,,manual,high,ok,
+Pfizer,66,Pfizer,listed,PFE,,,,manual,high,ok,
+Novartis Pharmaceuticals,54,Novartis,listed,NOVN.SW,,,,manual,high,,US: NVS
+GlaxoSmithKline,31,GSK,listed,GSK.L,,,,manual,high,,US: GSK
+"Betta Pharmaceuticals Co., Ltd.",30,Betta,listed,300558.SZ,,,,manual,high,,
+Sanofi,30,Sanofi,listed,SAN.PA,,,,manual,high,,US: SNY
+"Jiangsu HengRui Medicine Co., Ltd.",29,Hengrui,listed,600276.SS,,,,manual,high,,also HK: 1276.HK (2025)
+Amgen,29,Amgen,listed,AMGN,,,,manual,high,ok,
+Boehringer Ingelheim,26,Boehringer Ingelheim,private,,,,,manual,high,,family-owned
+"Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",23,Sino Biopharmaceutical,subsidiary,,Sino Biopharmaceutical,1177.HK,,manual,high,,
+"Genentech, Inc.",23,Genentech,subsidiary,,Roche,ROP.SW,2009-03-26,manual,high,,Roche bought out minority (DNA) in 2009; before that Roche held majority
+Daiichi Sankyo,21,Daiichi Sankyo,listed,4568.T,,,,manual,high,,
+"Sichuan Baili Pharmaceutical Co., Ltd.",20,Biokin (Baili),subsidiary,,Sichuan Biokin,688506.SS,,manual,verify,,
+Incyte Corporation,20,Incyte,listed,INCY,,,,manual,high,ok,
+Akeso,19,Akeso,listed,9926.HK,,,,manual,high,,
+"Janssen Research & Development, LLC",17,Johnson & Johnson,subsidiary,,Johnson & Johnson,JNJ,,manual,high,ok,
+Shanghai Henlius Biotech,15,Henlius,listed,2696.HK,,,,manual,verify,,privatization by Fosun proposed 2024 (voted down)
+Regeneron Pharmaceuticals,15,Regeneron,listed,REGN,,,,manual,high,ok,
+AbbVie,14,AbbVie,listed,ABBV,,,,manual,high,ok,
+"Suzhou Suncadia Biopharmaceuticals Co., Ltd.",14,Hengrui,subsidiary,,Hengrui,600276.SS,,manual,high,,
+Genmab,13,Genmab,listed,GMAB.CO,,,,manual,high,,US: GMAB
+Bayer,13,Bayer,listed,BAYN.DE,,,,manual,high,,
+"Qilu Pharmaceutical Co., Ltd.",13,Qilu,private,,,,,manual,high,,
+"Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",12,Kelun-Biotech,listed,6990.HK,,,,manual,high,,IPO 2023-07-11; parent Kelun 002422.SZ
+"Jiangsu Hansoh Pharmaceutical Co., Ltd.",12,Hansoh,subsidiary,,Hansoh,3692.HK,,manual,high,,
+BeiGene,11,BeOne Medicines,listed,ONC,,,,manual,high,ok,former ticker BGNE (renamed 2025); HK 6160.HK
+"Genzyme, a Sanofi Company",11,Genzyme,acquired,GENZ,Sanofi,SAN.PA,2011-04-04,manual,high,,
+"EMD Serono Research & Development Institute, Inc.",10,Merck KGaA,subsidiary,,Merck KGaA,MRK.DE,,manual,high,,
+Shanghai JMT-Bio Inc.,10,CSPC,subsidiary,,CSPC Pharmaceutical,1093.HK,,manual,high,,
+"Allist Pharmaceuticals, Inc.",10,Allist,listed,688578.SS,,,,manual,high,,
+Takeda,9,Takeda,listed,4502.T,,,,manual,high,,US: TAK
+Celgene,9,Celgene,acquired,CELG,Bristol-Myers Squibb,BMY,2019-11-20,manual,high,,
+"Astellas Pharma Global Development, Inc.",9,Astellas,subsidiary,,Astellas,4503.T,,manual,high,,
+Innovent Biologics (Suzhou) Co. Ltd.,9,Innovent,subsidiary,,Innovent,1801.HK,,manual,high,,
+Mirati Therapeutics Inc.,9,Mirati,acquired,MRTX,Bristol-Myers Squibb,BMY,2024-01-23,manual,high,,
+Eisai Inc.,9,Eisai,subsidiary,,Eisai,4523.T,,manual,high,,
+"Merck KGaA, Darmstadt, Germany",9,Merck KGaA,listed,MRK.DE,,,,manual,high,,
+Dizal Pharmaceuticals,8,Dizal,listed,688192.SS,,,,manual,high,,
+Gilead Sciences,8,Gilead,listed,GILD,,,,manual,high,ok,
+"Revolution Medicines, Inc.",8,Revolution Medicines,listed,RVMD,,,,manual,high,ok,still listed in SEC list Dec 2026
+"Spectrum Pharmaceuticals, Inc",8,Spectrum,acquired,SPPI,Assertio,ASRT,2023-07-31,manual,verify,,
+"Jiangsu Alphamab Biopharmaceuticals Co., Ltd",7,Alphamab,subsidiary,,Alphamab Oncology,9966.HK,,manual,high,,
+Astellas Pharma Inc,7,Astellas,listed,4503.T,,,,manual,high,,
+"Millennium Pharmaceuticals, Inc.",7,Millennium,acquired,MLNM,Takeda,4502.T,2008-05-14,manual,high,,
+"Clovis Oncology, Inc.",7,Clovis,delisted,CLVS,,,2022-12-12,manual,verify,,bankruptcy
+Hutchison Medipharma Limited,7,HUTCHMED,subsidiary,,HUTCHMED,0013.HK,,manual,high,,US: HCM
+"Avistone Biotechnology Co., Ltd.",7,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"ImmunityBio, Inc.",6,ImmunityBio,listed,IBRX,,,,manual,high,ok,
+"AbbVie (prior sponsor, Abbott)",6,AbbVie,listed,ABBV,,,,manual,verify,ok,assets moved from Abbott to AbbVie at the 2013-01-01 spin-off; pre-2013 events were Abbott (ABT) news
+"Verastem, Inc.",6,Verastem,listed,VSTM,,,,manual,high,ok,
+"RemeGen Co., Ltd.",6,RemeGen,listed,9995.HK,,,,manual,high,,
+Seagen Inc.,6,Seagen,acquired,SGEN,Pfizer,PFE,2023-12-14,manual,high,,
+Pharmacyclics LLC.,6,Pharmacyclics,acquired,PCYC,AbbVie,ABBV,2015-05-26,manual,high,,
+Pierre Fabre Medicament,6,Pierre Fabre,private,,,,,manual,high,,
+Telik,6,Telik,delisted,TELK,,,2014-08-06,manual,verify,,merged with MabVax
+BioNTech SE,6,BioNTech,listed,BNTX,,,,manual,high,ok,
+CTI BioPharma,6,CTI BioPharma,acquired,CTIC,Sobi,SOBI.ST,2023-06-26,manual,verify,,
+"Taiho Oncology, Inc.",6,Taiho,subsidiary,,Otsuka Holdings,4578.T,,manual,high,,
+"CSPC Megalith Biopharmaceutical Co.,Ltd.",6,CSPC,subsidiary,,CSPC Pharmaceutical,1093.HK,,manual,high,,
+Genfleet Therapeutics (Shanghai) Inc.,5,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Synta Pharmaceuticals Corp.,5,Synta,delisted,SNTA,,,2016-07-22,manual,verify,,reverse merger with Madrigal (MDGL)
+Sinocelltech Ltd.,5,Sinocelltech,listed,688520.SS,,,,manual,high,,
+"TYK Medicines, Inc",5,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+NovoCure GmbH,5,Novocure,subsidiary,,Novocure,NVCR,,manual,high,ok,
+Agennix,5,Agennix,delisted,,,,,manual,verify,,Frankfurt-listed; insolvent 2012
+"Seagen, a wholly owned subsidiary of Pfizer",5,Seagen,acquired,SGEN,Pfizer,PFE,2023-12-14,manual,high,,
+"Iovance Biotherapeutics, Inc.",5,Iovance,listed,IOVA,,,,manual,high,ok,
+Peregrine Pharmaceuticals,5,Peregrine,delisted,PPHM,,,2018-01-01,manual,verify,,renamed Avid Bioservices (CDMO)
+OSI Pharmaceuticals,5,OSI,acquired,OSIP,Astellas,4503.T,2010-06-08,manual,high,,
+NewLink Genetics Corporation,5,NewLink,delisted,NLNK,,,2020-03-18,manual,verify,,merged with Lumos Pharma
+MedImmune LLC,5,MedImmune,subsidiary,,AstraZeneca,AZN,2007-06-18,manual,high,ok,acquired 2007 (MEDI)
+Incyte Biosciences International Sàrl,5,Incyte,subsidiary,,Incyte,INCY,,manual,high,ok,
+"Helsinn Therapeutics (U.S.), Inc",4,Helsinn,private,,,,,manual,high,,
+"CSPC ZhongQi Pharmaceutical Technology Co., Ltd.",4,CSPC,subsidiary,,CSPC Pharmaceutical,1093.HK,,manual,high,,
+"Wayshine Biopharm, Inc.",4,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Kadmon Corporation, LLC",4,Kadmon,acquired,KDMN,Sanofi,SAN.PA,2021-11-09,manual,high,,
+Summit Therapeutics,4,Summit,listed,SMMT,,,,manual,high,ok,
+DualityBio Inc.,4,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Nuvation Bio Inc.,4,Nuvation Bio,listed,NUVB,,,,manual,high,ok,
+Transgene,4,Transgene,listed,TNG.PA,,,,manual,high,,
+"Abbisko Therapeutics Co, Ltd",4,Abbisko,listed,2256.HK,,,,manual,high,,
+Hanmi Pharmaceutical Company Limited,4,Hanmi,listed,128940.KS,,,,manual,high,,
+Yuhan Corporation,4,Yuhan,listed,000100.KS,,,,manual,high,,
+Beijing Pearl Biotechnology Limited Liability Company,4,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Ariad Pharmaceuticals,4,Ariad,acquired,ARIA,Takeda,4502.T,2017-02-16,manual,high,,
+Hansoh BioMedical R&D Company,4,Hansoh,subsidiary,,Hansoh,3692.HK,,manual,high,,
+"Tango Therapeutics, Inc.",4,Tango,listed,TNGX,,,,manual,high,ok,
+"Jiangsu Aosaikang Pharmaceutical Co., Ltd.",4,Aosaikang,listed,002755.SZ,,,,manual,verify,,
+"MediLink Therapeutics (Suzhou) Co., Ltd.",4,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: MiNK Therapeutics, Inc. (INKT)"
+"Suzhou Junjing BioSciences Co., Ltd.",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Biocad,3,Biocad,private,,,,,manual,high,,
+Endocyte,3,Endocyte,acquired,ECYT,Novartis,NOVN.SW,2018-12-21,manual,high,,
+A2 Biotherapeutics Inc.,3,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: SAB Biotherapeutics, Inc. (SABS)"
+EMD Serono,3,Merck KGaA,subsidiary,,Merck KGaA,MRK.DE,,manual,high,,
+"Suzhou Puhe Pharmaceutical Technology Co., LTD",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Achieve Life Sciences,3,Achieve,listed,QUIT,,,,manual,verify,ok,SEC list (Dec 2026) shows ticker QUIT; formerly ACHV
+"CellSight Technologies, Inc.",3,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Keysight Technologies, Inc. (KEYS)"
+Immuneering Corporation,3,Immuneering,listed,IMRX,,,,manual,high,ok,
+Beta Pharma Shanghai,3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"AVEO Pharmaceuticals, Inc.",3,AVEO,acquired,AVEO,LG Chem,051910.KS,2023-01-19,manual,verify,,
+Syndax Pharmaceuticals,3,Syndax,listed,SNDX,,,,manual,high,ok,
+"Changchun GeneScience Pharmaceutical Co., Ltd.",3,GeneScience,subsidiary,,Changchun High-Tech,000661.SZ,,manual,verify,,
+"Xcovery Holdings, Inc.",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Rain Oncology Inc,3,Rain,delisted,RAIN,,,2024-01-01,manual,verify,,acquired by private Pathos AI
+"Astex Pharmaceuticals, Inc.",3,Astex,acquired,ASTX,Otsuka Holdings,4578.T,2013-10-11,manual,verify,,
+CStone Pharmaceuticals,3,CStone,listed,2616.HK,,,,manual,high,,
+OSE Immunotherapeutics,3,OSE,listed,OSE.PA,,,,manual,high,,
+Exelixis,3,Exelixis,listed,EXEL,,,,manual,high,ok,
+"Hangzhou ACEA Pharmaceutical Research Co., Ltd.",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Nanjing Sanhome Pharmaceutical, Co., Ltd.",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Chipscreen Biosciences, Ltd.",3,Chipscreen,listed,688321.SS,,,,manual,high,,
+"Ono Pharmaceutical Co., Ltd.",3,Ono,listed,4528.T,,,,manual,high,,
+"ArQule, Inc., a subsidiary of Merck Sharp & Dohme LLC, a subsidiary of Merck & Co., Inc. (Rahway, NJ USA)",3,ArQule,acquired,ARQL,Merck & Co.,MRK,2020-01-16,manual,high,,
+Point Therapeutics,3,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: PLIANT THERAPEUTICS, INC. (PLRX)"
+"Shenyang Sunshine Pharmaceutical Co., LTD.",3,3SBio,subsidiary,,3SBio,1530.HK,,manual,high,,
+"Beijing Biostar Pharmaceuticals Co., Ltd.",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Xuanzhu Biopharmaceutical Co., Ltd.",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+GV20 Therapeutics,3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Criterium, Inc.",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Heat Biologics,3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Abbott,3,Abbott,listed,ABT,,,,manual,high,ok,
+"Puma Biotechnology, Inc.",3,Puma,listed,PBYI,,,,manual,high,ok,
+GTx,3,GTx,delisted,GTXI,,,2019-06-07,manual,verify,,reverse merger with Oncternal
+"TJ Biopharma Co., Ltd.",3,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: GT Biopharma, Inc. (GTBP)"
+"Infinity Pharmaceuticals, Inc.",3,Infinity,delisted,INFI,,,2023-09-29,manual,verify,,bankruptcy
+"Shanghai Hengrui Pharmaceutical Co., Ltd.",3,Hengrui,subsidiary,,Hengrui,600276.SS,,manual,high,,
+BicycleTx Limited,3,Bicycle Therapeutics,subsidiary,,Bicycle Therapeutics,BCYC,,manual,high,ok,
+"Guangzhou JOYO Pharma Co., Ltd",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Shanghai Fosun Pharmaceutical Industrial Development Co. Ltd.,3,Fosun Pharma,subsidiary,,Fosun Pharma,600196.SS,,manual,high,,
+"Jacobio Pharmaceuticals Co., Ltd.",3,Jacobio,listed,1167.HK,,,,manual,high,,
+"Haihe Biopharma Co., Ltd.",3,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+BerGenBio ASA,3,BerGenBio,listed,BGBIO.OL,,,,manual,verify,,
+Human Genome Sciences Inc.,2,Human Genome Sciences,acquired,HGSI,GSK,GSK.L,2012-08-03,manual,high,,
+"BioAtla, Inc.",2,BioAtla,listed,BCAB,,,,manual,high,ok,
+"NKGen Biotech, Inc.",2,NKGen,listed,NKGN,,,,manual,verify,MISSING,not in SEC list Dec 2026: likely delisted/acquired/renamed
+"Advaxis, Inc.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+CytomX Therapeutics,2,CytomX,listed,CTMX,,,,manual,high,ok,
+NovoCure Ltd.,2,Novocure,listed,NVCR,,,,manual,high,ok,
+Laboratorio Elea Phoenix S.A.,2,Elea,private,,,,,manual,high,,
+R-Pharm,2,R-Pharm,private,,,,,manual,high,,
+NeoImmuneTech,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Mural Oncology, Inc",2,Mural,listed,MURA,,,,manual,verify,MISSING,not in SEC list Dec 2026: likely delisted/acquired/renamed
+Celgene Corporation,2,Celgene,acquired,CELG,Bristol-Myers Squibb,BMY,2019-11-20,manual,high,,
+Beijing Biotech,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Adherex Technologies, Inc.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"OncoResponse, Inc.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Proacta, Incorporated",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Henan Genuine Biotech Co., Ltd.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Kyowa Kirin Co., Ltd.",2,Kyowa Kirin,listed,4151.T,,,,manual,high,,
+"NGM Biopharmaceuticals, Inc",2,NGM,delisted,NGM,,,2024-05-01,manual,verify,,taken private
+Silverback Therapeutics,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Alentis Therapeutics AG,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Calithera Biosciences, Inc",2,Calithera,delisted,CALA,,,2023-01-01,manual,verify,,dissolved
+NovaRx Corporation,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Sumitomo Pharma Co., Ltd.",2,Sumitomo Pharma,listed,4506.T,,,,manual,high,,
+Philogen S.p.A.,2,Philogen,listed,PHIL.MI,,,,manual,high,,
+"Arcus Biosciences, Inc.",2,Arcus,listed,RCUS,,,,manual,high,ok,
+Multitude Therapeutics Inc.,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+BeyondSpring Pharmaceuticals Inc.,2,BeyondSpring,listed,BYSI,,,,manual,high,ok,
+Achilles Therapeutics UK Limited,2,Achilles,delisted,ACHL,,,,manual,verify,,wound down 2025
+Eikon Therapeutics,2,"Eikon Therapeutics, Inc.",listed,EIKN,,,,sec_exact,medium,,"SEC: Eikon Therapeutics, Inc. (Nasdaq)"
+Novacea,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Samsung Bioepis Co., Ltd.",2,Samsung Bioepis,subsidiary,,Samsung Biologics,207940.KS,,manual,verify,,
+Nektar Therapeutics,2,Nektar,listed,NKTR,,,,manual,high,ok,
+SciClone Pharmaceuticals,2,SciClone,delisted,SCLN,,,2017-10-01,manual,verify,,taken private
+"Bridge Biotherapeutics, Inc.",2,Bridge Bio (KR),listed,288330.KQ,,,,manual,verify,,
+"InventisBio Co., Ltd",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Genprex, Inc.",2,Genprex,listed,GNPX,,,,manual,high,ok,
+"NextCure, Inc.",2,NextCure,listed,NXTC,,,,manual,high,ok,
+Dragonfly Therapeutics,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Iambic Therapeutics, Inc",2,"Iambic Therapeutics, Inc.",listed,IAM,,,,sec_exact,medium,,"SEC: Iambic Therapeutics, Inc. (Nasdaq)"
+"ArriVent BioPharma, Inc.",2,ArriVent,listed,AVBP,,,,manual,high,ok,
+"Shenzhen TargetRx Co., Ltd.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Gritstone bio, Inc.",2,Gritstone,delisted,GRTS,,,2024-10-10,manual,verify,,bankruptcy
+MacroGenics,2,MacroGenics,listed,MGNX,,,,manual,high,ok,
+CatalYm GmbH,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Shanghai Gopherwood Biotech Co., Ltd.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+RedCloud Bio,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Bio-Thera Solutions,2,Bio-Thera,listed,688177.SS,,,,manual,verify,,
+"3D Medicines (Sichuan) Co., Ltd.",2,3D Medicines,listed,1244.HK,,,,manual,verify,,
+Chong Kun Dang Pharmaceutical,2,Chong Kun Dang,listed,185750.KS,,,,manual,high,,
+Symphogen A/S,2,Symphogen,private,,,,,manual,high,,acquired by Servier (private)
+IO Biotech,2,IO Biotech,listed,IOBT,,,,manual,verify,MISSING,not in SEC list Dec 2026: likely delisted/acquired/renamed
+BeBetter Med Inc,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Helsinn Healthcare SA,2,Helsinn,private,,,,,manual,high,,
+"GI Innovation, Inc.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Klus Pharma Inc.,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Cantargia AB,2,Cantargia,listed,CANTA.ST,,,,manual,high,,
+"HUYABIO International, LLC.",2,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Huadi International Group Co., Ltd. (HUDI)"
+Servier Bio-Innovation LLC,2,Servier,private,,,,,manual,high,,
+"Turning Point Therapeutics, Inc.",2,Turning Point,acquired,TPTX,Bristol-Myers Squibb,BMY,2022-08-17,manual,high,,
+Tularik,2,Tularik,acquired,TLRK,Amgen,AMGN,2004-08-13,manual,high,,
+"PersonGen BioTherapeutics (Suzhou) Co., Ltd.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+mAbxience Research S.L.,2,mAbxience,private,,,,,manual,high,,
+"Suzhou Zelgen Biopharmaceuticals Co.,Ltd",2,Zelgen,listed,688266.SS,,,,manual,high,,
+"Cyclacel Pharmaceuticals, Inc.",2,Cyclacel,listed,CYCC,,,,manual,verify,MISSING,not in SEC list Dec 2026: likely delisted/acquired/renamed
+Hummingbird Bioscience,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Immutep S.A.S.,2,Immutep,subsidiary,,Immutep,IMM.AX,,manual,high,,US: IMMP
+Bioven Europe,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Maia Biotechnology,2,MAIA,listed,MAIA,,,,manual,high,ok,
+"Tesaro, Inc.",2,Tesaro,acquired,TSRO,GSK,GSK.L,2019-01-22,manual,high,,
+TCR2 Therapeutics,2,TCR2,acquired,TCRR,Adaptimmune,ADAP,2023-06-01,manual,verify,,
+"Sunshine Lake Pharma Co., Ltd.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"G1 Therapeutics, Inc.",2,G1,delisted,GTHX,,,2024-09-19,manual,verify,,acquired by private Pharmacosmos
+"Sumitomo Pharma America, Inc.",2,Sumitomo Pharma,subsidiary,,Sumitomo Pharma,4506.T,,manual,high,,
+"Shenzhen Hornetcorn Bio-technology Company, LTD",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"CASI pharmaceuticals, Inc.",2,CASI,listed,CASIF,,,,manual,verify,ok,now OTC CASIF; formerly Nasdaq CASI
+Cellxpert Biotechnology Corp.,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+BIND Therapeutics,2,BIND,delisted,BIND,,,2016-07-01,manual,verify,,bankruptcy
+Celltrion,2,Celltrion,listed,068270.KS,,,,manual,high,,
+QLT Inc.,2,QLT,delisted,QLTI,,,2016-11-29,manual,verify,,merged into Novelion
+"Candel Therapeutics, Inc.",2,Candel,listed,CADL,,,,manual,high,ok,
+"Shanghai EpimAb Biotherapeutics Co., Ltd.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Shanghai Allink Biotherapeutics Co., Ltd.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Jazz Pharmaceuticals,2,Jazz,listed,JAZZ,,,,manual,high,ok,
+"MedPacto, Inc.",2,MedPacto,listed,235980.KQ,,,,manual,verify,,
+"Ionis Pharmaceuticals, Inc.",2,Ionis,listed,IONS,,,,manual,high,ok,
+Agenus Inc.,2,Agenus,listed,AGEN,,,,manual,high,ok,
+Arvinas Inc.,2,Arvinas,listed,ARVN,,,,manual,high,ok,
+Wyeth is now a wholly owned subsidiary of Pfizer,2,Wyeth,acquired,WYE,Pfizer,PFE,2009-10-15,manual,high,,
+Teligene US,2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+YM BioSciences,2,YM BioSciences,acquired,YMI,Gilead,GILD,2013-02-08,manual,verify,,
+"NantCell, Inc.",2,NantCell,private,,,,,manual,verify,,merged into ImmunityBio 2021
+"OncoC4, Inc.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"HiberCell, Inc.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Shanghai Huaota Biopharmaceutical Co., Ltd.",2,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Sensei Biotherapeutics, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Shandong Simcere-Medgenn Bio-pharmaceutical Co., Ltd",1,Simcere,subsidiary,,Simcere,2096.HK,,manual,verify,,
+Advanced Accelerator Applications,1,AAA,acquired,AAAP,Novartis,NOVN.SW,2018-01-22,manual,verify,,
+Genelux Corporation,1,GENELUX Corp,listed,GNLX,,,,sec_exact,medium,,SEC: GENELUX Corp (Nasdaq)
+Oncolytics Biotech,1,Oncolytics,listed,ONCY,,,,manual,high,ok,
+"Volastra Therapeutics, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Antisoma Research,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Accuray Incorporated,1,Accuray,listed,ARAY,,,,manual,high,ok,
+"SK Life Science, Inc.",1,SK Biopharmaceuticals,subsidiary,,SK Biopharmaceuticals,326030.KS,,manual,verify,,
+Cascadian Therapeutics Inc.,1,Cascadian,acquired,CASC,Seagen,SGEN,2018-03-16,manual,verify,,
+"NanoCarrier Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Shanghai Yizhong Pharmaceutical Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Turnstone Biologics, Corp.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Beijing Protgen Biotechnology Development Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Elpiscience (Suzhou) Biopharma, Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+NeoTX Therapeutics Ltd.,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: XORTX Therapeutics Inc. (XRTX)"
+"EpicentRx, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Tiziana Life Sciences LTD,1,Tiziana Life Sciences Ltd,listed,TLSA,,,,sec_exact,medium,,SEC: Tiziana Life Sciences Ltd (Nasdaq)
+Ryan Dackor,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+UCB Pharma,1,UCB,listed,UCB.BR,,,,manual,high,,
+"Cellectar Biosciences, Inc.",1,"Cellectar Biosciences, Inc.",listed,CLRB,,,,sec_exact,medium,,"SEC: Cellectar Biosciences, Inc. (Nasdaq)"
+"Therapex Co., Ltd",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Ambrx, Inc.",1,Ambrx,acquired,AMAM,Johnson & Johnson,JNJ,2024-03-07,manual,verify,,
+Vicus Therapeutics,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Vivos Therapeutics, Inc. (VVOS)"
+"NuRx Pharmaceuticals, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: NRX Pharmaceuticals, Inc. (NRXP)"
+"Cyteir Therapeutics, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: CERO THERAPEUTICS HOLDINGS, INC. (CERO)"
+Galecto Biotech AB,1,Galecto,listed,GLTO,,,,manual,verify,MISSING,not in SEC list Dec 2026: likely delisted/acquired/renamed
+Titan Pharmaceuticals,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: ANI PHARMACEUTICALS INC (ANIP)"
+Karyopharm Therapeutics Inc,1,Karyopharm,listed,KPTIQ,,,,manual,verify,ok,SEC list shows OTC KPTIQ (likely bankruptcy); formerly KPTI
+Lumara Bio Oncologics GmbH,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Tasly Pharmaceuticals, Inc.",1,Tasly,subsidiary,,Tasly,600535.SS,,manual,verify,,
+"Genor Biopharma Co., Ltd.",1,Genor,listed,6998.HK,,,,manual,verify,,
+Alaunos Therapeutics,1,"Alaunos Therapeutics, Inc.",listed,TCRT,,,,sec_exact,medium,,"SEC: Alaunos Therapeutics, Inc. (Nasdaq)"
+BlossomHill Therapeutics,1,"BlossomHill Therapeutics, Inc.",listed,BLSM,,,,sec_exact,medium,,"SEC: BlossomHill Therapeutics, Inc. (Nasdaq)"
+CellAct Pharma GmbH,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Jounce Therapeutics, Inc.",1,Jounce,delisted,JNCE,,,2023-05-01,manual,verify,,acquired by Concentra (private)
+Cell>Point LLC,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Concordia Pharmaceuticals, Inc",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Radiopharm Theranostics, Ltd",1,Radiopharm,listed,RAD.AX,,,,manual,verify,,
+AnewPharma,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Imbioray (Hangzhou) Biomedicine Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Vyriad, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Flame Biosciences,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+One-carbon Therapeutics AB,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+iOnctura,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+SOTIO a.s.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+SN BioScience,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"BioMarck Pharmaceuticals, Ltd.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: BIOMARIN PHARMACEUTICAL INC (BMRN)"
+Gemin X,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Kael-GemVax Co., Ltd.",1,GemVax,listed,082270.KQ,,,,manual,verify,,
+"Alexion Pharmaceuticals, Inc.",1,Alexion,acquired,ALXN,AstraZeneca,AZN,2021-07-21,manual,high,,
+RaND Biosciences,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Aposense Ltd.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Mabscale, LLC",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"ModeX Therapeutics, An OPKO Health Company",1,ModeX,subsidiary,,OPKO Health,OPK,,manual,high,ok,
+"Krystal Biotech, Inc.",1,Krystal,listed,KRYS,,,,manual,high,ok,
+"Replimune, Inc.",1,Replimune,listed,REPL,,,,manual,high,ok,
+CBA Research,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Actimed Therapeutics Ltd,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: CytoMed Therapeutics Ltd (GDTC)"
+Vion Pharmaceuticals,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: IONIS PHARMACEUTICALS INC (IONS)"
+ToLymph Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Shanghai Juncell Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Innate Pharma,1,Innate Pharma,listed,IPH.PA,,,,manual,high,,US: IPHA
+Chroma Therapeutics,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Chemomab Therapeutics Ltd. (CMMB)"
+"OBI Pharma, Inc",1,OBI Pharma,listed,4174.TWO,,,,manual,verify,,
+Promontory Therapeutics Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Integro Theranostics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Axelar AB,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Auricula Biosciences Inc.,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Aura Biosciences, Inc. (AURA)"
+Phanes Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Mylan Pharmaceuticals Inc,1,Mylan,acquired,MYL,Viatris,VTRS,2020-11-16,manual,high,,
+"Crescent Biopharma, Inc.",1,"CRESCENT BIOPHARMA, INC.",listed,CBIO,,,,sec_exact,medium,,"SEC: CRESCENT BIOPHARMA, INC. (Nasdaq)"
+"Shanghai Kechow Pharma, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Marengo Therapeutics, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Tango Therapeutics, Inc. (TNGX)"
+Novartis,1,Novartis,listed,NOVN.SW,,,,manual,high,,US: NVS
+Imunon,1,"Imunon, Inc.",listed,IMNN,,,,sec_exact,medium,,"SEC: Imunon, Inc. (Nasdaq)"
+"BOE Technology Group Co., Ltd.",1,BOE,listed,000725.SZ,,,,manual,high,,
+"Beijing Immunochina Medical Science & Technology Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Jiangsu Wuzhong Pharmaceutical Group Co., Ltd.",1,Wuzhong,subsidiary,,Jiangsu Wuzhong,600200.SS,,manual,verify,,
+"Vivace Therapeutics, Inc",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+NanoMab Technology (UK) Limited,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"STCube, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"TRIANA Biomedicines, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+PharmaMar,1,PharmaMar,listed,PHM.MC,,,,manual,high,,
+"Linnaeus Therapeutics, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Tamir Biotechnology, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Vir Biotechnology, Inc. (VIR)"
+"VM Oncology, LLC",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Innolake Biopharm,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Advenchen Laboratories Nanjing Ltd.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Monte Rosa Therapeutics, Inc",1,Monte Rosa,listed,GLUE,,,,manual,high,ok,
+"Xiamen Amoytop Biotech Co., Ltd.",1,Amoytop,listed,688278.SS,,,,manual,verify,,
+Celldex Therapeutics,1,Celldex,listed,CLDX,,,,manual,high,ok,
+Daiichi Pharmaceuticals,1,Daiichi Pharmaceutical,subsidiary,,Daiichi Sankyo,4568.T,2005-09-28,manual,verify,,merged into Daiichi Sankyo 2005
+"Jiangsu Chia Tai Fenghai Pharmaceutical Co., Ltd.",1,Sino Biopharmaceutical,subsidiary,,Sino Biopharmaceutical,1177.HK,,manual,verify,,
+"Wuhan YZY Biopharma Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+UbiVac,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Ivy Life Sciences, Co., Ltd",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Ella Therapeutics Ltd,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Relay Therapeutics, Inc. (RLAY)"
+"iLeukon Therapeutics, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Eikon Therapeutics, Inc. (EIKN)"
+Shanghai Miracogen Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Neonc Technologies, Inc.",1,"NEONC TECHNOLOGIES HOLDINGS, INC.",listed,NTHI,,,,sec_exact,medium,,"SEC: NEONC TECHNOLOGIES HOLDINGS, INC. (Nasdaq)"
+Medolution Ltd.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Humanetics Corporation,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Sutro Biopharma, Inc.",1,Sutro,listed,STRO,,,,manual,high,ok,
+"Shenzhen Ionova Life Sciences Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Pharmatech,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Genta Incorporated,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Ocellaris Pharma, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Telix Pharmaceuticals (Innovations) Pty Ltd,1,Telix,subsidiary,,Telix,TLX.AX,,manual,high,,
+ImmunoGenesis,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Frontier Medicines Corporation,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Siemens Molecular Imaging,1,Siemens Healthineers,subsidiary,,Siemens Healthineers,SHL.DE,,manual,verify,,
+"Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",1,Sino Biopharmaceutical,subsidiary,,Sino Biopharmaceutical,1177.HK,,manual,high,,
+Zhejiang Teruisi Pharmaceutical Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+ValiSeek Limited,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Famewave Ltd.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Avistone Pharmaceutical（Ningbo）Co., LTD.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+HC Biopharma Inc.,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Cue Biopharma, Inc. (CUE)"
+Tyligand Pharmaceuticals (Suzhou) Limited,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: LIGAND PHARMACEUTICALS INC (LGND)"
+Apollomics Inc.,1,Apollomics,listed,APLM,,,,manual,verify,ok,
+Prestige Biopharma Limited,1,Prestige Biopharma,listed,950210.KS,,,,manual,verify,,
+"Shenzhen SiBiono GeneTech Co.,Ltd",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Bolt Biotherapeutics, Inc.",1,"Bolt Biotherapeutics, Inc.",listed,BOLT,,,,sec_exact,medium,,"SEC: Bolt Biotherapeutics, Inc. (Nasdaq)"
+Tasca Therapeutics,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: TScan Therapeutics, Inc. (TCRX)"
+"Shanghai Jeyou Pharmaceutical Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Sierra Oncology LLC - a GSK company,1,Sierra Oncology,acquired,SRRA,GSK,GSK.L,2022-07-01,manual,verify,,
+Arrys Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"RAPT Therapeutics, Inc., a member of the GSK plc group of companies",1,RAPT,acquired,RAPT,GSK,GSK.L,2026-03-03,manual,high,,GSK closed acquisition 2026-03-03
+"Eddingpharm (Zhuhai) Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Arog Pharmaceuticals, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: ARS Pharmaceuticals, Inc. (SPRY)"
+Ascendis Pharma Oncology Division A/S,1,Ascendis,subsidiary,,Ascendis Pharma,ASND,,manual,high,ok,
+"Kyowa Kirin Korea Co., Ltd.",1,Kyowa Kirin,subsidiary,,Kyowa Kirin,4151.T,,manual,high,,
+PDC*line Pharma SAS,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Vaccinex Inc.,1,"VACCINEX, INC.",listed,VCNX,,,,sec_exact,medium,,"SEC: VACCINEX, INC. (OTC)"
+"Beijing Dongfang Biotech Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Tasly Biopharmaceuticals Co., Ltd.",1,Tasly,subsidiary,,Tasly,600535.SS,,manual,verify,,
+Prelude Therapeutics Incorporated,1,Prelude,listed,PRLD,,,,manual,high,ok,
+Precision Biotech Taiwan Corp.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"BioNumerik Pharmaceuticals, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Intima Bioscience, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"OncoNano Medicine, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Alpha Biopharma (Jiangsu) Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Teclison Ltd.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Formation Biologics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Xilio Development, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+MedicalLogic,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Ensem Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Synthekine,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Threshold Pharmaceuticals,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Vaxon Biotech,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Michael Har-Noy,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+LG Chem,1,LG Chem,listed,051910.KS,,,,manual,high,,
+"EQRx International, Inc.",1,EQRx,acquired,EQRX,Revolution Medicines,RVMD,2023-11-09,manual,verify,,
+"Elpiscience Biopharma, Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Nykode Therapeutics ASA,1,Nykode,listed,NYKD.OL,,,,manual,verify,,
+Salubris Biotherapeutics Inc,1,Salubris,subsidiary,,Salubris,002294.SZ,,manual,verify,,
+"Doma Biopharmaceutical（Suzhou）Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Hutchmed,1,HUTCHMED,listed,0013.HK,,,,manual,high,,US: HCM
+Shionogi,1,Shionogi,listed,4507.T,,,,manual,high,,
+Cullinan Therapeutics Inc.,1,Cullinan,listed,CGEM,,,,manual,high,ok,
+Aprea Therapeutics,1,"Aprea Therapeutics, Inc.",listed,APRE,,,,sec_exact,medium,,"SEC: Aprea Therapeutics, Inc. (Nasdaq)"
+"Ribon Therapeutics, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Rein Therapeutics, Inc. (RNTX)"
+Sandoz,1,Sandoz,listed,SDZ.SW,,,,manual,verify,,spun off 2023-10-04; earlier events -> NOVN.SW
+Aegera Therapeutics,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Vera Therapeutics, Inc. (VERA)"
+BrightPath Biotherapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+4D pharma plc,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Theradex,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Day One Biopharmaceuticals, Inc.",1,Day One,delisted,DAWN,,,2026-04-23,manual,high,,acquired by Servier (private) 2026-04-23
+"Black Diamond Therapeutics, Inc.",1,Black Diamond,listed,BDTX,,,,manual,high,ok,
+"Beijing Mabworks Biotech Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Genocea Biosciences, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Simcha IL-18, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"AmMax Bio, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Precision Biologics, Inc",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+SOTIO Biotech AG,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Shenzhen Celconta Life Science Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Array Biopharma, now a wholly owned subsidiary of Pfizer",1,Array,acquired,ARRY,Pfizer,PFE,2019-07-30,manual,high,,
+Taizhou Hanzhong biomedical co. LTD,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Kartos Therapeutics, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Keros Therapeutics, Inc. (KROS)"
+Xemed LLC,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Medicine Invention Design, Inc",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Oshadi Drug Administration,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Careseng Biotech Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+LYZZ Alpha Holding Ltd,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Obsidian Therapeutics, Inc.",1,"Obsidian Therapeutics, Inc.",listed,OBX,,,,sec_exact,medium,,"SEC: Obsidian Therapeutics, Inc. (Nasdaq)"
+"InduPro, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Rubius Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Aulos Bioscience, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Convalife (Shanghai) Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Angiodynamics, Inc.",1,AngioDynamics,listed,ANGO,,,,manual,high,ok,
+"Shanghai Best-Link Bioscience, LLC",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+PTS International Inc.,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: PS International Group Ltd. (PSIG)"
+"Nimbus Saturn, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Yantai LNC Biotechnology Singapore PTE. LTD.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+AGC Biologics S.p.A.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Accent Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Golden Biotechnology Corporation,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+WindMIL Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Symphony Evolution, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"ImaginAb, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Nob Hill Therapeutics, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Eucure (Beijing) Biopharma Co., Ltd",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Cue Biopharma, Inc. (CUE)"
+Kymab Limited,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Mersana Therapeutics,1,Mersana,acquired,MRSN,Day One,DAWN,2026-01-15,manual,verify,,acquired by Day One Jan 2026 (exact date to check); Day One then delisted 2026-04-23
+Cybrexa Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+CureVac,1,CureVac,acquired,CVAC,BioNTech,BNTX,2025-12-01,manual,verify,,acquisition by BioNTech; check close date
+"NanOlogy, LLC (doing business as Intryx Therapeutics, LLC)",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Orion Corporation, Orion Pharma",1,Orion,listed,ORNBV.HE,,,,manual,high,,
+"Shandong Suncadia Medicine Co., Ltd.",1,Hengrui,subsidiary,,Hengrui,600276.SS,,manual,high,,
+"XYone Therapeutics, Inc",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Dyne Therapeutics, Inc. (DYN)"
+Nuvalent Inc.,1,Nuvalent,acquired,NUVL,GSK,GSK.L,2026-07-15,manual,high,,GSK closed acquisition 2026-07-15
+"American Regent, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+iTeos Therapeutics,1,iTeos,listed,ITOS,,,,manual,verify,MISSING,wind-down/acquisition 2025; check; not in SEC list Dec 2026: likely delisted/acquired/renamed
+CanBas Co. Ltd.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+INSYS Therapeutics Inc,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Taiho Pharmaceutical Co., Ltd.",1,Taiho,subsidiary,,Otsuka Holdings,4578.T,,manual,high,,
+Qu Biologics Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Johnson & Johnson Enterprise Innovation Inc.,1,Johnson & Johnson,subsidiary,,Johnson & Johnson,JNJ,,manual,high,ok,
+Portage Biotech,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Voronoi, Inc",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"SUNHO（China）BioPharmaceutical CO., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+CellCentric Ltd.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Fujifilm Pharmaceuticals U.S.A., Inc.",1,Fujifilm,subsidiary,,Fujifilm Holdings,4901.T,,manual,high,,
+Strand Therapeutics Inc.,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Turn Therapeutics Inc. (TTRX)"
+Ability Pharmaceuticals SL,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+PhytoHealth Corporation,1,PhytoHealth,listed,4108.TW,,,,manual,verify,,
+Lantern Pharma Inc.,1,Lantern Pharma Inc.,listed,LTRN,,,,sec_exact,medium,,SEC: Lantern Pharma Inc. (Nasdaq)
+"Xencor, Inc.",1,Xencor,listed,XNCR,,,,manual,high,ok,
+"Gan and Lee Pharmaceuticals, USA",1,Gan & Lee,subsidiary,,Gan & Lee,603087.SS,,manual,verify,,
+Immunotec Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Partner Therapeutics, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+BeOne Medicines,1,BeOne Medicines,listed,ONC,,,,manual,high,ok,
+"Hanlim Pharm. Co., Ltd.",1,Hanlim,private,,,,,manual,verify,,
+SignalChem Lifesciences Corporation,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Onchilles Pharma Inc,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Epimmune,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Jemincare,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Kahr Medical,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Stella Pharma Corporation,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Exscientia AI Ltd., a wholly owned subsidiary of Recursion Pharmaceuticals, Inc.",1,Exscientia,acquired,EXAI,Recursion,RXRX,2024-11-20,manual,verify,,
+Uman Pharma,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"7 Hills Pharma, LLC",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Geron Corporation,1,Geron,listed,GERN,,,,manual,high,ok,
+"Shanghai Gebaide Biotechnology Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Anbogen Therapeutics, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Chia Tai Tianqing Pharmaceutical Group Nanjing Shunxin Pharmaceutical Co., Ltd.",1,Sino Biopharmaceutical,subsidiary,,Sino Biopharmaceutical,1177.HK,,manual,high,,
+"Dizal (Jiangsu) Pharmaceutical Co., Ltd.",1,Dizal,subsidiary,,Dizal,688192.SS,,manual,high,,
+"SBPharmaceutical IND, Co., LTD",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Indaptus Therapeutics, Inc",1,"Indaptus Therapeutics, Inc.",listed,INDP,,,,sec_exact,medium,,"SEC: Indaptus Therapeutics, Inc. (Nasdaq)"
+Mateon Therapeutics,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Aptevo Therapeutics Inc. (APVO)"
+J Ints Bio,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+BioInvent International AB,1,BioInvent,listed,BINV.ST,,,,manual,high,,
+"Optimum Therapeutics, LLC",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Cell Genesys,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Alethia Biotherapeutics,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Artiva Biotherapeutics, Inc. (ARTV)"
+US Oncology Research,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+iOx Therapeutics,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: BioXcel Therapeutics, Inc. (BTAIQ)"
+"InxMed (Shanghai) Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Numab Therapeutics AG,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Neumora Therapeutics, Inc. (NMRA)"
+"CrystalGenomics, Inc.",1,CrystalGenomics,listed,083790.KQ,,,,manual,verify,,
+Evopoint Biosciences Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+KangLaiTe USA,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Merus B.V.,1,Merus,acquired,MRUS,Genmab,GMAB.CO,2025-12-12,manual,high,,Genmab closed tender offer 2025-12-12
+Full-Life Technologies UK Limited,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Ascenta Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Palleon Pharmaceuticals, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Eledon Pharmaceuticals, Inc. (ELDN)"
+"Tragara Pharmaceuticals, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"VM Discovery, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Hope Cancer Institute, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Apexigen America, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Rgene Corporation,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Recombio SL,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Guangzhou Gloria Biosciences Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Pinnacle Biologics Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Jiangsu Healthy Life Innovation Medical Technology Co., Ltd",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Acerta Pharma BV,1,Acerta,subsidiary,,AstraZeneca,AZN,,manual,high,ok,
+Merrimack Pharmaceuticals,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Immunophotonics, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+AEterna Zentaris,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Bioven Sdn. Bhd.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Gradalis, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Tanabe Pharma America, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Shandong New Time Pharmaceutical Co., LTD",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Helix BioPharma Corporation,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Oncozyme Pharma Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+InSightec,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Affini-T Therapeutics, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Formycon AG,1,Formycon,listed,FYB.DE,,,,manual,high,,
+"Beijing Tide Pharmaceutical Co., Ltd",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Elevation Oncology,1,Elevation Oncology,listed,ELEV,,,,manual,verify,ok,acquired 2025; check; not in SEC list Dec 2026: likely delisted/acquired/renamed
+"Dracen Pharmaceuticals, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Acumen Pharmaceuticals, Inc. (ABOS)"
+"Shanghai Shengdi Pharmaceutical Co., Ltd",1,Hengrui,subsidiary,,Hengrui,600276.SS,,manual,verify,,
+Shanghai Institute Of Biological Products,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Therakos LLC,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"CytosinLab Therapeutics Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Mabwell (Shanghai) Bioscience Co., Ltd.",1,Mabwell,listed,688062.SS,,,,manual,verify,,
+"VelosBio Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",1,VelosBio,subsidiary,,Merck & Co.,MRK,2020-12-01,manual,high,ok,private before acquisition
+"Medicenna Therapeutics, Inc.",1,Medicenna Therapeutics Corp.,listed,MDNAF,,,,sec_exact,medium,,SEC: Medicenna Therapeutics Corp. (OTC)
+MBrace Therapeutics,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Grace Therapeutics, Inc. (GRCE)"
+Centus Biotherapeutics Limited,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Angiochem Inc,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Forward Pharmaceuticals Co., Ltd.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: ORAMED PHARMACEUTICALS INC. (ORMP)"
+Faeth Therapeutics,1,"Faeth Therapeutics, Inc.",listed,FTH,,,,sec_exact,medium,,"SEC: Faeth Therapeutics, Inc. (Nasdaq)"
+GlobeImmune,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Acrotech Biopharma Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Checkpoint Therapeutics, Inc.",1,Checkpoint,acquired,CKPT,Sun Pharma,SUNPHARMA.NS,2025-05-30,manual,verify,,
+"Advenchen Pharmaceuticals, LLC.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Aminex Therapeutics, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: MiNK Therapeutics, Inc. (INKT)"
+Akamis Bio,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Cadila Pharnmaceuticals,1,Cadila Pharmaceuticals,private,,,,,manual,verify,,not Zydus Lifesciences
+"Nereus Pharmaceuticals, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"BioDlink Biopharm Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+ImmuneSensor Therapeutics Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Luye Pharma Group Ltd.,1,Luye,listed,2186.HK,,,,manual,verify,,
+CytRx,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+SciClone Pharmaceuticals International (Cayman) Development Limited,1,SciClone,delisted,SCLN,,,2017-10-01,manual,verify,,taken private
+"SK Chemicals Co., Ltd.",1,SK Chemicals,listed,285130.KS,,,,manual,verify,,
+Txinno Bioscience Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"PMV Pharmaceuticals, Inc",1,"PMV Pharmaceuticals, Inc.",listed,PMVP,,,,sec_exact,medium,,"SEC: PMV Pharmaceuticals, Inc. (Nasdaq)"
+I-Mab Biopharma US Limited,1,I-Mab,subsidiary,,I-Mab,IMAB,,manual,verify,MISSING,not in SEC list Dec 2026: likely delisted/acquired/renamed
+Samyang Biopharmaceuticals Corporation,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+AVAX Technologies,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Aeva Technologies, Inc. (AEVA)"
+"NKMAX Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"ILEX Oncology Services, Incorporated",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Ultimovacs ASA,1,Ultimovacs,listed,ULTI.OL,,,,manual,verify,,
+Immunitas Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Rapa Therapeutics LLC,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Aprea Therapeutics, Inc. (APRE)"
+TC Biopharm,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Lepu Biopharma Co., Ltd.",1,Lepu Biopharma,listed,2157.HK,,,,manual,verify,,
+Cipla BioTec Pvt. Ltd.,1,Cipla,subsidiary,,Cipla,CIPLA.NS,,manual,verify,,
+"Galera Therapeutics, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Kailera Therapeutics, Inc. (KLRA)"
+"ImmunoVaccine Technologies, Inc. (IMV Inc.)",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Effector Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Sunesis Pharmaceuticals,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"OncoMed Pharmaceuticals, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Sonoma Pharmaceuticals, Inc. (SNOA)"
+Frame Pharmaceuticals B.V.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"MultiVir, Inc.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+EverImmune,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Suzhou BlueHorse Therapeutics Co., Ltd.",1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Eutilex,1,Eutilex,listed,263050.KQ,,,,manual,verify,,
+CSL Behring,1,CSL,subsidiary,,CSL,CSL.AX,,manual,high,,
+"Inhibrx Biosciences, Inc",1,"Inhibrx Biosciences, Inc.",listed,INBX,,,,sec_exact,medium,,"SEC: Inhibrx Biosciences, Inc. (Nasdaq)"
+Andarix Pharmaceuticals,1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: ADARx Pharmaceuticals, Inc. (ADRX)"
+ZhuGuangYing,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Academic Thoracic Oncology Medical Investigators Consortium,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Anaborex,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Zivena,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+"Xynomic Pharmaceuticals, Inc.",1,,unknown,,,,,unmatched_fuzzy_hint,,,"no current US listing found; likely private, delisted or non-US; similar SEC name: Oric Pharmaceuticals, Inc. (ORIC)"
+Inhatarget Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+AmpliMed Corporation,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Immunicom Inc,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Allergan,1,Allergan,acquired,AGN,AbbVie,ABBV,2020-05-08,manual,high,,
+Second Life Therapeutics,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"
+Swedish Orphan Biovitrum,1,Sobi,listed,SOBI.ST,,,,manual,high,,
+AP Biosciences Inc.,1,,unknown,,,,,unmatched,,,"no current US listing found; likely private, delisted or non-US"

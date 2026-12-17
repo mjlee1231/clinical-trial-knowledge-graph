@@ -1,0 +1,1646 @@
+drug_id,name,mesh_id,is_comparator,aliases
+local:sns101,SNS-101,,False,
+C000627974,cemiplimab,C000627974,False,HDREGN2810|LIBTAYO|Libtayo|REGN2810|REGN2810/chemo/ipi|REGN2810/ipi|SDREGN2810|SDREGN2810/ipi
+D000069439,Dasatinib,D000069439,False,BMS-354825|SPRYCEL
+local:n803pembrolizumab,N-803 + Pembrolizumab,,False,
+local:n803nivolumab,N-803 + Nivolumab,,False,
+local:n803atezolizumab,N-803 + Atezolizumab,,False,
+local:n803avelumab,N-803 + Avelumab,,False,
+local:n803durvalumab,N-803 + Durvalumab,,False,
+local:n803pembrolizumabpdl1thank,N-803 + Pembrolizumab + PD-L1 t-haNK,,False,
+local:n803nivolumabpdl1thank,N-803 + Nivolumab + PD-L1 t-haNK,,False,
+local:n803atezolizumabpdl1thank,N-803 + Atezolizumab + PD-L1 t-haNK,,False,
+local:n803avelumabpdl1thank,N-803 + Avelumab + PD-L1 t-haNK,,False,
+local:n803durvalumabpdl1thank,N-803 + Durvalumab + PD-L1 t-haNK,,False,
+local:n803docetaxelpembrolizumab,N-803 + Docetaxel + Pembrolizumab,,False,
+local:n803docetaxelnivolumab,N-803 + Docetaxel + Nivolumab,,False,
+D017239,Paclitaxel,D017239,True,
+local:placeboforveliparib,Placebo for Veliparib,,True,
+D016190,Carboplatin,D016190,True,
+C521013,veliparib,C521013,False,ABT-888
+D000069347,Erlotinib Hydrochloride,D000069347,False,Active Comparator|Erlotinib|OSI-774|Physician's Choice Regimen|TARCEVA|Tarceva|Trademark|erlotinib
+local:chemotherapy,Chemotherapy,,True,
+local:placebo,Placebo,,True,
+D000093542,Gemcitabine,D000093542,True,
+C000593861,anamorelin,C000593861,False,ST-1291
+local:js111,JS111,,False,AP-L1898
+local:endostar,Endostar,,False,Recombinant Human Endostatin
+C520389,EC145,C520389,False,Amplimexon|Bayer 205|CI-1003|Comparator: carboplatin|Comparator: paclitaxel|EC145 + Docetaxel|Germanin|Imexon + docetaxel|Metaret|NSC 34936|PD 002927-0015F|PF-3512676 + Paclitaxel + Carboplatin|Paclitaxel + Carboplatin|Paclitaxel + carboplatin|Paclitaxel / Carboplatin|Paraplatin|Suramin Drug:Docetaxel Drug: Carboplatin|Taxol|Taxotere|Vintafolide|paclitaxel + carboplatin + bevacizumab|paclitaxel-carboplatin|paclitaxel/carboplatin
+C517975,AZD 6244,C517975,False,ARRY-142886|AZD6244|Koselugo|Selumetinib
+D000077143,Docetaxel,D000077143,True,
+C507357,mapatumumab,C507357,False,
+C531470,icotinib,C531470,False,1-year treatment with icotinib|2-year treatment with icotinib|BPI-2009|Comana|Commana|Conmana|Higher dose icotinib|Icotinib of high dose|Icotinib of routine dose|Icotinib with concurrent radiotherapy|Icotinib+chemotherapy|Routine dose icotinib|WBRT or SRS
+D000068258,Bevacizumab,D000068258,False,AVASTIN|Alymsys|Avastin|BCD-021|BEV|Bevacizumab-EU|EU-approved Avastin|FKB238|HD204|MB02|MVASI|Mvasi|RO4876646|Vegzelma|Zirabev
+local:gadpi4452,Ga-DPI-4452,,False,68Ga|NeoBOMB1
+D000068437,Pemetrexed,D000068437,True,Pemetrexed+
+local:cabaxladc,CAB-AXL-ADC,,False,BA3011
+local:pd1inhibitor,PD-1 inhibitor,,False,PD1 inhibitor
+local:etarfolatide,Etarfolatide,,False,EC20
+local:blb01d1,BL-B01D1,,False,BL-BO1D1|BMS-986507|Iza-bren|Izalontamab Brengitecan|Izalontamab brengitecan|iza-bren|izalontamab brengitecan
+local:tak928,TAK-928,,False,
+local:controlarm,Control Arm,,False,
+local:olvimulogenenanivacirepvec,Olvimulogene nanivacirepvec,,False,GL-ONC|GLV-1h68|Olvi-Vec
+local:platinumchemotherapycarboplatinorcisplatin,Platinum chemotherapy: carboplatin or cisplatin,,True,
+local:nonplatinumchemotherapypaclitaxelornabpaclitaxelforsquamouscellnsclcorpemetrexedfornonsquamouscellnsclc,Non-platinum chemotherapy: paclitaxel or nab-paclitaxel for squamous cell NSCLC or pemetrexed for nonsquamous cell NSCLC,,False,
+local:physicianschoiceofimmunecheckpointinhibitorpembrolizumabnivolumabcemiplimabatezolizumabdurvalumab,"Physician's Choice of Immune Checkpoint Inhibitor: pembrolizumab, nivolumab, cemiplimab, atezolizumab, durvalumab",,False,
+C000707970,tislelizumab,C000707970,False,BGB-A317|TEVIMBRA|Tevimbra|VDT482
+local:concurrentchemoradiationtherapycarboplatin,Concurrent Chemo/Radiation Therapy : Carboplatin,,False,Concurrent Chemo/Radiation Therapy : Paclitaxel|Concurrent chemoradiotherapy|cCRT
+local:snk01,SNK01,,False,
+D000068878,Trastuzumab,D000068878,False,HERCEPTIN|Herceptin
+D000068818,Cetuximab,D000068818,False,Arm B:GFH375|BMS-564717|C225|Cetuximab + platinum + gemcitabine|Erbitux|LY2939777|erbitux
+D000077156,Gefitinib,D000077156,False,IRESSA|Iressa|ZD1839
+C000626235,telisotuzumab vedotin,C000626235,False,ABBV-399
+C000632500,reolysin,C000632500,False,
+local:adxs11001,ADXS11-001,,False,
+C000723555,CX-2029,C000723555,False,
+local:rg1507,RG1507,,False,
+C000590451,abemaciclib,C000590451,False,LY2835219|Verzenio
+C000625192,anlotinib,C000625192,False,AL3818
+local:vls1488,VLS-1488,,False,
+C582435,pembrolizumab,C582435,False,"ARYS-007|BAT3306|CS055|Chidamide|EU-Keytruda|For HBI-8000: Chidamide|GRN-1201 + Pembrolizumab|GV20-0251 and Pembrolizumab|HBI-8000 in combination with nivolumab|HBI-8000 in combination with pembrolizumab|IK-007|Immune checkpoint inhibitor|KEYNOTE-888|KEYNOTE-D79|KEYTRUDA|KEYTRUDA MK-3475|KEYTRUDA or generic|Keytruda|Keytruda Product|MK-3475|MK-3475-D79|MK3475|NGM707 plus pembrolizumab|Pembrolizumab - anti-PD-1 antibody|Pembrolizumab Immunotherapy|RBN-2397|SCH 900475|Tucidinostat|US-Keytruda|adjuvant|alone|for nivolumab: OPDIVO|grapiprant and pembrolizumab|neoadjuvant|pembro|treatment with IAM1363 or , administered in combination with pembrolizumab +/- carboplatin +/- pemetrexed|tucidinostat"
+D002945,Cisplatin,D002945,True,
+local:intismeranautogene,Intismeran autogene,,False,Intismeran|V940|mRNA-4157
+local:docetaxelandcisplatinfollowedbygemcitabine,Docetaxel and cisplatin followed by gemcitabine,,False,
+local:asp2998,ASP2998,,False,
+C000632577,enfortumab vedotin,C000632577,False,ASG-22CE|Padcev
+local:sacituzumabtirumotecan,Sacituzumab tirumotecan,,False,MK-2870|SKB264|Sac-TMT|Sacituzumab Tirumotecan (Sac-TMT)|sac-TMT
+local:a2b694,A2B694,,False,
+local:a2b543,A2B543,,False,
+C518273,L-BLP25,C518273,False,BLP25 Liposome Vaccine|EMD531444|Stimuvax|Tecemotide
+local:singlelowdosecyclophosphamide,Single low dose cyclophosphamide,,False,
+C586847,ceritinib,C586847,False,LDK378
+local:serplulimab,Serplulimab,,False,HLX10|HLX43 DOSE 1|HLX43 DOSE 2|HLX43 dose 1|HLX43 dose 2
+local:carboplatinandnabpaclitaxel,carboplatin and nab paclitaxel,,True,
+local:dmxaaincombinationwithcarboplatinandpaclitaxel,DMXAA in combination with carboplatin and paclitaxel,,False,
+local:rilvegostomig,Rilvegostomig,,False,AZD2936|AZD8205 and AZD2936|AZD8205 and AZD5305|AZD8205 and AZD5305 and AZD2936|AZD8205 in combination with AZD9574 plus rilvegostomig|saruparib
+C000720449,tusamitamab ravtansine,C000720449,False,SAR408701
+local:vs7375,VS-7375,,False,
+local:skb571,SKB571,,False,
+C000596361,osimertinib,C000596361,False,AZD-9291|AZD9291|Drug: Osimertinib|Mereletinib|Osi|Osimertinib pemetrexed cisplatin or carboplatin|Osimertinib: Tagrisso|TAGRISSO|Tagrisso
+local:furmonertinib,Furmonertinib,,False,AST2818|Alflutinib|Firmonertinib|Furmonertinib Mesilate
+local:ph0091,PH009-1,,False,
+local:docetaxelandgemcitabine,Docetaxel and Gemcitabine,,False,
+local:gemcitabinecisplatinfollowedbydocetaxel,Gemcitabine cisplatin followed by docetaxel,,False,
+D000077704,Tirapazamine,D000077704,False,
+local:vinorelbinetartrate,vinorelbine tartrate,,False,
+local:pembrolizumabberahyaluronidasealfa,Pembrolizumab Berahyaluronidase alfa,,False,MK-3475A|Pembrolizumab Formulated with Berahyaluronidase Alfa|Pembrolizumab coformulated with berahyaluronidase alfa
+C527969,necitumumab,C527969,False,IMC-11F8|LY3012211|Portrazza
+local:pembrolizumabbiosimilar,Pembrolizumab biosimilar,,False,MB12
+local:bms986315,BMS-986315,,False,
+D000077594,Nivolumab,D000077594,False,Ad-p53|BMS-936558|BMS-936558-01|BMS-963558|BMS-986298|BMS936558|BMS936558S|Fecal Microbial Transplantation by|MDX-1106|ONO-4538|OPDIVO|Opdivo
+local:skl27969,SKL27969,,False,
+C000594389,atezolizumab,C000594389,False,"Atezolizumab , an engineered anti-PD-L1 antibody|Atezolizumab , an engineered anti-PDL1 antibody|Atezolizumab , an engineered anti-programmed death-ligand 1 antibody|MDPL3280A|MPDL3280A|RO5541267|TECENTRIQ|Tecentriq"
+D000077235,Vinorelbine,D000077235,True,
+C000722994,disitamab vedotin,C000722994,False,RC48|RC48-ADC
+C000622954,pyrotinib,C000622954,False,BLTN|Irene
+C000720862,mobocertinib,C000720862,False,AP32788|TAK-788
+local:antidiarrhealprophylaxis,Antidiarrheal prophylaxis,,False,
+C000609138,avelumab,C000609138,False,Avelumab Phase 1b|Avelumab Weekly|Bavencio|MSB0010718C
+D000074324,Ipilimumab,D000074324,False,BMS-734016|BMS734016|MDX-010|YERVOY|Yervoy
+C503781,OGX-011,C503781,False,Custirsen|TV-1011|custirsen
+C496788,PX-866,C496788,False,
+C516667,pazopanib,C516667,False,GW786034
+C430592,ixabepilone,C430592,False,BMS-247550|IXEMPRA
+local:carboplatin6,Carboplatin 6),,True,
+local:gfh276,GFH276,,False,
+local:withorwithouttislelizumab,with or without Tislelizumab,,False,
+local:nc6004,NC-6004,,False,
+local:ak112,AK112,,False,"Ivonescimab|Ivonescimab, docetaxel|SMT 112|SMT112"
+local:nabpaclitaxel,Nab-paclitaxel,,True,Nab paclitaxel|Nab- Paclitaxel|nab paclitaxel
+local:paclitaxelmicelles,Paclitaxel Micelles,,False,
+C552150,BMS-690514,C552150,False,panHER
+local:ha12128,HA121-28,,False,
+D000077716,Afatinib,D000077716,False,BIBW 2992|BIBW2992|BiBW 2992|GILOTRIF|GIOTRIF|Giotrif|SOC|SoC|XOVOLTIB
+local:mk0457,MK0457,,False,
+local:wsd0922fu,WSD0922-FU,,False,"WSD0922|WSD0922-FU , Dose level A|WSD0922-FU , Dose level B"
+local:platinumbaseddoubletchemotherapy,platinum-based doublet chemotherapy,,True,
+C533237,STA 9090,C533237,False,Ganetespib|STA-9090
+local:faragpet,F-ARAG PET,,False,18F|F AraG|F-AraG
+local:dzd6008,DZD6008,,False,
+local:atebimetinib,Atebimetinib,,False,IMM-1-104
+local:imm1104modifiedgemcitabinenabpaclitaxel,IMM-1-104 + modified Gemcitabine/nab-Paclitaxel,,False,
+local:imm1104modifiedfolfirinox,IMM-1-104 + modified FOLFIRINOX,,False,
+local:imm1104dabrafenib,IMM-1-104 + dabrafenib,,False,
+local:imm1104pembrolizumab,IMM-1-104 + pembrolizumab,,False,
+local:kn046,KN046,,False,Recombinant Humanized PD-L1
+D000077784,Axitinib,D000077784,False,AG-013736|Inlyta|axitinib Taxol
+C000712767,efineptakin alfa,C000712767,False,NT-I7|rhIL-7-hyFc
+C571826,XL647,C571826,False,KD019|Tesevatinib
+C000718215,amivantamab,C000718215,False,Amivantamab Intravenous|Amivantamab SC|Amivantamab Subcutaneous and Co-Formulated with Recombinant Human Hyaluronidase|JNJ-61186372|RYBREVANT|SC CF
+local:bpi7711,BPI-7711,,False,BPI7711
+local:trastuzumabemtansine,Trastuzumab Emtansine,,False,Kadcyla|T-DM1
+C000719628,dostarlimab,C000719628,False,GSK4057190|TSR-042
+local:alks4230,ALKS 4230,,False,
+C000631724,camrelizumab,C000631724,False,
+C553458,apatinib,C553458,False,
+local:pemetrexeddisodium,Pemetrexed Disodium,,True,
+local:abi007,ABI-007,,False,
+local:pemetrexeddisodiumf,Pemetrexed disodium f,,True,
+C570748,KOS-1584,C570748,False,BMS-878271
+C583360,ficlatuzumab,C583360,False,Ficla
+local:admagea3,Ad-MAGEA3,,False,
+local:mg1magea3,MG1-MAGEA3,,False,
+local:ym155,YM155,,False,
+local:pegylatedendostatinandpaclitaxelcarboplatin,pegylated endostatin and Paclitaxel-Carboplatin,,False,M2ES
+local:placeboandpaclitaxelcarboplatin,Placebo and Paclitaxel-Carboplatin,,True,
+local:es102,ES102,,False,
+C000656314,toripalimab,C000656314,False,
+C543500,naptumomab estafenatox,C543500,False,ABR-217620|Anyara|NAP
+C543332,obinutuzumab,C543332,False,GAZYVA|Gazyva
+C577469,RRx-001,C577469,False,
+D005047,Etoposide,D005047,True,
+D000077146,Irinotecan,D000077146,True,
+local:doxil,Doxil,,False,
+C080625,taxane,C080625,False,
+local:milciclibdose,Milciclib Dose,,False,
+C118739,entinostat,C118739,False,MS-275|SNDX-275
+local:sgn15,SGN-15,,False,
+local:blm07d1,BL-M07D1,,False,
+local:nanocrystallinemegestrolacetatesuspension,Nano-crystalline Megestrol Acetate Suspension,,False,
+local:standardtreatment,standard treatment,,False,
+C000611951,ceralasertib,C000611951,False,AZD6738
+C000613593,durvalumab,C000613593,False,Durvalumab (MEDI-4736)|Durvalumab + Monalizumab|Durvalumab + Oleclumab|Durvalumab + SoC chemotherapy|IMFINZI|IPH5201 + durvalumab + standard chemotherapy|Imfinzi|MEDI4736|MEDI4736 & IMFINZI|MEDI4736 (Durvalumab)|MEDI4736 +Tremelimumab|MEDI4736 in combination with tremelimumab|Medi4736|Monalizumab (IPH2201)|Oleclumab (MEDI-9447)
+local:shra1921adebrelimabshr8068carboplatin,SHR-A1921；Adebrelimab；SHR-8068；carboplatin,,False,
+local:tqa3334,TQ-A3334,,False,
+local:tqa3334anlotinib,TQ-A3334 + Anlotinib,,False,
+local:dualtargetcarnkcells,Dual-target CAR-NK cells,,False,
+local:lymphodepletingchemotherapy,Lymphodepleting chemotherapy,,False,
+C000599789,emibetuzumab,C000599789,False,LY2875358
+D000096662,Ramucirumab,D000096662,False,CYRAMZA|Cyramza|IMC 1121B|IMC-1121B|LY 3009806|LY3009806
+local:gt103,GT103,,False,
+D000077547,Crizotinib,D000077547,False,PF-02341066|Xalkori
+local:pumitamig,Pumitamig,,False,BMS-986545|BNT327|PM8002
+local:scti10,SCT-I10,,False,
+local:adh1,ADH -1,,False,Exherin
+local:doxycline,Doxycline,,False,
+C452423,vandetanib,C452423,False,"SAR390530|ZACTIMA|ZD6474|ZD6474, Vandetanib|Zactima|Zactima TM"
+local:placebotomatchzd6474vandetanib,"Placebo to Match ZD6474, Vandetanib",,True,
+C520704,tremelimumab,C520704,False,IMJUDO
+local:abraxanecarboplatin,Abraxane + carboplatin,,False,
+local:gemcitabinecisplatin,Gemcitabine + cisplatin,,False,Gemcitabine alone|Gemcitabine+Cisplatin|Gemcitabine+cisplatin|Gemzar
+local:gemcitabinecarboplatin,Gemcitabine + carboplatin,,False,Gemcitabine+carboplatin|gemcitabine/carboplatin
+local:pemetrexedcarboplatin,Pemetrexed/Carboplatin,,True,Pemetrexed + Carboplatin|Pemetrexed + carboplatin|Pemetrexed+carboplatin|Pemetrexed/ Carboplatin|pemetrexed /carboplatin
+local:pemetrexedcisplatin,Pemetrexed/Cisplatin,,True,Pemetrexed + Cisplatin|Pemetrexed + cisplatin|Pemetrexed+cisplatin|Pemetrexed/ Cisplatin
+local:cdp791,CDP791,,False,
+C529375,NOV 002,C529375,False,NOV-002
+C000629294,ensartinib,C000629294,False,X-396
+local:auy922,AUY922,,False,
+local:sib003,SI-B003,,False,
+local:or2805,OR2805,,False,
+local:pr610,PR610,,False,
+local:placeboforolaparib,Placebo for Olaparib,,True,
+C531550,olaparib,C531550,False,AZD2281|AZD2281 (Olaparib)|KU-0059436|LYNPARZA|MK-7339
+local:nabpaclitaxelcarboplatin,Nab-paclitaxel + Carboplatin,,False,Nab paclitaxel/Carboplatin|Nab-paclitaxel+carboplatin
+local:pf08046054,PF-08046054,,False,SGN-PDL1V
+local:adebrelimabcombinedwithshr1826combinedwithshr8068,Adebrelimab combined with SHR-1826 combined with SHR-8068,,False,
+local:adebrelimabcombinedwithhrs7058,Adebrelimab combined with HRS-7058,,False,
+local:ty9591,TY-9591,,False,
+local:trx221,TRX-221,,False,
+local:gen725dositinib,GEN-725 + Dositinib,,False,
+local:arq197anderlotinib,ARQ 197 and Erlotinib,,False,
+local:placeboanderlotinib,Placebo and Erlotinib,,True,
+C000710874,ARX788,C000710874,False,ADC
+C000721227,relatlimab,C000721227,False,BMS-986016
+local:ngm707,NGM707,,False,
+local:petosemtamabpembrolizumab,Petosemtamab + Pembrolizumab,,False,
+local:vt122lowdose,VT-122 low dose,,False,
+local:vt122highdose,VT-122 high dose,,False,
+local:nrx194204,NRX194204,,False,
+local:tak931,TAK-931,,False,
+local:jmt203,JMT203,,False,
+local:db1311,DB-1311,,False,BNT324|Elfetabart drozuntecan
+local:lopinavirandritonavir,Lopinavir and Ritonavir,,False,
+D017964,Itraconazole,D017964,False,
+C540278,enzalutamide,C540278,False,Xtandi
+C089740,abiraterone,C089740,False,
+local:sbt6290,SBT6290,,False,
+local:azd1775,AZD1775,,False,MK-1775|Neulasta|pegfiligrastim
+local:azd1775matchingplacebo,AZD1775 Matching Placebo,,True,
+local:ponsegromab,ponsegromab,,False,
+local:placeboforponsegromab,Placebo for ponsegromab,,True,
+local:asp8273,ASP8273,,False,naquotinib mesilate
+local:cyt0851,CYT-0851,,False,
+local:cyt0851incombinationwithgemcitabine,CYT-0851 in combination with gemcitabine,,False,
+local:cyt0851incombinationwithcapecitabine,CYT-0851 in combination with capecitabine,,False,
+local:cyt0851incombinationwithrituximabandbendamustine,CYT-0851 in combination with rituximab and bendamustine,,False,
+C000722655,AMG 757,C000722655,False,Tarlatamab
+local:immunecheckpointinhibitorsordocetaxel,Immune checkpoint inhibitors or docetaxel,,False,
+C582670,alectinib,C582670,False,Alecensa|Alectnib|CH5424802|RO5424802|RO5452802
+C504878,enzastaurin,C504878,False,LY317615
+C561627,dabrafenib,C561627,False,DRB436|GSK2118436
+C560077,trametinib,C560077,False,GSK1120212|Mekinist|TMT212
+local:datodxd,Dato-DXd,,False,DATROWAY|DS 1062a|DS-1062|DS-1062a|Datopotamab Deruxtecan|Datopotamab deruxtecan|Datopotamab deruxtecan (Dato-DXd)|Datroway
+local:sacituzumabgovitecanhziy,Sacituzumab Govitecan-hziy,,False,GS-0132|IMMU-132|hRS7-SN38
+local:pf08634404,PF-08634404,,False,SSGJ-707
+local:sigvotatugvedotin,Sigvotatug Vedotin,,False,PF-08046047|SGN-B6A
+local:pf08046054sgnpdl1v,PF-08046054/SGN-PDL1V,,False,
+local:durvalumabtremelimumab,Durvalumab +Tremelimumab,,False,
+C000632591,pegilodecakin,C000632591,False,LY3500518
+C000622455,AM0010,C000622455,False,
+local:ociperlimab,Ociperlimab,,False,BGB-A1217|WCD118
+local:alcestobart,Alcestobart,,False,LBL-007
+local:a2b530,A2B530,,False,
+local:gb1211,GB1211,,False,
+local:pivanex,Pivanex,,False,
+local:alep02,ALE.P02,,False,
+local:tarloxotinibbromide,tarloxotinib bromide,,False,TH-4000|Tarlox|Tarloxotinib|tarloxotinib
+local:pd1monoclonalantibody,PD-1 Monoclonal Antibody,,False,
+C551803,ibrutinib,C551803,False,PCI-32765
+C000621566,LY3023414,C000621566,False,
+C585161,selinexor,C585161,False,Xpovio
+local:folfiri,FOLFIRI,,False,
+C525726,dacomitinib,C525726,False,PF-00299804
+D004318,Doxycycline,D004318,False,
+local:probiotic,Probiotic,,False,
+local:alclometasonecream,Alclometasone cream,,False,
+local:docetaxelcarboplatinradiotherapydocetaxelgemcitabine,Docetaxel + carboplatin + radiotherapy + docetaxel + gemcitabine,,False,
+local:isatuximabsar650984,Isatuximab SAR650984,,False,Sarclisa
+local:cemiplimabregn2810,Cemiplimab REGN2810,,False,
+C000593334,CB-839,C000593334,False,Telaglenastat|telaglenastat
+local:carboplatinchemotherapy,Carboplatin Chemotherapy,,True,
+local:pemetrexedchemotherapy,Pemetrexed Chemotherapy,,True,
+D003907,Dexamethasone,D003907,True,
+local:ludpi4452,Lu-DPI-4452,,False,177Lu
+C000719848,zimberelimab,C000719848,False,AB122|GS-0122|ZIM
+local:domvanalimab,Domvanalimab,,False,AB154|DOM|GS-0154
+C000590786,lorlatinib,C000590786,False,PF-06463922
+local:yk029a,YK-029A,,False,
+local:ginsenosidehdrippingpills,Ginsenoside H dripping pills,,False,
+local:ginsenosidehdrippingpillsplacebo,Ginsenoside H dripping pills+Placebo,,True,
+local:carboplatinpaclitaxelbevacizumabpf3512676,carboplatin + paclitaxel + bevacizumab + PF-3512676,,True,
+local:gb263t,GB263T,,False,
+D017762,Nadroparin,D017762,False,
+local:armagfh375,ArmA:GFH375,,False,GFH375
+local:neoantigenspecifictcrtcelldrugproduct,Neoantigen specific TCR-T cell drug product,,False,
+C082598,aldesleukin,C082598,False,Proleukin
+local:bh30643,BH-30643,,False,
+local:bh30643combotherapywithcarboplatinpemetrexed,BH-30643 combo therapy with Carboplatin/Pemetrexed,,False,
+local:ibi363,IBI363,,False,
+local:at13387,AT13387,,False,
+C000613976,capmatinib,C000613976,False,INC280
+local:cap71,CAP7.1,,False,
+local:gen1047isabispecificantibodythatinducestcellmediatedcytotoxicityofb7h4positivetumorcells,GEN1047 is a bispecific antibody that induces T-cell mediated cytotoxicity of B7H4-positive tumor cells,,False,DuoBody-CD3-H101GxB7H4
+local:telisotuzumabadizutecan,Telisotuzumab Adizutecan,,False,ABBV-400
+C000719868,budigalimab,C000719868,False,ABBV-181
+C000627807,glesatinib,C000627807,False,MGCD265
+C000611865,sitravatinib,C000611865,False,BGB-9468|MGCD516
+C523184,mocetinostat,C523184,False,MGCD01013|MGCD0103|Mocetinostat - Recommended Dose
+C574276,cobimetinib,C574276,False,Cotellic|GDC-0973|RO5514041|XL518
+local:ro6958688,RO6958688,,False,
+local:cpi444,CPI-444,,False,
+D000069476,Linagliptin,D000069476,False,
+C502936,tocilizumab,C502936,False,
+C583616,ipatasertib,C583616,False,
+C000608132,sacituzumab govitecan,C000608132,False,Trodelvy
+C577155,evolocumab,C577155,False,
+C000730814,Tiragolumab,C000730814,False,MTIG7192A|RO7092284
+local:zanzalintinib,Zanzalintinib,,False,XL092
+local:camonsertib,Camonsertib,,False,
+local:vopratelimab,Vopratelimab,,False,JTX-2011
+local:platinumbasedchemotherapy,Platinum-based chemotherapy,,True,Platinum based chemotherapy
+local:feladilimab,Feladilimab,,False,
+local:placebocomparator,Placebo Comparator,,True,
+C582547,LY2603618,C582547,False,
+local:ds3939a,DS-3939a,,False,
+local:ds1103a,DS-1103a,,False,
+C514428,belagenpumatucel L,C514428,False,Lucanix|belagenpumatucel-L
+local:firstlinechemotherapyagents,First-Line Chemotherapy Agents,,False,
+local:secondlinechemotherapyagents,Second-Line Chemotherapy Agents,,False,
+local:befotertinib,Befotertinib,,False,D-0316
+C000720459,taletrectinib,C000720459,False,AB-106|DS-6051b
+local:pembrolizumabsc,Pembrolizumab SC,,False,
+local:sbt6050,SBT6050,,False,
+C000614160,trastuzumab deruxtecan,C000614160,False,"DS-8201a|ENHERTU|T- Dxd|T-DXd|treatment with IAM1363 or , administered in combination with T-Dxd"
+C000705452,tucatinib,C000705452,False,ARRY-380|ONT-380|TUKYSA
+D000069287,Capecitabine,D000069287,False,"XELODA|Xeloda|treatment with IAM1363 or , administered in combination with capecitabine + trastuzumab|treatment with IAM1363 or , administered in combination with capecitabine + zanidatamab"
+C000589977,rociletinib,C000589977,False,CO-1686
+local:sorafenibpaclitaxelcarboplatin,Sorafenib + Paclitaxel + Carboplatin,,False,
+local:placebopaclitaxelcarboplatin,Placebo + Paclitaxel + Carboplatin,,True,placebo + paclitaxel/carboplatin
+local:elironrasib,Elironrasib,,False,RMC-6291
+local:daraxonrasib,Daraxonrasib,,False,RMC-6236
+local:salirasib,Salirasib,,False,
+local:abt869,ABT-869,,False,
+local:placeboforabt869,Placebo for ABT-869,,True,
+local:amrubicinhydrocloride,Amrubicin hydrocloride,,False,
+local:177lubetabart,177Lu-BetaBart,,False,RV-01
+local:betabartunlabeledbetabart,BetaBart + unlabeled BetaBart,,False,
+local:ly3499446,LY3499446,,False,
+C541220,canakinumab,C541220,False,ACZ885
+local:cs1001monoclonalantibody,CS1001 monoclonal antibody,,False,
+local:cs1001placebo,CS1001 placebo,,True,
+local:cm082plusjs001,CM082 plus JS001,,False,Vorolanib plus Toripalimab
+local:ningetinib,Ningetinib,,False,CT053PTSA
+C532151,IDM 2101,C532151,False,EP-2101|EP2101|IDM-2101|OSE2101|TEDOPI
+local:docetaxelandcarboplatin,docetaxel and carboplatin,,False,
+local:ibr854,IBR854,,False,
+local:vsvifnnis,VSV-IFNβ-NIS,,False,VSV|VSV2|Voyager-V1
+local:ipilimumabnivolumab,ipilimumab + nivolumab,,False,
+local:fl101,FL-101,,False,
+local:shr1210,SHR-1210,,False,"Camrelizumab , Pemetrexed, and Carboplatin|Camrelizumab;Pemetrexed and Carboplatin; Famitinib;|SHR1210"
+local:bp102,BP-102,,False,BP102
+C515276,talactoferrin alfa,C515276,False,TLF|Talactoferrin|recombinant human lactoferrin|recombinant human talactoferrin|rhLF
+local:th9619,TH9619,,False,
+local:trailr1mab,TRAIL-R1 mAb,,False,HGS-ETR1|TRM-1
+local:mvamuc1il2,MVA-MUC1-IL2,,False,
+local:1stlinechemotherapy,1st line Chemotherapy,,False,
+C558660,cabozantinib,C558660,False,CABOMETYX|XL184
+local:paclitaxelandcarboplatin,Paclitaxel and carboplatin,,False,
+local:roginolisib,roginolisib,,False,
+local:recombinanthumanapo2ligand,Recombinant human Apo-2 ligand,,False,AMG 951|Dulanermin|TRAIL|rhApo2L
+local:pd0325901,PD-0325901,,False,
+D000077330,Saline Solution,D000077330,True,Saline|saline
+local:absk043incombinationwithfirmonertinib,ABSK043 in combination with Firmonertinib,,False,
+C530494,sagopilone,C530494,False,BAY86-5302|ZK 219477
+local:dcvacaddontosoc,DCVAC add on to SOC,,False,
+local:dcvacandimmuneenhancersaddontosoc,DCVAC and immune enhancers add on to SOC,,False,
+local:snb101,SNB-101,,False,
+C557213,HM781-36B,C557213,False,HM781-36|Poziotinib
+D000077150,Oxaliplatin,D000077150,False,5-fluorouracil (5-FU)|Modified Folfox|Paclitaxel (albumin-bound)|TSN1611|mFOLFOX
+local:tub040,TUB-040,,False,
+local:bio11006plusstandardofcare,BIO-11006 plus standard of care,,False,
+D059039,Standard of Care,D059039,True,
+local:placebos,Placebos,,True,
+C520962,obatoclax,C520962,False,
+local:placeboosimertinib,Placebo Osimertinib,,True,
+local:f16il2incombinationwithpaclitaxel,F16IL2 in combination with paclitaxel,,False,
+C093788,epothilone B,C093788,False,EPO906|Patupilone
+C000630672,abivertinib,C000630672,False,
+local:placebogefitinib,Placebo Gefitinib,,True,
+local:placeboabivertinib,Placebo Abivertinib,,True,
+local:gimistotug,Gimistotug,,False,BGB-A445
+local:bgb15025,BGB-15025,,False,
+local:placebotoveliparib,Placebo to veliparib,,True,
+local:iov5001,IOV-5001,,False,
+local:gv1001,GV1001,,False,
+local:normalsaline,normal saline,,False,
+local:cerdulatinib,Cerdulatinib,,False,ALXN2075|PRT062070
+D000069283,Rituximab,D000069283,False,MabThera|Rituxan|Rixathon|Ruxience|Truxima
+local:sta4783,STA 4783,,False,
+local:ak138d1,AK138D1,,False,
+local:wj13404,WJ13404,,False,
+local:bpi361175,BPI-361175,,False,
+local:etrumadenant,Etrumadenant,,False,AB928|ETRUMA|GS-0928
+C000707992,lazertinib,C000707992,False,JNJ-73841937|JNJ-73841937 and YH-25448|YH-25448|YH25448
+local:lazertinibmatchingplacebo,Lazertinib-matching placebo,,True,
+local:gefitinibmatchingplacebo,Gefitinib-matching placebo,,True,
+C000707142,tisotumab vedotin,C000707142,False,HuMax-TF-ADC|TIVDAK
+C547825,bavituximab,C547825,False,
+local:sc43,SC-43,,False,
+local:hlx43dose3,HLX43 dose 3,,False,
+local:hlx43dose4,HLX43 dose 4,,False,
+local:hlx43dose5,HLX43 dose 5,,False,
+local:ly3200882,LY3200882,,False,
+C000707607,tepotinib,C000707607,False,Tepmetko
+local:abraxane,Abraxane,,True,
+C000728623,SH-1028,C000728623,False,
+D005672,Fusidic Acid,D005672,False,Verutex
+D004917,Erythromycin,D004917,False,Eritex
+local:fisiogel,Fisiogel,,False,
+C000589393,olaratumab,C000589393,False,IMC-3G3|LY3012207
+C000722210,HLX07,C000722210,False,
+local:hlx07placebo,HLX07 placebo,,True,
+local:paclitaxelornabpaclitaxel,Paclitaxel or Nab-Paclitaxel,,False,
+local:vebreltinib,Vebreltinib,,False,APL-101|Bozitinib|CBI-3103|CBT-101|PLB-1001|PLB1001
+C000706028,sotorasib,C000706028,False,AMG 510|LUMAKRAS|LUMYKRAS|Lumakras|avutometinib and sotorasib|avutometinib and sotorasib and defactinib
+local:mdx2001,MDX2001,,False,
+local:amt116,AMT-116,,False,
+local:investigatorschoiceregimens,Investigator's choice regimens,,True,
+local:savolitinibosimertinib,Savolitinib + Osimertinib,,False,
+local:pemetrexedcisplatincarboplatin,Pemetrexed + Cisplatin /Carboplatin,,True,
+local:plinabulin,Plinabulin,,False,
+local:placebosh1028,Placebo SH-1028,,True,
+local:kos862,KOS-862,,False,
+local:kb707,KB707,,False,
+local:rp1,RP1,,False,
+local:dovitinib,Dovitinib,,False,TKI258
+local:sasanlimabprefilledsyringe,Sasanlimab Prefilled syringe,,False,
+C000601108,encorafenib,C000601108,False,LGX818 (in US)|ONO-7702 (in Japan)
+C581313,binimetinib,C581313,False,ARRY-438162 (in US)|MEK162 (in US)|ONO-7703 (in Japan)|W0074 (in Europe)
+local:sasanlimab,Sasanlimab,,False,
+local:seatgt,SEA-TGT,,False,
+D003520,Cyclophosphamide,D003520,True,
+local:5fluorouracil,5-Fluorouracil,,True,5Fluorouracil
+D000077267,Fulvestrant,D000077267,False,Faslodex
+D002955,Leucovorin,D002955,False,
+local:lovaza,Lovaza,,False,
+C582303,ALT-803,C582303,False,
+local:etbx011,ETBX-011,,False,
+local:etbx021,ETBX-021,,False,
+local:etbx051,ETBX-051,,False,
+local:etbx061,ETBX-061,,False,
+local:gi4000,GI-4000,,False,
+local:gi6207,GI-6207,,False,
+local:gi6301,GI-6301,,False,
+local:hank,haNK,,False,
+local:cbt1,CBT-1,,False,
+local:azd9291dosing,AZD9291 Dosing,,False,
+local:plb1004,PLB1004,,False,Andamertinib
+local:pindololbenzoate,pindolol benzoate,,False,(S)-pindolol|ACM-001.1
+local:placebotopindolol,Placebo to -pindolol,,True,
+local:triapine,triapine,,False,
+D001374,Azacitidine,D001374,False,5-AZA|5-Azacytidine dry powder|NHT102|NHT102-5-AZA
+C000613752,epacadostat,C000613752,False,INCB024360
+C000712522,INCB057643,C000712522,False,
+C000730036,INCB059872,C000730036,False,
+local:sms001,SMS001,,False,
+C000730287,lifileucel,C000730287,False,Autologous Tumor Infiltrating Lymphocytes|GC101 TIL|LN-144|LN-145|LN-145-S1|PD-1-selected TIL|TIL|autologous tumor infiltrating lymphocytes|autologous tumor-infiltrating lymphocytes
+C000726658,JDQ443,C000726658,False,Opnurasib
+local:tno155,TNO155,,False,
+local:ac0010,AC0010,,False,AC0010MA
+local:s8184paclitaxelemulsion,S-8184 Paclitaxel Emulsion,,False,
+C000710748,patritumab deruxtecan,C000710748,False,Fixed dose|HER3-DXd|MK-1022|U3-1402|Up-Titration
+local:eik1001,EIK1001,,False,
+local:ngm120,NGM120,,False,
+C531970,tosedostat,C531970,False,CHR-2797
+D000077157,Sorafenib,D000077157,False,BAY43-9006|Nexavar|Nexavar + carboplatin + paclitaxel
+C551661,ARQ 197,C551661,False,ARQ 197 plus erlotinib|ARQ197|Anti-Cancer Combination Therapy|Tivantinib
+local:pemetrexeddocetaxelorgemcitabine,"Pemetrexed, docetaxel or gemcitabine",,True,
+C514044,talabostat,C514044,False,PT-100
+local:calcitrioldocetaxel,calcitriol + docetaxel,,False,
+local:platinumdoublet,Platinum Doublet,,True,
+local:fianlimab,fianlimab,,False,REGN3767
+local:stx721pfl721,STX-721/PFL-721,,False,3 dose levels|AK129|Escalated|RP2D|STX-721/PFL-721 with platinum-based chemotherapy|dose 1|dose 2
+local:sb8,SB8,,False,
+local:30gobi833100gobi821,30 μg OBI-833/100 μg OBI-821,,False,
+C000729633,glumetinib,C000729633,False,SCC244
+local:cisplatinorcarboplatin,Cisplatin or carboplatin,,True,
+local:pt112,PT-112,,False,
+local:hlx301,HLX301,,False,
+local:xnw27011,XNW27011,,False,ASP546C
+local:shra1811pyrotinibshra1811shr1316,SHR-A1811 & Pyrotinib/SHR-A1811 & SHR-1316,,False,
+local:abi007andcarboplatin,ABI-007 and Carboplatin,,False,
+local:ql1101,QL1101,,False,
+D000069585,Filgrastim,D000069585,False,
+C000611752,bempegaldesleukin,C000611752,False,CD122-Biased Cytokine|NKTR-214
+local:ls301it,LS301-IT,,False,
+local:stx241,STX-241,,False,PFL-241
+C490954,eribulin,C490954,False,ALIMTA|Alimta|E7389|halichrondrin B analog
+local:tpcvinorelbinegemcitabinedocetaxelandpemetrexed,"TPC -Vinorelbine,Gemcitabine,Docetaxel, and Pemetrexed",,False,
+D000077596,Thymalfasin,D000077596,False,Ta1|Thymosin alpha 1|ZADAXIN
+C000609080,gilteritinib,C000609080,False,
+local:bay598862,BAY59-8862,,False,Cytotoxic Taxane
+C000600157,SGN-LIV1A,C000600157,False,ladiratuzumab vedotin
+local:tlk286,TLK286,,False,Telcyta
+local:adagrasibdoseof,Adagrasib dose of,,False,
+local:chemotherapypemetrexed,Chemotherapy: Pemetrexed,,False,
+local:cisplatincarboplatin,cisplatin/carboplatin,,True,
+local:anvumetostat,Anvumetostat,,False,AMG 193
+local:comparatoranvumetostattest,Comparator Anvumetostat Test,,False,
+local:raludotatugderuxtecan,Raludotatug Deruxtecan,,False,DS-6000a|MK-5909|R-DXD|R-DXd
+local:ifinatamabderuxtecan,Ifinatamab Deruxtecan,,False,DS-7300a|I-DXD|I-DXd|MK-2400
+local:rescuemedications,Rescue Medications,,False,
+local:rescuemedication,Rescue medication,,False,
+D000077210,Sunitinib,D000077210,False,SU011248|SUTENT|Sutent|sunitinib malate
+D000077544,Panitumumab,D000077544,False,ABX-EGF|Vectibix
+C067396,efaproxiral,C067396,False,
+local:vinorelbineditartrate,vinorelbine ditartrate,,False,
+local:ak104,AK104,,False,Cadonilimab
+C000723018,sugemalimab,C000723018,False,
+local:axl1717,AXL1717,,False,
+local:wef001,WEF-001,,False,MMAE-Drug Conjugate
+local:erlotinibandbortezomib,erlotinib and bortezomib,,False,
+local:pegylatedrhgcsf,Pegylated rhG-CSF,,False,
+local:placeboandrhgcsf,placebo and rhG-CSF,,True,
+local:abt263,ABT-263,,False,
+local:ssgj706,SSGJ-706,,False,
+local:carboplatinpaclitaxel,Carboplatin/Paclitaxel,,True,Carboplatin/ Paclitaxel
+local:pd1inhibitorchemotherapy,PD-1 Inhibitor + Chemotherapy,,False,
+local:jab21822,JAB-21822,,False,Glecirasib|JAB 21822|glecirasib
+local:azd8205,AZD8205,,False,
+local:azd8205incombinationwithazd9574,AZD8205 in combination with AZD9574,,False,
+local:bbt176qd,"BBT-176, QD",,False,
+local:bbt176bid,"BBT-176, BID",,False,
+local:docetaxelandcisplatinfollowedbyconcurrentchemoradiotherapywithdocetaxelandcisplatinradiotherapy,docetaxel and cisplatin followed by concurrent chemoradiotherapy with docetaxel and cisplatin + radiotherapy,,False,
+local:docetaxelandcisplatinradiotherapyfollowedbydocetaxelandcisplatin,docetaxel and cisplatin + radiotherapy followed by docetaxel and cisplatin,,False,
+local:mavrostobart,Mavrostobart,,False,PT199
+local:gemcitabinenabpaclitaxel,Gemcitabine + nab-Paclitaxel,,False,gemcitabine/nab-paclitaxel
+local:carboplatinpemetrexed,Carboplatin + Pemetrexed,,True,
+local:pembrolizumabcarboplatinpemetrexed,Pembrolizumab + Carboplatin + Pemetrexed,,False,
+local:cs7017,CS-7017,,False,CS7017
+local:camrelizumabpemetrexedandcarboplatinplacebo,Camrelizumab;Pemetrexed and Carboplatin;Placebo,,True,
+C584058,onartuzumab,C584058,False,MetMAb|MetMab|RO5490258
+local:bevacizumabasmyl1402o,Bevacizumab as MYL-1402O,,False,
+local:bevacizumabasavastin,Bevacizumab as Avastin,,False,
+local:asa404,ASA404,,False,
+C530738,CR002,C530738,False,CR-002
+local:hl085vemurafenib,HL-085+Vemurafenib,,False,
+local:sctb41,SCTB41,,False,
+local:d1553,D-1553,,False,
+local:other,Other,,False,
+C518275,TG4010,C518275,False,
+C437683,motexafin gadolinium,C437683,False,MGd and Docetaxtel
+local:volrustomig,Volrustomig,,False,MEDI5752
+C079905,rubitecan,C079905,False,
+local:shr8068adebrelimab,SHR-8068；Adebrelimab,,False,
+local:shr8068adebrelimabandplatinumbasedchemotherapy,SHR-8068；adebrelimab and platinum-based chemotherapy,,False,
+local:adebrelimabplatinumbasedchemotherapy,Adebrelimab；platinum-based chemotherapy,,False,
+D000077204,Temozolomide,D000077204,False,SCH 052365|SCH 52365|TMZ|Temodal|Temodar|Temozolomide and radiotherapy
+local:ro5479599,RO5479599,,False,
+local:epothilone,Epothilone,,False,
+local:atl001,ATL001,,False,
+C525021,figitumumab,C525021,False,"CP 751,871|CP-751,871"
+local:pf3512676erlotinib,PF-3512676 + Erlotinib,,False,
+local:sib001,SI-B001,,False,
+local:star0602,STAR0602,,False,Invikafusp alfa
+D000077211,Zoledronic Acid,D000077211,False,Zometa
+local:quaratusugeneozeplasmid,quaratusugene ozeplasmid,,False,Reqorsa
+local:highintensityfocusedultrasoundincombinationwiththermodox,High Intensity Focused Ultrasound in combination with ThermoDox,,False,HIFU
+C483020,ProMune,C483020,False,CPG 7909|PF-3512676
+C000598580,brigatinib,C000598580,False,ALUNBRIG|AP26113|Alunbrig
+local:nkcells,NK Cells,,False,
+local:nkcellspd1inhibitorpemetrexedasfirstlinemaintenancetherapy,NK cells + PD- 1 inhibitor + pemetrexed as first-line maintenance therapy,,False,
+local:nkcellscetuximabbevacizumabcapecitabineasfirstlinemaintenancetherapy,NK cells + cetuximab/bevacizumab + capecitabine as first-line maintenance therapy,,False,
+local:nkcellspd1inhibitorvegfinhibitorasfirstlinemaintenancetherapy,NK cells + PD- 1 inhibitor + VEGF inhibitor as first-line maintenance therapy,,False,
+local:nkcellspd1inhibitorcapecitabineors1asfirstlinemaintenancetherapy,NK cells + PD- 1 inhibitor + capecitabine or S-1 as first-line maintenance therapy,,False,
+local:nc318,NC318,,False,
+local:jmt101,JMT101,,False,
+local:uft,UFT,,False,
+local:df1001,DF1001,,False,
+D000068256,Darbepoetin alfa,D000068256,False,Aranesp
+local:pembrolizumabvibostolimab,Pembrolizumab/Vibostolimab,,False,MK-7684A|Pembrolizumab/Vibostolimab coformulation
+D019772,Topotecan,D019772,False,Hycamtin + Avastin
+local:amt116cartcells,AMT-116 CAR-T cells,,False,
+local:amt253cartcells,AMT-253 CAR-T cells,,False,
+local:vinorelbinecisplatinradiotherapy,Vinorelbine cisplatin radiotherapy,,False,Navelbine
+C000591844,HMPL-013,C000591844,False,Fruquintinib|HMP-013|fruzaqla
+local:iam217,IAM217,,False,
+local:tqb2450,TQB2450,,False,
+C585471,patritumab,C585471,False,U3-1287
+local:rc148pluspemetrexeddisodiumandcarboplatin,RC148 plus Pemetrexed Disodium and Carboplatin,,False,
+local:tislelizumabpluspemetrexeddisodiumandcarboplatin,Tislelizumab plus Pemetrexed Disodium and Carboplatin,,False,
+local:bbt207,BBT-207,,False,
+local:sulijia,Sulijia,,False,Recombinant endostatin
+local:oleclumab,Oleclumab,,False,MEDI9447
+C000709515,monalizumab,C000709515,False,IPH2201
+local:azd0171,AZD0171,,False,
+local:vt3989,VT3989,,False,
+local:nivolumabipilimumab,Nivolumab & Ipilimumab,,False,
+local:cetuximabplusplatinumbaseddoubletchemotherapy,Cetuximab plus Platinum-based Doublet Chemotherapy,,False,
+local:utidelone,Utidelone,,False,UTD1
+local:hyperacutelungimmunotherapy,HyperAcute-Lung Immunotherapy,,False,Tergenpumatucel-L
+C509139,paclitaxel poliglumex,C509139,False,
+local:nelmastobartanddocetaxel,Nelmastobart and Docetaxel,,False,
+local:bms986205,BMS-986205,,False,
+local:tri611,TRI-611,,False,
+C000730055,navarixin,C000730055,False,MK-7123|SCH 527123
+local:tak500,TAK-500,,False,
+D000069286,Bortezomib,D000069286,False,VELCADE|formerly PS-341
+C568606,PM 01183,C568606,False,Lurbinectedin|PM01183
+local:carboplatinorcisplatin,carboplatin or cisplatin,,True,
+local:doseescalationdoubletcombinationofnktr214nivolumab,Dose Escalation Doublet: Combination of NKTR-214 + nivolumab,,False,
+local:doseexpansiondoubletcombinationofnktr214nivolumab,Dose Expansion Doublet: Combination of NKTR-214 + nivolumab,,False,Paclitaxel (Taxol)
+local:schedulefindingtripletcombinationofnktr214nivolumabipilimumab,Schedule Finding Triplet: Combination of NKTR-214+ nivolumab+ ipilimumab,,False,
+local:doseexpansiontripletcombinationofnktr214nivolumabipilimumab,Dose Expansion Triplet: Combination of NKTR-214+ nivolumab+ ipilimumab,,False,
+local:lns8801smallmoleculeorallybioavailableselectiveagonistofgper,"LNS8801 -Small molecule, orally bioavailable, selective agonist of GPER",,False,
+local:xzp5955,XZP-5955,,False,
+local:bym338activedrug,BYM338 active drug,,False,
+C058703,ranpirnase,C058703,False,Onconase
+local:vmd928,VMD-928,,False,
+local:vmd928andpembrolizumab,VMD-928 and Pembrolizumab,,False,
+local:vebreltinibcombinedwithplatinumbaseddoubletchemotherapy,Vebreltinib combined with platinum-based doublet chemotherapy,,False,
+local:sunvozertinib,Sunvozertinib,,False,DZD9008
+C000718069,MORAb-202,C000718069,False,BMS-986445|Farletuzumab Ecteribulin|Farletuzumab ecteribulin
+D011241,Prednisone,D011241,False,
+D011239,Prednisolone,D011239,False,
+C531958,lenvatinib,C531958,False,E7080|LENVIMA|Lenvima|MK-7902
+local:ilb2109,ILB-2109,,False,
+local:al8326,AL8326,,False,
+C075552,A 503,C075552,False,A503|ADXS-503
+local:shr1701bp102,SHR-1701；BP102,,False,
+local:investigationaldrug,Investigational drug,,False,
+local:db1303bnt323,DB-1303/BNT323,,False,
+C485206,pertuzumab,C485206,False,Perjeta
+D019438,Ritonavir,D019438,False,
+C437188,BMS-275183,C437188,False,
+local:pt523,PT-523,,False,
+C000657359,TAS-114,C000657359,False,
+local:s1,S-1,,False,
+local:bnt326,BNT326,,False,
+local:gotistobart,Gotistobart,,False,BNT316|Inc|ONC-392
+local:tgrx326,TGRX-326,,False,
+local:grtc903,GRT-C903,,False,
+local:grtr904,GRT-R904,,False,
+local:wx0593,WX-0593,,False,FL-006
+local:bms986548,BMS-986548,,False,
+local:mrt2359,MRT-2359,,False,
+local:ypegrhgcsf,YPEG-rhG-CSF,,False,
+local:pegrhgcsf,PEG-rhG-CSF,,False,
+local:befotertinibicotinibplacebo,Befotertinib + Icotinib placebo,,True,
+local:icotinibbefotertinibplacebo,Icotinib + Befotertinib placebo,,True,
+local:vobramitamabduocarmazine,vobramitamab duocarmazine,,False,MGC018
+C557414,cixutumumab,C557414,False,IMC-A12|LY3012217
+C000632826,sintilimab,C000632826,False,IBI308
+local:topotecandocetaxelcombination,Topotecan/Docetaxel combination,,False,
+local:visugromab,Visugromab,,False,CTL-002|Visugromab RDE|recommended dose for expansion
+local:matchingplaceboforvisugromab,Matching placebo for visugromab,,True,
+local:carboplatinauc5,Carboplatin AUC 5,,True,Carboplatin AUC-5
+local:shr2554shra2102,SHR2554; SHR-A2102,,False,
+local:shr2554adabelimumab,SHR2554; Adabelimumab,,False,
+local:shr2554shr1701,SHR2554; SHR-1701,,False,
+local:cdx1401incombinationwithresiquimodandorpolyiclc,CDX-1401 in combination with Resiquimod and/or Poly-ICLC,,False,
+local:cdx1401,CDX-1401,,False,
+C402365,resiquimod,C402365,False,
+C019531,poly ICLC,C019531,False,poly-ICLC
+C095887,exatecan,C095887,False,
+local:zongertinib,Zongertinib,,False,BI 1810631|Hernexeos
+local:fhnd9041,FHND9041,,False,
+local:m701pleural,M701 pleural,,False,
+local:cisplatinpleural,Cisplatin pleural,,True,
+C000619734,nazartinib,C000619734,False,EFG816|EGF816
+local:placeboty9591,placebo TY-9591,,True,
+local:bms986523,BMS-986523,,False,
+C081895,tacedinaline,C081895,False,
+local:dribblevaccine,DRibble vaccine,,False,
+D000077271,Imiquimod,D000077271,False,Aldara
+local:uv1syntheticpeptidevaccineandgmcsf,UV1 synthetic peptide vaccine and GM-CSF,,False,GM-CSF|Leukine|UV1
+local:hpvvaccine,HPV vaccine,,False,Ceravix
+local:immunekillercells,Immune Killer Cells,,False,IKC
+C000729737,Opdualag,C000729737,False,Nivolumab-relatlimab
+local:pemetrexedorgemcitabineorpaclitaxelordocetaxel,Pemetrexed or gemcitabine or paclitaxel or docetaxel,,True,
+C000656166,selpercatinib,C000656166,False,LOXO-292|LY3527723|Loxo-292|Retevmo|Retsevmo
+local:foretinib,Foretinib,,False,
+local:savolitinib,Savolitinib,,False,AZD6094|HMPL-504|hmpl-504|volitinib
+C577122,utomilumab,C577122,False,PF-05082566
+local:pf04518600,PF-04518600,,False,
+local:pd0360324,PD 0360324,,False,
+local:vidutolimod,vidutolimod,,False,CMP-001
+local:belrestotug,Belrestotug,,False,EOS884448|GSK4428859A
+C509922,brivanib,C509922,False,BMS-582664
+D000077341,Lapatinib,D000077341,False,GW572016
+local:bavituximabpluspaclitaxelandcarboplatin,bavituximab plus paclitaxel and carboplatin,,False,
+local:ilkn421h,ILKN421H,,False,
+C000709231,cc-486,C000709231,False,AZA
+C533178,aflibercept,C533178,False,AVE0005|FOLFIRI Protocol|VEGF trap|ZALTRAP|Zaltrap|ziv-aflibercept
+local:mrg002,MRG002,,False,
+C000711728,spartalizumab,C000711728,False,PDR001
+local:lag525,LAG525,,False,
+local:investigationaldrughlx37dose1q3w,"Investigational drug: HLX37 dose1, , Q3W",,False,
+local:investigationaldrughlx37dose2q3w,"Investigational drug: HLX37 dose2, , Q3W",,False,
+local:db1311bnt324,DB-1311/BNT324,,False,
+local:db1305bnt325,DB-1305/BNT325,,False,
+local:placebodocetaxel,"Placebo, docetaxel",,True,
+C000596794,NEO212,C000596794,False,POH-TMZ
+C559147,regorafenib,C559147,False,Stivagra
+local:keynatinib,Keynatinib,,False,TL007
+local:cisplatinetoposide,Cisplatin/ Etoposide,,True,
+D019833,Genistein,D019833,False,7-dihydroxy-3-(4-hydroxyphenyl)-chromen-4-one|BIO 300 Suspension
+C081294,satraplatin,C081294,False,
+local:luveltamabtazevibulin,Luveltamab tazevibulin,,False,STRO-002|luvelta
+local:inv8989,INV-8989,,False,
+local:shra1811,SHR-A1811,,False,
+local:pd1pdl1inhibitorspemetrexedpaclitaxelcarboplatincisplatin,PD-1/PD-L1 inhibitors、Pemetrexed/ Paclitaxel、Carboplatin/ Cisplatin,,False,
+local:incb099280,INCB099280,,False,
+local:hs20093,HS-20093,,False,GSK5764227|Ris-Rez|Risvutatug Rezetecan
+local:adebrelimab,Adebrelimab,,False,
+local:absk043incombinationwithosimertinib,ABSK043 in combination with Osimertinib,,False,
+local:df9001,DF9001,,False,
+local:mek162,MEK162,,False,
+local:bp102paclitaxelcarboplatin,"BP102, paclitaxel, carboplatin",,False,
+local:avastinpaclitaxelcarboplatin,"Avastin, paclitaxel, carboplatin",,False,
+C408162,oblimersen,C408162,False,
+local:oc001,OC-001,,False,
+local:drugoc001incombinationwithavelumab,Drug: OC-001 in Combination with Avelumab,,False,
+local:th302combinationwithpemetrexed,TH-302 combination with pemetrexed,,False,
+local:matchedplaceboincombinationwithpemetrexed,Matched placebo in combination with pemetrexed,,True,
+local:divarasib,Divarasib,,False,GDC-6036|RO743584|RO7435846
+local:dzd9008plusbevacizumab,DZD9008 plus Bevacizumab,,False,DZD9008+AZD4205|Inapplicable
+local:docetaxelandcisplatin,docetaxel and cisplatin,,False,
+local:drugfurmonertinib,Drug: Furmonertinib,,False,
+C000708510,repotrectinib,C000708510,False,BMS-986472|TPX-0005
+local:fmc376,FMC-376,,False,
+local:hyperacutelungcancervaccine,HyperAcute-Lung Cancer Vaccine,,False,HAL-1|HAL-2|HAL-3
+D017374,Paroxetine,D017374,False,
+local:rgdk5,RGD-K5,,False,F-18
+local:tqb2922,TQB2922,,False,
+local:gv200251,GV20-0251,,False,
+local:trs003,TRS003,,False,
+local:chinaapprovedbevacizumab,China-approved Bevacizumab,,False,
+local:val401,VAL401,,False,Risperidone lipid formulation
+local:tqb2450chemotherapy,TQB2450 + Chemotherapy,,False,
+local:tqb2450anlotinib,TQB2450 + Anlotinib,,False,
+local:cm24andnivolumabdoseescalation,CM-24 and Nivolumab - Dose Escalation,,False,
+local:cm24nivolumabnabpaclitaxelandgemcitabineexpansion,"CM-24, Nivolumab, Nab paclitaxel and Gemcitabine - Expansion",,False,
+local:cm24nivolumabandnaliri5fulvexpansion,"CM-24, Nivolumab, and Nal-IRI/5-FU/LV - Expansion",,False,
+local:nivolumabnabpaclitaxelandgemcitabineexpansion,"Nivolumab, Nab paclitaxel and Gemcitabine - Expansion",,False,
+local:nivolumabandnaliri5fulvexpansion,Nivolumab and Nal-IRI/5-FU/LV - Expansion,,False,
+local:sctb14,SCTB14,,False,
+local:gfh925,GFH925,,False,
+local:erlotiniborgefitinib,erlotinib or gefitinib,,False,
+local:bms986207,BMS-986207,,False,
+local:tqb3525osimertinib,"TQ-B3525 , Osimertinib",,False,
+local:mk0683vorinostatsuberoylanilidehydroxamicacid,"MK0683, vorinostat, Suberoylanilide Hydroxamic Acid",,False,SAHA
+local:durationoftreatmentduringeachtreatmentcycletreatmentisadministeredtwicedailyfor14daysfollowedby7daysofrestforatotalof10cycles,"Duration of Treatment - During each treatment cycle, treatment is administered twice daily for 14 days, followed by 7 days of rest for a total of 10 cycles",,False,
+local:sys6010,SYS6010,,False,
+local:rp2dofplb1004oncedailycombinedwithplatinumbasedchemotherapy,RP2D of PLB1004 once daily Combined with Platinum-Based Chemotherapy,,False,
+local:camrelizumabfamitinib,camrelizumab + famitinib,,False,
+local:firmonertinibmesilate,Firmonertinib Mesilate,,False,
+C000709247,zipalertinib,C000709247,False,CLN-081|TAS6417
+local:cypcocktail,CYP Cocktail,,False,
+local:transportercocktail,Transporter Cocktail,,False,
+local:hc010,HC010,,False,
+local:av299gefitinib,AV-299 + gefitinib,,False,Formerly SCH 900105|Other name: ficlatuzumab
+local:rc148pluscarboplatinandpaclitaxel,RC148 plus Carboplatin and Paclitaxel,,False,
+local:tislelizumabpluscarboplatinandpaclitaxel,Tislelizumab plus Carboplatin and Paclitaxel,,False,
+local:chemotherapyregimen1,Chemotherapy Regimen 1,,False,
+local:chemotherapyregimen2,Chemotherapy Regimen 2,,False,
+local:hs110vaccine,HS110 vaccine,,False,
+local:surgerycombinedwithradp53genetherapy,Surgery combined with rAd-p53 gene therapy,,False,
+C490492,ABT751,C490492,False,ABT-751
+local:bdc1001,BDC-1001,,False,
+C487932,neratinib,C487932,False,HKI-272|Nerlynx
+local:cp383,CP-383,,False,
+local:sosimerasibincombinationwithin10018,Sosimerasib in combination with IN10018,,False,
+local:tislelizumabcarboplatinpemetrexed,Tislelizumab + Carboplatin + Pemetrexed,,False,
+local:directanticoagulant,Direct Anticoagulant,,False,DOAC
+local:lowmolecularweightheparin,Low Molecular Weight Heparin,,False,LMWH
+C000626414,SRA737,C000626414,False,
+local:flx475,FLX475,,False,tivumecirnon
+local:comparatorblindedridaforolimus,Comparator: Blinded Ridaforolimus,,False,AP23573|Deforolimus (until May|Lead-In Ridaforolimus|MK-8669
+local:comparatorblindedplacebo,Comparator: Blinded Placebo,,True,
+local:tng456,TNG456,,False,
+local:br790tislelizumab,BR790+Tislelizumab,,False,
+local:gb268,GB268,,False,
+local:h002,H002,,False,
+local:cp868596docetaxel,"CP-868,596 + docetaxel",,False,
+local:ag013736docetaxel,AG-013736 + docetaxel,,False,
+local:cp868596ag013736docetaxel,"CP-868,596 + AG-013736 + docetaxel",,False,
+local:euavastin,EU Avastin,,False,
+local:bat1706,BAT1706,,False,
+local:transconil2,TransCon IL-2 β/γ,,False,
+local:chemotherapydrug,Chemotherapy drug,,False,
+local:transcontlr78agonist,TransCon TLR7/8 Agonist,,False,
+local:favezelimab,Favezelimab,,False,MK-4280
+local:quavonlimab,Quavonlimab,,False,MK-1308
+local:lenvatinibenvafolimab,Lenvatinib + Envafolimab,,False,
+local:lenvatinibmatchedplacebo,Lenvatinib matched placebo,,True,
+local:bsc,BSC,,False,
+local:calderasib,Calderasib,,False,MK-1084
+C116963,belotecan,C116963,False,Camtobell inj
+C000596341,BIW-8962,C000596341,False,
+C547106,ostarine,C547106,False,GTx-024|enobosarm
+local:pemetrexedcarboplatinorcisplatinwithorwithoutsintilimab,Pemetrexed+（carboplatin or Cisplatin）with or without Sintilimab,,True,
+local:bevacizumabpfizer,Bevacizumab-Pfizer,,False,
+local:iam1363,IAM1363,,False,
+C000726995,zanidatamab,C000726995,False,JZP598|ZIIHERA|ZW25
+local:sym004,Sym004,,False,
+local:io102,IO102,,False,
+C000622746,zenocutuzumab,C000622746,False,MCLA-128|MCLA-129|bispecific
+local:docetaxelddp,Docetaxel/DDP,,False,
+local:docetaxelgemcitabine,docetaxel/gemcitabine,,False,
+local:gemcitabineeloxatin,gemcitabine/Eloxatin,,False,GEMOX
+local:bt001,BT-001,,False,
+local:pdclung01,PDC*lung01,,False,
+local:alimtaproduct,Alimta Product,,False,
+local:bebt109,BEBT-109,,False,KCBT-1083
+local:nelistotug,Nelistotug,,False,GSK6097608
+C546618,zalutumumab,C546618,False,
+local:vx152503avelumab,VX15/2503 + avelumab,,False,
+local:carboplatinauc6,Carboplatin AUC-6,,True,Carboplatin AUC6
+local:carboplatinauc2,Carboplatin AUC2,,True,
+local:satraplatinincombinationwithpaclitaxel,Satraplatin in combination with Paclitaxel,,False,
+C000718108,aumolertinib,C000718108,False,Almonertinib|Almonertinib Mesilate|EQ143|HS-10296|almonertinib
+local:cc90011,CC-90011,,False,
+local:recombinantantivegfr2fullyhumanmonoclonalantibody,Recombinant anti-VEGFR2 fully human monoclonal antibody,,False,JY025
+local:sys6090pemetrexedplatinumbasedchemotherapy,SYS6090 + pemetrexed + platinum-based chemotherapy,,False,
+local:sys6090paclitaxelplatinumbasedchemotherapy,SYS6090 + paclitaxel + platinum-based chemotherapy,,False,
+local:sys6090docetaxel,SYS6090 + docetaxel,,False,
+local:sys6090pemetrexedbevacizumabplatinumbasedchemotherapy,SYS6090 + pemetrexed + bevacizumab + platinum-based chemotherapy,,False,
+local:sys6090sys6010,SYS6090 + SYS6010,,False,
+local:sys6090etoposideplatinumbasedchemotherapy,SYS6090 + etoposide + platinum-based chemotherapy,,False,
+local:sys6090chemotherapyorotheranticancertherapy,SYS6090 + chemotherapy or other anticancer therapy,,False,
+C000718190,adagrasib,C000718190,False,BMS-986503|KRAZATI|Krazati|MRTX849|Pemrolizumab|VS-6766|avutometinib|avutometinib (VS-6766) and VS-6063|avutometinib and Defactinib|avutometinib and adagrasib
+local:medi575,MEDI-575,,False,
+local:bay2927088formulationa,BAY2927088_formulation A,,False,
+local:bay2927088formulationb1,BAY2927088_formulation B_1,,False,
+local:bay2927088formulationb2,BAY2927088_formulation B_2,,False,
+local:bay2927088formulationb3,BAY2927088_formulation B_3,,False,
+local:b1962,B1962,,False,
+local:rhuph20,rHuPH20,,False,ENHANZE
+local:prt3789,PRT3789,,False,
+local:shr1826,SHR-1826,,False,
+local:adebelimab,Adebelimab,,False,SHR-1316
+local:shr9839,SHR-9839,,False,
+local:shr8068,SHR-8068,,False,
+local:ametinib,Ametinib,,False,
+local:m1774,M1774,,False,Tuvusertib
+local:donorderivednkcell,donor-derived NK cell,,False,
+local:pf06439535,PF-06439535,,False,
+local:spartalizumabplacebo,spartalizumab placebo,,True,
+local:tavoceptincombinationwithcisplatinandeitherdocetaxelorpaclitaxel,Tavocept in combination with cisplatin and either docetaxel or paclitaxel,,False,BNP7787|Dimesna|LP-300|Tavocept
+local:placeboincombinationwithcisplatinanddocetaxelorpaclitaxel,Placebo in combination with cisplatin and docetaxel or paclitaxel,,True,
+local:br790anlotinib,BR790+anlotinib,,False,
+local:uliledlimab,Uliledlimab,,False,
+local:standardplatinumbasedchemotherapy,Standard platinum-based chemotherapy,,False,
+C024352,fludarabine,C024352,False,Fludara
+local:cishinactivatedtil,CISH Inactivated TIL,,False,
+D007376,Interleukin-2,D007376,False,
+local:ezatiostat,ezatiostat,,False,Telintra
+local:onm100,ONM-100,,False,
+C000604577,AZD3759,C000604577,False,
+C542017,ACE-011,C542017,False,Sotatercept
+local:tqb3101,TQ-B3101,,False,
+local:placeboaumolertinib,Placebo Aumolertinib,,True,
+local:placebomatchinglenvatinib,Placebo matching lenvatinib,,True,
+local:livmoniplimab,Livmoniplimab,,False,ABBV-151
+local:tateandpembrolizumab,TATE and pembrolizumab,,False,TATE: Trans-arterial Tirapazamine Embolization
+local:tas102pill,TAS-102 pill,,False,LONSURF
+local:regorafenibpill,Regorafenib Pill,,False,STIVARGA
+D000077610,Bexarotene,D000077610,False,
+C488777,romiplostim,C488777,False,AMG 531|Nplate
+local:gi101,GI-101,,False,
+local:gi101a,GI-101A,,False,
+local:avid100,AVID100,,False,
+local:xtx501,XTX501,,False,
+local:incb054329,INCB054329,,False,
+C000723331,lirilumab,C000723331,False,BMS-986015|IPH2102
+local:dotapcholtusc2,DOTAP:Chol-TUSC2,,False,DOTAP:Cholesterol-TUSC2 Liposome Complex
+D004155,Diphenhydramine,D004155,False,Benadryl|Benylin Cough Syrup [OTC]
+local:azd1775placebo,AZD1775 Placebo,,True,
+local:antimitoticagent,Antimitotic Agent,,False,
+local:ibi305,IBI305,,False,
+local:placebo1,Placebo1,,True,
+local:placebo2,Placebo2,,True,
+D004999,Amifostine,D004999,False,
+local:can04,CAN04,,False,nadumolimab|nadunolimab
+local:dtx,DTX,,False,
+local:gc,G/C,,False,GC|Gemcitabine and cisplatin
+local:setidegrasib,Setidegrasib,,False,ASP3082
+local:bestsupportivecare,Best Supportive Care,,True,
+local:ak105,AK105,,False,
+local:etx929doseescalation,ETX-929 dose escalation,,False,
+local:etx929doseescalationincombinationwithcetuximab,ETX-929 dose escalation in combination with cetuximab,,False,
+local:zipalertinibmatchingplacebo,Zipalertinib Matching-placebo,,True,
+local:drughyperacutelungcancercellvaccine,Drug: Hyperacute Lung Cancer Cell Vaccine,,False,
+local:ipi504,IPI-504,,False,IPI 504 plus Docetaxel|retaspimycin
+local:placeboplusdocetaxel,Placebo plus Docetaxel,,True,
+local:stk012,STK-012,,False,
+local:pembrolizumabkeytruda,pembrolizumab KEYTRUDA,,False,
+C000723779,quemliclustat,C000723779,False,
+local:platinumbaseddoublet,Platinum-Based Doublet,,True,
+D059248,Chemoradiotherapy,D059248,False,DDP|VP16
+local:s095035,S095035,,False,
+local:tng462,TNG462,,False,
+local:hlx26,HLX26,,False,
+local:bcd100,BCD-100,,False,
+C552526,TH 302,C552526,False,TH-302
+local:hs10370,HS-10370,,False,
+local:kla167,KL-A167,,False,
+local:vx001,Vx-001,,False,
+local:allostim,AlloStim,,False,
+local:pro95780,PRO95780,,False,
+local:viagenpumatucell,Viagenpumatucel-L,,False,HS-110
+local:jab3312,JAB-3312,,False,
+C584510,defactinib,C584510,False,VS-6063
+local:ql1706,QL1706,,False,Iparomlimab and Tuvonralimab|PSB205
+local:shr1701famitinib,SHR-1701，Famitinib,,False,
+C000723862,SHR-1701,C000723862,False,
+local:egfrtkiinhibitorbasedoninvestigatorschoice,EGFR-TKI inhibitor based on investigator's choice,,False,
+local:shra2102,SHR-A2102,,False,
+local:alomnertinibmesilate,Alomnertinib Mesilate,,False,
+local:furmonertinimesilate,Furmonertini Mesilate,,False,
+local:lg00313112,LG00313112,,False,
+local:rilogrotug,Rilogrotug,,False,
+local:es101,ES101,,False,
+local:bt5528,BT5528,,False,
+local:gen1042,GEN1042,,False,
+local:5fu,5-FU,,False,
+local:vb10neo,VB10.NEO,,False,
+local:jk08,JK08,,False,
+local:lenvatinibpill,Lenvatinib Pill,,False,
+local:regn5093,REGN5093,,False,davutamig
+local:dm005,DM005,,False,
+local:enlonstobart,Enlonstobart,,False,SG001
+local:toripalimabplatinumbaseddoubletchemotherapy,Toripalimab ±+platinum-based doublet chemotherapy,,False,
+local:jyp0322,JYP0322,,False,
+local:recombinanthumanerythropoietin,recombinant human erythropoietin,,False,rHuEPO
+local:askc202,ASKC202,,False,
+local:askc202placebo,ASKC202 placebo,,True,
+local:osimertinibplacebo,osimertinib placebo,,True,
+local:limertinib,Limertinib,,False,
+local:limertinibplacebo,limertinib placebo,,True,
+local:tpx0046,TPX-0046,,False,
+local:sym015,Sym015,,False,
+local:absk061absk043,ABSK061 + ABSK043,,False,
+local:absk061absk043incombinationwithcapox,ABSK061+ABSK043 in combination with CAPOX,,False,
+local:marlotamig,Marlotamig,,False,REGN7075
+local:regn10597,REGN10597,,False,
+local:incb086550,INCB086550,,False,
+C000718170,itacitinib,C000718170,False,
+C000603457,INCB039110,C000603457,False,
+local:cp675206,"CP-675,206",,False,
+local:bay3713372,BAY 3713372,,False,
+local:bms986490,BMS-986490,,False,
+local:bms986504,BMS-986504,,False,MRTX1719|Navlimetostat
+local:batabulin,batabulin,,False,
+C503948,S 3304,C503948,False,S-3304
+local:metronomiccyclophosphamide,Metronomic Cyclophosphamide,,False,
+C533410,eprenetapopt,C533410,False,APR-246 + Pembrolizumab
+local:hb1801,HB1801,,False,
+local:antimuc1cartcells,anti-MUC1 CAR T Cells,,False,
+local:hb1801docetaxelalbuminbound,"HB1801 (docetaxel, albumin-bound）",,False,
+local:gme751,GME751,,False,
+local:keytrudaeu,Keytruda-EU,,False,
+local:jskn016,JSKN016,,False,
+local:alimtaortaxotere,Alimta or Taxotere,,False,
+local:shr1701pemetrexeddisodiumcisplatincarboplatinbevacizumab,SHR-1701 + Pemetrexed Disodium + cisplatin/carboplatin + bevacizumab,,False,
+local:placeboshr1701pemetrexeddisodiumcisplatincarboplatin,Placebo + SHR-1701 + Pemetrexed Disodium+ cisplatin/carboplatin,,True,
+local:placebo1placebo2pemetrexeddisodiumcisplatincarboplatin,Placebo 1 + Placebo 2 +Pemetrexed Disodium + cisplatin/carboplatin,,True,
+local:ro4929097,RO4929097,,False,
+local:eusourcedkeytruda,EU-sourced Keytruda,,True,
+local:ussourcedkeytruda,US-sourced Keytruda,,True,
+D008139,Loperamide,D008139,False,
+C498209,AEG 35156,C498209,False,AEG35156
+local:alkotinib,Alkotinib,,False,ZG0418
+local:osi906,OSI-906,,False,
+local:seliciclib,seliciclib,,False,CYC202
+local:azd4635,AZD4635,,False,
+local:env501,ENV-501,,False,
+C000590234,racotumomab,C000590234,False,1E10
+D002117,Calcitriol,D002117,False,DN-101 - Drug
+local:secondlinechemotherapy,Second-Line Chemotherapy,,False,
+local:kn046placebo,KN046 placebo,,True,
+local:eftilagimodalpha,eftilagimod alpha,,False,IMP321|LAG-3Ig|efti|eftilagimod alfa
+local:mk4830,MK-4830,,False,
+local:mk0482,MK-0482,,False,
+local:mrx0518,MRx0518,,False,
+C114062,BBR 3464,C114062,False,
+local:ct2103carboplatin,CT-2103/carboplatin,,False,
+C115354,lonafarnib,C115354,False,SARASAR
+local:egfvaccine,EGF Vaccine,,False,
+C000626518,tovorafenib,C000626518,False,DAY101
+D000077337,Vorinostat,D000077337,False,MK0683|Zolinza
+local:6thio2deoxyguanosine,6-Thio-2'-Deoxyguanosine,,False,6-thio-dG|THIO|ateganosine
+local:carboplatinpluspaclitaxel,Carboplatin plus Paclitaxel,,True,
+local:sht00268c,SH T00268C,,False,
+local:ptk787zk222584,PTK787/ ZK 222584,,False,
+local:silevertinib,silevertinib,,False,BDTX-1535
+local:abp215,ABP 215,,False,
+local:telisotuzumabadizutecanplusrc148,Telisotuzumab adizutecan plus RC148,,False,ABBV-1480
+local:armcgfh375,Arm C:GFH375,,False,
+local:recombinantprameproteincombinedwiththeas15adjuvantsystemgsk2302032a,Recombinant PRAME protein combined with the AS15 Adjuvant System GSK2302032A,,False,
+local:zelenectidepevedotin,Zelenectide pevedotin,,False,BT8009
+C545685,niraparib,C545685,False,
+local:mil60,mil60,,False,No other intervention name
+local:tiragolumabmatchingplacebo,Tiragolumab Matching Placebo,,True,
+local:gen009adjuvantedvaccine,GEN-009 Adjuvanted Vaccine,,False,
+local:tc510,TC-510,,False,
+local:shr1020plusdocetaxel,SHR1020 plus Docetaxel,,False,
+local:blu924,BLU-924,,False,SAR449336
+local:st067,ST-067,,False,
+C542292,IT-101,C542292,False,"CPT|CRLX101|Camptothecin conjugated to a linear, cyclodextrin-based polymer|NLG207"
+local:platinumgemcitabine,Platinum + Gemcitabine,,True,
+local:hec169096,HEC169096,,False,
+local:amg820andpembrolizumab,AMG820 and pembrolizumab,,False,
+local:g1t38,G1T38,,False,Lerociclib
+local:neo201incombinationwithpembrolizumab,NEO-201 in combination with pembrolizumab,,False,
+local:jyp0015,JYP0015,,False,
+local:nanrilkefuspalfa,Nanrilkefusp Alfa,,False,SOT101
+local:pank003cellcombinedwithstandardpostoperativeadjuvantchemotherapy,PANK-003 cell combined with standard postoperative adjuvant chemotherapy,,False,
+local:glumetinibplacebo,Glumetinib Placebo,,True,
+local:placeboforlenvatinib,Placebo for lenvatinib,,True,
+local:absk043incombinationwithglecirasib,ABSK043 in combination with Glecirasib,,False,
+C000621033,napabucasin,C000621033,False,BB608|BBI-608|BBI608
+local:lgx818,LGX818,,False,
+local:tlk286cisplatin,"TLK286, cisplatin",,False,
+local:or502,OR502,,False,
+C511404,ZD4054,C511404,False,Zibotentan
+local:bms986449,BMS-986449,,False,
+local:smp3124lp,SMP3124LP,,False,
+C093875,montelukast,C093875,False,
+D008727,Methotrexate,D008727,False,
+local:vopimetostat,vopimetostat,,False,
+local:eras0015,ERAS-0015,,False,
+local:s095018,S095018,,False,
+local:s095024,S095024,,False,
+local:s095029,S095029,,False,
+local:s095018recommendeddoseexpansion,S095018 Recommended Dose Expansion,,False,RDE
+local:s095024rde,S095024 RDE,,False,
+local:s095029rde,S095029 RDE,,False,
+local:combinationcarboplatinandpaclitaxel,Combination carboplatin and paclitaxel,,False,
+local:ag2037,AG2037,,False,
+local:hx008,HX008,,False,
+local:navtemadlin,Navtemadlin,,False,KRT-232
+local:navtemadlinplacebo,Navtemadlin Placebo,,True,
+local:hyperpolarizedxenonmri,Hyperpolarized xenon MRI,,False,
+local:alecensaalectinib,ALECENSA - alectinib,,False,
+C518477,BI 2536,C518477,False,
+local:tak186,TAK-186,,False,MVC-101
+local:ty1091,TY-1091,,False,
+local:theplacebo,The placebo,,True,
+local:oshadidandoshadir,Oshadi D and Oshadi R,,False,
+local:careseng1370,Careseng 1370,,False,
+local:obx115,OBX-115,,False,
+local:ak146d1,AK146D1,,False,
+local:platinumchemotherapy,Platinum chemotherapy,,True,
+local:almonertinibcombinedwithshr1701,Almonertinib combined with SHR-1701,,False,
+local:idp001,IDP-001,,False,
+local:dcctl,DC-CTL,,False,
+local:cisplatinum,Cis-platinum,,False,cisplatinum
+local:mkc1,MKC-1,,False,
+local:rtx224,RTX-224,,False,
+local:investigatorschoiceofplatinumagent,Investigator's choice of platinum agent,,True,
+local:nc762,NC762,,False,
+local:sgn15docetaxel,"SGN-15, Docetaxel",,False,
+local:incagn01876,INCAGN01876,,False,
+local:hycamtin,HYCAMTIN,,False,
+local:duravalumab,Duravalumab,,False,
+local:au007,AU-007,,False,
+local:ide397,IDE397,,False,
+local:dcik,D-CIK,,False,
+local:saf189s,SAF-189s,,False,foritinib succinate
+C584390,famitinib,C584390,False,
+local:pazopanibandpemetrexed,pazopanib and pemetrexed,,False,
+local:pemetrexedandcisplatin,pemetrexed and cisplatin,,True,
+local:gfh018,GFH018,,False,
+local:bl0020,BL0020,,False,
+local:rmc4630,RMC-4630,,False,SAR442720
+local:pi88,PI-88,,False,
+local:bind014,BIND-014,,False,
+local:pf07248144,PF-07248144,,False,
+D000077289,Letrozole,D000077289,False,Femara
+C500026,palbociclib,C500026,False,Ibrance
+local:pf07220060,PF-07220060,,False,
+local:pf07850327arv471vepdegestrant,"PF-07850327, ARV-471, vepdegestrant",,False,
+local:utidelonecombinedwithbevacizumab,Utidelone combined with Bevacizumab,,False,
+local:paratoluenesulfonamide,Para-Toluenesulfonamide,,False,PTS
+local:al2846,AL2846,,False,
+C000722772,AZD5305,C000722772,False,
+local:camizestrant,Camizestrant,,False,
+local:standardchemotherapy,Standard chemotherapy,,False,
+C000607349,entrectinib,C000607349,False,RO7102122|RXDX-101|Rozlytrek
+local:ndi101150,NDI-101150,,False,
+C117959,sapacitabine,C117959,False,CYC682
+local:tak117,TAK-117,,False,MLN1117
+local:18falfatide,18F-Alfatide,,False,
+local:18ffdg,18F-FDG,,False,
+local:pegylatedfilgrastim,Pegylated filgrastim,,False,
+local:cx2009,CX-2009,,False,
+D000068338,Everolimus,D000068338,False,Afinitor|RAD001
+C554537,conatumumab,C554537,False,AMG 655
+local:iov4001,IOV-4001,,False,
+local:ngrhtnf,NGR-hTNF,,False,
+C549678,CT-322,C549678,False,BMS-844203
+local:bevacizumabplacebo,Bevacizumab placebo,,True,
+C529350,LY 2181308,C529350,False,LY2181308
+local:atx295,ATX-295,,False,
+local:atx295andbevacizumab,ATX-295 and bevacizumab,,False,
+local:pemetrexedincombinationwithgemcitabine,Pemetrexed in combination with gemcitabine,,True,
+C545357,antroquinonol,C545357,False,Hocena
+local:hlx208,HLX208,,False,
+local:milsnsclc,MILs - NSCLC,,False,Marrow Infiltrating Lymphocytes
+D000068581,Tadalafil,D000068581,False,
+local:ctp16,CT-P16,,False,
+local:m7824,M7824,,False,
+local:pictilisib,pictilisib,,False,GDC-0941
+local:tqb3139,TQ-B3139,,False,
+C000625785,motesanib diphosphate,C000625785,False,AMG 706|Motesanib
+local:rmc9805,RMC-9805,,False,
+local:mfolfirinox,mFOLFIRINOX,,False,
+local:bibf1120plusdocetaxel,BIBF 1120 plus docetaxel,,False,
+local:xl999,XL999,,False,
+local:lucitanib,lucitanib,,False,CO-3810
+local:zirconiumzr89crefmirlimabberdoxam,zirconium Zr 89 crefmirlimab berdoxam,,False,89-Zr-Df-IAB22M2C|89-Zr-Df-crefmirlimab|89Zr-Df-IAB22M2C|89Zr-Df-crefmirlimab|Zirconium-89 crefmirlimab berdoxam
+D000079963,Brentuximab Vedotin,D000079963,False,ADCETRIS
+C556306,daratumumab,C556306,False,JNJ-54767414
+local:cabror2adc,CAB-ROR2-ADC,,False,BA3021
+local:yh001toripalimab,YH001 + Toripalimab,,False,
+local:cc5013,CC-5013,,False,
+local:retifanlimab,Retifanlimab,,False,INCMGA00012
+local:pd1vegfbispecificantibody,PD-1/VEGF bispecific antibody,,False,
+local:alomfilimab,Alomfilimab,,False,KY1044|SAR445256
+local:azd4205,AZD4205,,False,
+C000617753,olmutinib,C000617753,False,HM61713
+C401859,temsirolimus,C401859,False,Torisel
+local:upifitamabrilsodotin,upifitamab rilsodotin,,False,UpRi|XMT-1536
+local:tng260,TNG260,,False,
+local:cbx12,CBX-12,,False,
+local:incb001158,INCB001158,,False,
+local:ql2107,QL2107,,False,
+C000655704,pralsetinib,C000655704,False,BLU-667|Gavreto
+local:cetrelimab,Cetrelimab,,False,JNJ-63723283
+local:alep03,ALE.P03,,False,
+local:zg005,ZG005,,False,
+local:gecacitinib,Gecacitinib,,False,
+local:cv9201,CV9201,,False,
+local:tqb2450docetaxelmatchingplaceboal2846,"TQB2450 , docetaxel matching placebo, AL2846",,True,
+local:tqb2450placebodocetaxelal2846matchingplacebo,"TQB2450 placebo, docetaxel , AL2846 matching placebo",,True,
+local:nanopacpowderforsuspension,NanoPac Powder for Suspension,,False,sterile nanoparticulate paclitaxel
+local:qls5132bevacizumab,QLS5132; Bevacizumab,,False,
+local:qls5132platinumbevacizumab,QLS5132; Platinum; Bevacizumab,,False,
+local:qls5132olaparibbevacizumab,QLS5132; Olaparib; Bevacizumab,,False,
+local:qls5132ql1706ql2107,QLS5132; QL1706; QL2107,,False,
+local:qls5132ql1706ql2107carboplatincisplatinoxaliplatin,QLS5132; QL1706; QL2107; Carboplatin; Cisplatin; Oxaliplatin,,False,
+local:io102io103incombinationwithpembrolizumab,IO102-IO103 in combination with pembrolizumab,,False,
+C541363,BI 6727,C541363,False,
+local:valemetostattosylate,valemetostat tosylate,,False,DS-3201b|valemetostat
+local:tariquidarvinorelbine,tariquidar + vinorelbine,,False,
+local:placebovinorelbine,placebo + vinorelbine,,True,
+local:zoldonrasib,Zoldonrasib,,False,
+local:carboplatincisplatinpemetrexed,Carboplatin/Cisplatin + Pemetrexed,,True,
+local:odm212,ODM-212,,False,
+local:ipilimumabandnivolumab,Ipilimumab and nivolumab,,False,
+local:gemcitabineandnabpaclitaxel,Gemcitabine and nab-paclitaxel,,False,
+local:bpi572270,BPI-572270,,False,
+local:methoxypolyethyleneglycolepoetinbeta,methoxy polyethylene glycol-epoetin beta,,False,Mircera
+local:spgl008,SPGL008,,False,
+local:ro5083945,RO5083945,,False,
+D000077484,Vemurafenib,D000077484,False,RO5185426|Zelboraf
+local:afm24,AFM24,,False,
+local:hs10241almonertinib,HS-10241+ Almonertinib,,False,
+local:hrs7058,HRS-7058,,False,
+local:fulzerasib,Fulzerasib,,False,
+local:garsorasib,Garsorasib,,False,
+local:glecirasibcitrate,Glecirasib Citrate,,False,
+local:shr1701paclitaxelcarboplatin,SHR-1701+Paclitaxel+carboplatin,,False,
+local:bms986442,BMS-986442,,False,
+local:pemexetred,Pemexetred,,False,
+local:gi108,GI-108,,False,
+local:db1310,DB-1310,,False,
+C508757,ispinesib,C508757,False,
+local:vibostolimab,Vibostolimab,,False,MK-7684
+local:boserolimab,Boserolimab,,False,MK-5890
+local:xya02,XYA02,,False,
+local:neladalkib,Neladalkib,,False,NVL-655
+C531549,rucaparib,C531549,False,
+C540383,ruxolitinib,C540383,False,Jakafi|Jakavi
+local:tariquidarpaclitaxelcarboplatin,tariquidar + paclitaxel/carboplatin,,False,
+C094099,LY 293111,C094099,False,LY293111
+local:aglatimagenebesadenovec,Aglatimagene besadenovec,,False,AdV-tk|CAN-2409
+D000077483,Valacyclovir,D000077483,False,
+local:standardofcareantipd1pdl1,Standard of Care anti-PD-1/PD-L1,,False,ICI
+local:cisplatinorcarboplatinpemetrexed,cisplatin or carboplatin + pemetrexed,,True,
+D010984,Platinum,D010984,True,
+local:yl202,YL202,,False,
+local:osimertinibsavolitinib,Osimertinib + Savolitinib,,False,
+local:savolitinibplacebo,Savolitinib + Placebo,,True,
+local:taxoprexin,Taxoprexin,,False,Docosahexaenoic acid (DHA)-paclitaxel
+local:inupadenant,inupadenant,,False,EOS100850
+local:emb01,EMB-01,,False,FIT-013a
+local:hs10376,HS-10376,,False,
+local:cisplatinorcarboplatinpemetrexedorpaclitaxel,Cisplatin or Carboplatin; Pemetrexed or Paclitaxel,,True,
+D011827,Radiation,D011827,False,
+C000609788,PF-06459988,C000609788,False,
+local:cbp501cisplatinpemetrexed,CBP501 + Cisplatin + Pemetrexed,,False,
+local:cisplatinpemetrexed,Cisplatin + Pemetrexed,,True,
+local:fentanylsublingualspray,Fentanyl sublingual spray,,False,SUBSYS
+local:tas0953hm06,TAS0953/HM06,,False,
+local:qbkpnssi,QBKPN SSI,,False,
+local:jnj90301900,JNJ-90301900,,False,
+local:tt10,TT-10,,False,
+local:tt4,TT-4,,False,
+local:ckd703,CKD-703,,False,
+local:rinas,Rina-S,,False,GEN1184|PRO1184|Rinatabart Sesutecan|Rinatabart sesutecan
+C530716,nintedanib,C530716,False,BIBF1120
+local:b12,B12,,False,
+D005492,Folic Acid,D005492,True,
+local:modifiedfolfox6,Modified FOLFOX6,,False,
+C545764,ganitumab,C545764,False,AMG 479
+local:vrn110755,VRN110755,,False,
+local:iap0971,IAP0971,,False,
+C000721532,CCS1477,C000721532,False,
+D000069501,Abiraterone Acetate,D000069501,False,
+C000607739,darolutamide,C000607739,False,
+local:ci1040,CI-1040,,False,
+local:ff10832,FF-10832,,False,Gemcitabine Liposome
+local:stx003,STX-003,,False,
+local:abtl0812incombinationwithpaclitaxelandcarboplatin,ABTL0812 in combination with paclitaxel and carboplatin,,False,
+local:hs10504,HS-10504,,False,
+local:tqb3728tqb2450sequentialorconcurrentchemoradiation,"TQB3728 , TQB2450 , sequential or concurrent chemoradiation",,False,
+local:tqb2450sequentialorconcurrentchemoradiation,"TQB2450 , sequential or concurrent chemoradiation",,False,
+local:placeboforql1604,placebo for QL1604,,True,
+local:ql1604,QL1604,,False,
+local:placeboforiparomlimabandtuvonralimab,placebo for Iparomlimab and Tuvonralimab,,True,
+local:pg2,PG2,,False,
+local:salineplaceboforpembrolizumab,Saline placebo for pembrolizumab,,True,
+local:asp388b,ASP388B,,False,
+C520777,matuzumab,C520777,False,
+local:sevabertinib,Sevabertinib,,False,
+local:vudalimabcarboplatinpemetrexed,Vudalimab + Carboplatin + Pemetrexed,,False,
+local:askc202limertinib,ASKC202+ Limertinib,,False,
+local:alk201,ALK201,,False,
+local:abt510thrombospondin1mimetic,ABT-510/Thrombospondin-1 mimetic,,False,
+local:carboplatintaxol,Carboplatin/Taxol,,True,
+local:glr2007,GLR2007,,False,GLR2007-237FA
+local:acasunlimab,Acasunlimab,,False,DuoBody-PD-L1×4-1BB|GEN1046
+local:hs20117,HS-20117,,False,HS-20117-2|PM1080
+local:platinumdoubletchemotherapy,Platinum Doublet Chemotherapy,,True,
+local:yl202toripalimab,YL202 ; Toripalimab,,False,
+local:yl202furmonertinibmesilate,YL202 ; Furmonertinib Mesilate,,False,
+C557799,LY-2157299,C557799,False,Galunisertib|LY2157299
+C548378,bemcentinib,C548378,False,BGB324
+local:sct510,SCT510,,False,
+local:onc201,ONC201,,False,TIC10
+D014805,Vitamin B 12,D014805,True,Vitamin B12
+local:bgbb2033,BGB-B2033,,False,
+local:hl301,HL301,,False,
+local:placeboofhl301,Placebo of HL301,,True,
+local:antimuc1carpnkcells,anti-MUC1 CAR-pNK cells,,False,
+local:bibw2992ma2,BIBW 2992 MA2,,False,
+local:bibw2992qd,BIBW 2992 QD,,False,
+local:gocatamig,Gocatamig,,False,DS-3280|HPN328|MK-6070
+local:famitinibpo,famitinib po,,False,
+local:hs10296po,HS-10296 po,,False,
+local:slc391,SLC-391,,False,
+local:placeboerlotinib150100mg,Placebo Erlotinib 150/100mg,,True,
+local:erlotinib150100mg,Erlotinib 150/100 mg,,False,
+local:placeboazd9291,Placebo AZD9291,,True,
+local:placeboforosimertinibpemetrexedcisplatinorcarboplatin,Placebo for osimertinib pemetrexed cisplatin or carboplatin,,True,
+local:n17350,N17350,,False,
+C114843,incomplete Freund's adjuvant,C114843,False,
+local:jmkx001899,JMKX001899,,False,
+C000600259,pexidartinib,C000600259,False,PLX3397
+local:skb118,SKB118,,False,
+local:ly900003,LY900003,,False,
+local:dsp107,DSP107,,False,
+C000590371,vactosertib,C000590371,False,
+C000720132,giredestrant,C000720132,False,
+D013629,Tamoxifen,D013629,False,
+local:isiseif4erx,ISIS EIF4E Rx,,False,
+local:skb264skb118,SKB264+SKB118,,False,
+C000705477,pemigatinib,C000705477,False,INCB 54828|INCB054828
+local:exisulind,Exisulind,,False,
+local:bnt116,BNT116,,False,
+local:gtaexs617,GTAEXS617,,False,REC-617
+local:gefitinibordocetaxel,Gefitinib or Docetaxel,,False,
+C586365,talazoparib,C586365,False,BMN 673|MDV3800|Talazoparib Phase 1b
+local:decitabineincombinationwithgenistein,decitabine in combination with genistein,,False,
+local:shr8068adebelizumabandplatinumbasedchemotherapy,SHR-8068，adebelizumab and platinum-based chemotherapy,,False,
+local:tislelizumabandplatinumbasedchemotherapy,"tislelizumab, and platinum-based chemotherapy",,False,
+local:tobemstomig,Tobemstomig,,False,RO7247669
+local:amg386,AMG 386,,False,
+local:amg386placebo,AMG 386 Placebo,,True,
+local:platinumpemetrexed,platinum-pemetrexed,,True,
+local:alintegimod,Alintegimod,,False,7HP349
+local:tj271incombinationwithpembrolizumab,TJ271 in Combination with Pembrolizumab,,False,
+local:hs10365,HS-10365,,False,
+local:recombinanthumanangiostatinprotein,recombinant human Angiostatin protein,,False,
+local:antipd1monoclonalantibodies,anti-PD-1 monoclonal antibodies,,False,
+local:gefitinibcombinedwithchemotherapy,gefitinib combined with chemotherapy,,False,gefitinib combined with apatinib|gefitinib single agent|yiruike
+C000723550,sabatolimab,C000723550,False,MBG453
+D000077209,Decitabine,D000077209,False,
+local:imm6415,IMM-6-415,,False,
+local:agen1884incombinationwithpembrolizumab,AGEN1884 in combination with pembrolizumab,,False,
+local:naipembrolizumab,NAI + Pembrolizumab,,False,
+local:nainivolumabipilimumab,NAI + Nivolumab + Ipilimumab,,False,
+local:naipembrolizumabcarboplatinnabpaclitaxelorpaclitaxel,NAI + Pembrolizumab + Carboplatin + Nab-paclitaxel or Paclitaxel,,False,
+local:cisplatincarboplatinpemetrexedpembrolizumabnai,Cisplatin/Carboplatin + Pemetrexed + Pembrolizumab + NAI,,True,
+local:cisplatincarboplatinpemetrexedatezolizumabnai,Cisplatin/Carboplatin + Pemetrexed + Atezolizumab + NAI,,True,
+local:carboplatinpaclitaxelatezolizumabbevacizumabnai,Carboplatin + Paclitaxel + Atezolizumab + Bevacizumab + NAI,,True,
+local:carboplatinnabpaclitaxelatezolizumabnai,Carboplatin + Nab-paclitaxel + Atezolizumab + NAI,,True,
+local:pembrolizumabcarboplatinnabpaclitaxelorpaclitaxel,Pembrolizumab + Carboplatin + Nab-paclitaxel or Paclitaxel,,False,
+local:drugcisplatincarboplatinandpemetrexedpluspembrolizumab,Drug: Cisplatin/Carboplatin and Pemetrexed plus Pembrolizumab,,False,
+local:cisplatincarboplatinandpemetrexedplusatezolizumab,Cisplatin/Carboplatin and Pemetrexed plus Atezolizumab,,True,
+local:carboplatinandpaclitaxelplusatezolizumabandbevacizumab,Carboplatin and Paclitaxel plus Atezolizumab and Bevacizumab,,True,
+local:carboplatinandnabpaclitaxelplusatezolizumab,Carboplatin and Nab-paclitaxel plus Atezolizumab,,True,
+local:nogapendekinalfainbakiceptnivolumabipilimumabcarboplatinnabpaclitaxel,Nogapendekin alfa inbakicept + Nivolumab + Ipilimumab + Carboplatin + Nab-paclitaxel,,False,Drug: Nogapendekin alfa inbakicept|NAI
+local:dositinib,Dositinib,,False,
+C519562,imetelstat,C519562,False,GRN163L
+local:nabpaclitaxelorpaclitaxelordocetaxel,Nab-paclitaxel OR Paclitaxel OR Docetaxel,,False,Nab-paclitaxel OR Pemetrexed|nonsquamous|squamous
+local:gsk1572932aantigenspecificcancerimmunotherapeutic,GSK1572932A Antigen-Specific Cancer Immunotherapeutic,,False,
+local:placebocontrol,Placebo Control,,True,
+local:abt101,ABT-101,,False,DBPR112
+local:tqb2102,TQB2102,,False,
+local:tqb2102combinedwithbenmelstobart,TQB2102 combined with Benmelstobart,,False,
+local:matchingplacebo,Matching Placebo,,True,
+D000082,Acetaminophen,D000082,False,
+local:sb,SB,,False,
+local:decoy20,Decoy20,,False,
+C058728,fosbretabulin,C058728,False,CA4P|Combretastatin A4 Phosphate|Zybrestat
+local:seacd40,SEA-CD40,,False,
+local:jina02,JIN-A02,,False,
+local:shr1316paclitaxelcarboplatin,SHR-1316、Paclitaxel 、Carboplatin,,False,Albumin Bound
+local:shr1316chemotherapeutic,SHR-1316、Chemotherapeutic,,False,
+local:placebochemotherapeutic,Placebo、Chemotherapeutic,,True,
+local:ak112carboplatinpaxlitaxel,"AK112, Carboplatin, Paxlitaxel",,False,
+local:tislelizumabcarboplatinpaxlitaxel,"Tislelizumab, Carboplatin, Paxlitaxel",,False,
+local:sb27,SB27,,False,
+local:pemetrexedcisplatinorcarboplatin,Pemetrexed+Cisplatin or Carboplatin,,True,
+local:bi1910,BI-1910,,False,
+local:placebodrugdocetaxeldrugcarboplatin,Placebo Drug: Docetaxel Drug: Carboplatin,,True,
+local:cg8123,CG8123,,False,
+local:ab16b5,AB-16B5,,False,
+D000068196,Albumin-Bound Paclitaxel,D000068196,True,
+C000602444,SAR125844,C000602444,False,
+local:ans014004plb1004,ANS014004 + PLB1004,,False,
+local:ans014004osimertinib,ANS014004 + Osimertinib,,False,
+C000610954,danvatirsen,C000610954,False,AZD9150
+local:imm60,IMM60,,False,PORT-2
+local:letecel,Lete-cel,,False,
+local:bintrafuspalfa,Bintrafusp alfa,,False,
+local:bnt317dl1,BNT317 DL1,,False,
+local:bnt317dl2,BNT317 DL2,,False,
+local:bnt317dl3,BNT317 DL3,,False,
+local:bnt317dl4,BNT317 DL4,,False,
+local:bnt317dl5,BNT317 DL5,,False,
+local:bnt317dl6,BNT317 DL6,,False,
+local:bnt317selecteddla,BNT317 selected DLA,,False,
+local:bnt317selecteddlb,BNT317 selected DLB,,False,
+local:socchemotherapy1,SoC chemotherapy 1,,False,
+local:socchemotherapy2,SoC chemotherapy 2,,False,
+local:in10018incombinationwithd1553,IN10018 in combination with D-1553,,False,
+local:antipd1monoclonalantibodyincombinationwithplatinumandpemetrexed,anti-PD-1 monoclonal antibody in combination with platinum and pemetrexed,,False,
+local:arv806,ARV-806,,False,
+C569480,dalotuzumab,C569480,False,MK-0646
+local:rc108,RC108,,False,RC108 ；
+local:spi1620,SPI-1620,,False,
+local:gavocel,gavo-cel,,False,
+local:nm211480,NM21-1480,,False,
+local:jab3068,JAB-3068,,False,
+C000718749,envafolimab,C000718749,False,KN035
+C521047,amuvatinib,C521047,False,MP-470
+local:f16il2,F16IL2,,False,
+local:nivolumabfixeddose,"Nivolumab, fixed dose",,False,
+local:pf06747775,PF-06747775,,False,
+local:olomorasib,Olomorasib,,False,LY3537982
+local:xnw5004,XNW5004,,False,
+C479501,MAC321,C479501,False,MAC-321
+local:megf0444a,MEGF0444A,,False,
+C499781,kang-lai-te,C499781,False,KLTi|Kanglaite
+local:sutetinib,Sutetinib,,False,
+local:bibf1120eslowdose,BIBF 1120 ES low dose,,False,
+local:bibf1120eshighdose,BIBF 1120 ES high dose,,False,
+local:placebotobibf1120es,Placebo to BIBF 1120 ES,,True,
+local:acfl261,Ac-FL-261,,False,225Ac
+C105791,soblidotin,C105791,False,
+local:bi695502,BI 695502,,False,
+local:supportivecaremeasures,Supportive care measures,,False,
+local:bibw2992paclitaxel,BIBW2992 + paclitaxel,,False,
+local:enapotamabvedotin,Enapotamab vedotin,,False,HuMax-AXL-ADC
+local:at101anddocetaxel,AT-101 and docetaxel,,False,
+local:placeboanddocetaxel,placebo and docetaxel,,True,
+local:e602,E-602,,False,
+C501466,nimotuzumab,C501466,False,
+local:cs1008,CS-1008,,False,
+local:ilx651,ILX651,,False,
+local:apricoxiberlotinib,apricoxib/erlotinib,,False,
+local:erlotinibplacebo,erlotinib/placebo,,True,
+local:vmd102,VMD-102,,False,Single agent
+local:chemotherapycarboplatin,Chemotherapy: Carboplatin,,False,
+local:eribulinerlotinib,eribulin + erlotinib,,False,
+C514351,NPI 2358,C514351,False,BPI-2358|Docetaxel + Plinabulin|NPI-2358|NPI-2358 + docetaxel|docetaxel (Taxotere)
+local:selumetinibdocetaxel,Selumetinib+Docetaxel,,False,
+local:pemetrexedbeforeprotocolamendment,Pemetrexed - Before Protocol Amendment,,True,
+local:pemetrexedafterprotocolamendment,Pemetrexed - After Protocol Amendment,,True,
+local:investigatorschoiceofchemotherapy,Investigator´s choice of chemotherapy,,True,
+local:hmbd001,HMBD-001,,False,
+local:cp547632,"CP-547,632",,False,
+local:apx005m,APX005M,,False,
+local:ctp51,CT-P51,,False,
+local:euapprovedkeytruda,EU-approved Keytruda,,False,
+local:blex404,BLEX 404,,False,
+local:gls012gls010,GLS-012+GLS-010,,False,GLS-012+GLS-010+paclitaxel+carboplatin|GLS-012+GLS-010+pemetrexed+carboplatin|LAG3|PD-1
+local:openlabelazd2014,Open-label AZD2014,,False,
+local:solarprotectionformulaspf60,Solar Protection Formula SPF 60,,False,
+D000069448,Denosumab,D000069448,False,XGEVA
+local:placebotodenosumab,Placebo to Denosumab,,True,
+local:placebotozoledronicacid,Placebo to Zoledronic Acid,,True,
+C090712,iniparib,C090712,False,BSI-201|SAR240550
+local:placeboerlotinib,Placebo erlotinib,,True,
+local:placebopf00299804,Placebo PF00299804,,True,
+local:h1receptorantagonist,H1 receptor antagonist,,False,
+local:h2receptorantagonist,H2 receptor antagonist,,False,
+local:steroidmouthwash,Steroid mouthwash,,False,
+D008911,Minocycline,D008911,False,
+D002981,Clindamycin,D002981,False,
+D002710,Chlorhexidine,D002710,False,
+local:zincgluconate,Zinc gluconate,,False,
+D011433,Propranolol,D011433,False,
+D013999,Timolol,D013999,False,
+D002990,Clobetasol,D002990,False,
+local:cobolimab,Cobolimab,,False,
+local:paclitaxelcarboplatinorpemetrexedcisplatincarboplatin,Paclitaxel+Carboplatin or Pemetrexed + Cisplatin/Carboplatin,,False,
+local:pf06801591,PF-06801591,,False,
+C000604908,acalabrutinib,C000604908,False,ACP-196
+C000589319,seribantumab,C000589319,False,MM-121|SAR256212
+local:asp8273a,ASP8273 A,,False,
+local:metronidazoleactavis,Metronidazole Actavis,,False,
+C000630155,Rogaratinib,C000630155,False,BAY1163877
+local:combinationdrug,Combination drug,,False,
+local:poziotiniboncedailydosing,Poziotinib Once Daily Dosing,,False,
+local:poziotinibtwicedailydosing,Poziotinib Twice Daily Dosing,,False,
+local:poziotiniboncedailydosingortwicedailydosingasdeterminedin,Poziotinib Once Daily Dosing or Twice Daily Dosing as determined in,,False,
+local:sch727965,SCH 727965,,False,
+C000601736,CC-223,C000601736,False,
+local:10ip001,1.0% IP-001,,False,IP-001
+local:incagn01949,INCAGN01949,,False,
+C105905,perifosine,C105905,False,
+local:bkm120,BKM120,,False,Buparlisib
+local:recombinanthumanregfp64kmontanidevaccine,Recombinant Human rEGF-P64K/Montanide Vaccine,,False,
+local:sbrt,SBRT,,False,
+local:pemetrexedpluscarboplatinorcisplatin,Pemetrexed plus Carboplatin or Cisplatin,,True,
+local:vigil,Vigil,,False,formerly known as FANG
+local:m9140,M9140,,False,Precemtabart tocentecan
+local:mt4561,MT-4561,,False,
+local:f520,F520,,False,Rulonilimab
+local:hrs7172,HRS-7172,,False,
+local:hrs7172shr4610chemotherapy,HRS-7172; SHR-4610 ; chemotherapy,,False,
+local:hrs7172shr9839shr4610,HRS-7172 ; SHR-9839 ; SHR-4610,,False,
+local:e738928daycycle,E7389 28 Day Cycle,,False,
+local:e738921daycycle,E7389 21 Day Cycle,,False,
+local:ldos47,L-DOS47,,False,
+local:ocz103os,OCZ103-OS,,False,pentamidine bis(2-hydroxyethanesulfonate
+local:a2b395,A2B395,,False,
+local:iptilimumab,Iptilimumab,,False,
+local:afnt211,AFNT-211,,False,
+local:fyb206,FYB206,,False,
+local:tcc1727,TCC1727,,False,
+local:benmelstobart,benmelstobart,,False,
+local:azd6750,AZD6750,,False,
+local:tqb2450tilelizumabanlotinibpemetrexeddisodiumcarboplatin,"TQB2450 , Tilelizumab , Anlotinib , Pemetrexed disodium , Carboplatin",,False,
+local:drp104,DRP-104,,False,
+local:vinorelbineandcisplatinwithconcomitantradiotherapy66gy,Vinorelbine and cisplatin with concomitant radiotherapy 66 Gy,,False,total dose
+local:adebrelimabshr8068pemetrexedcarboplatin,Adebrelimab + SHR-8068 + Pemetrexed + Carboplatin,,False,
+local:camrelizumabpemetrexedcarboplatin,Camrelizumab + Pemetrexed + Carboplatin,,False,
+local:adebrelimabpemetrexedcarboplatin,Adebrelimab + Pemetrexed + Carboplatin,,False,
+local:sibp04,SIBP04,,False,
+local:ans02,ANS02,,False,
+D008730,Methoxsalen,D008730,False,UVADEX
+D000069285,Infliximab,D000069285,False,AVSOLA|INFLECTRA|IXIFI|REMICADE|RENFLEXIS
+C543529,vedolizumab,C543529,False,ENTYVIO
+local:cts2190,CTS2190,,False,
+local:7mw3711,7MW3711,,False,
+C000604580,erdafitinib,C000604580,False,JNJ-42756493
+local:zilovertamabvedotin,Zilovertamab vedotin,,False,MK-2140|VLS-101
+local:hrs4508,HRS-4508,,False,
+local:mdna11,MDNA11,,False,Interleukin-2 (IL-2)-albumin
+local:yk209a,YK-209A,,False,
+local:pemetrexedcarboplatincisplatin,Pemetrexed+carboplatin/Cisplatin,,True,
+local:gsk5864399,GSK5864399,,False,
+local:bms986340,BMS-986340,,False,Imzokitug
+local:hlx17,HLX17,,False,
+local:docetetaxel,Docetetaxel,,False,
+local:5hydroxytryptaminesubtype3receptorantagonist,5-hydroxytryptamine subtype 3 receptor antagonist,,False,5-HT3 receptor antagonist
+local:neurokinin1receptorantagonist,Neurokinin-1 receptor antagonist,,False,NK-1 receptor antagonist
+local:corticosteroid,Corticosteroid,,False,
+C000708352,trilaciclib,C000708352,False,COSELA|G1T28
+local:shra2009aumolertinib,SHR-A2009 ; Aumolertinib,,False,
+local:gen1029,GEN1029,,False,DR5|HexaBody-DR5
+local:yl201,YL201,,False,
+C524865,carfilzomib,C524865,False,Kyprolis
+local:xzp3621,XZP-3621,,False,
+local:grn1005,GRN1005,,False,ANG1005
+local:arv6723,ARV-6723,,False,
+local:fwd1509msoh,FWD1509 MsOH,,False,
+C572449,sapanisertib,C572449,False,CB-228
+local:oxaliplatinegemcitabinevinorelbine,oxaliplatine / gemcitabine / Vinorelbine,,False,
+local:belinostatcarboplatinpaclitaxel,"Belinostat, Carboplatin, Paclitaxel",,False,PXD-101
+local:nir178,NIR178,,False,taminadenant
+local:cosibelimab,Cosibelimab,,False,
+local:ci1033,CI 1033,,False,
+local:ak119,AK119,,False,
+local:rociletinibmonotherapy,Rociletinib Mono-Therapy,,False,
+local:erlotinibmonotherapy,Erlotinib Mono-Therapy,,False,
+local:placeboast2818,Placebo AST2818,,True,
+local:alk202,ALK202,,False,
+local:abt86925mgkg,ABT-869 .25 mg/kg,,False,
+C000717787,milademetan,C000717787,False,RAIN-32
+local:amxt1501,AMXT1501,,False,
+local:dfmo,DFMO,,False,difluoromethyl ornithine monohydrochloride
+local:gemcitabinecarboplatinplusiniparib,gemcitabine/carboplatin plus Iniparib,,False,
+local:mt102,MT-102,,False,
+local:paclitaxelcisplatin,Paclitaxel & Cisplatin,,False,
+local:mycobacteriumw,Mycobacterium w,,False,
+local:hsppc96,HSPPC-96,,False,
+local:pemetrexedpf3512676,pemetrexed + PF-3512676,,True,
+local:comparatorplacebo,Comparator: placebo,,True,
+local:tew7197,TEW-7197,,False,vactosetib
+local:alks4230pembrolizumab,ALKS 4230 + pembrolizumab,,False,
+local:tilesizumab,Tilesizumab,,False,BGB-108
+local:envalfolimabsubcutaneouslyinjectedplatinumbaseddoubletchemotherapyintravenous,Envalfolimab subcutaneously injected+Platinum-based doublet chemotherapy intravenous,,False,Experimental
+local:placebosubcutaneouslyinjectedplatinumbaseddoubletchemotherapyintravenous,placebo subcutaneously injected +Platinum-based doublet chemotherapy intravenous,,True,
+local:tab008,TAB008,,False,
+local:imsa101,IMSA101,,False,
+C045894,lometrexol,C045894,False,
+local:ombrabulin,ombrabulin,,False,AVE8062
+local:ly01008,LY01008,,False,
+local:ly573636,LY573636,,False,Tasisulam
+D060828,Induction Chemotherapy,D060828,False,
+local:carboplatinbasedchemotherapy,Carboplatin-based chemotherapy,,True,
+C061133,tamibarotene,C061133,False,
+local:tlk286incombinationwithdocetaxel,TLK286 in combination with docetaxel,,False,
+local:blm02d1,BL-M02D1,,False,
+C108494,ISIS 3521,C108494,False,
+local:crossovertoosimertinib,Cross-over to Osimertinib,,False,
+local:bexarotenewithcarboplatinandpaclitaxel,bexarotene with carboplatin and paclitaxel,,False,
+local:carboplatinandpaclitaxel,carboplatin and paclitaxel,,True,
+local:sid530taxotere,"SID530, Taxotere",,False,
+local:placeboalmonertinib,Placebo Almonertinib,,True,
+local:imprimepgg,Imprime PGG,,False,
+local:txn10128,TXN10128,,False,
+local:rezatapopt,rezatapopt,,False,PC14586
+local:vert002,VERT-002,,False,PFL-002
+local:gsk249553vaccine,GSK 249553 vaccine,,False,
+local:combinationofganetespibanddocetaxel,Combination of ganetespib and docetaxel,,False,
+local:tj004309,TJ004309,,False,
+C000708971,genexol-PM,C000708971,False,Paclitaxel loaded polymeric micelle
+C113282,prinomastat,C113282,False,
+local:jskn033,JSKN033,,False,
+local:lvaxautologousdnpmodifiednsclcvaccine,"L-Vax: Autologous, DNP-Modified NSCLC Vaccine",,False,
+local:canakinumabmatchingplacebo,canakinumab-matching placebo,,True,
+C100342,marimastat,C100342,False,
+local:docetaxelcddp,Docetaxel + CDDP,,False,
+local:imt009,IMT-009,,False,
+local:hs10375,HS-10375,,False,
+local:cetuximabcisplatinvinorelbine,cetuximab + cisplatin + vinorelbine,,False,
+local:cisplatinvinorelbine,cisplatin + vinorelbine,,True,
+local:abp234,ABP 234,,False,
+C550258,MLN 8237,C550258,False,Alisertib|MLN8237
+local:rapa201rapamycinresistanttcells,RAPA-201 Rapamycin Resistant T Cells,,False,RAPA-201 cells
+local:chemotherapypriortorapa201therapy,Chemotherapy Prior to RAPA-201 Therapy,,False,
+local:hlx208hlx10,HLX208+HLX10,,False,
+local:partaose279,Part A: OSE-279,,False,
+local:partbose279,Part B: OSE-279,,False,
+local:partcose279,Part C: OSE-279,,False,
+local:grtc901,GRT-C901,,False,
+local:grtr902,GRT-R902,,False,
+local:immunicell,ImmuniCell,,False,
+local:pr104,PR104,,False,
+D016179,Granulocyte Colony-Stimulating Factor,D016179,False,G-CSF|GCSF
+local:aldoxorubicin,Aldoxorubicin,,False,
+local:hlx10chemo,HLX10+chemo,,False,
+local:hlx10hlx07chemo,HLX10+HLX07+chemo,,False,
+local:hlx10hlx07,HLX10+HLX07,,False,
+local:mrg003,MRG003,,False,
+local:bms986466,BMS-986466,,False,BBP-398|IACS-15509
+local:cbt124,CBT124,,False,
+local:eusourcedavastin,EU-sourced Avastin,,False,
+C413879,EKB 569,C413879,False,EKB-569
+local:gc4711sbrt,GC4711 +SBRT,,False,rucosopasem manganese
+local:placebosbrt,Placebo +SBRT,,True,
+local:ubamatamab,Ubamatamab,,False,REGN4018
+C000592401,sarilumab,C000592401,False,KEVZARA|REGN88SAR153191
+C000589651,ribociclib,C000589651,False,LEE011
+local:tusamitamabravtansinesintilimabcarboplatinorcisplatinpemetrexed,Tusamitamab ravtansine+Sintilimab+Carboplatin or Cisplatin+Pemetrexed,,False,
+local:sintilimabcarboplatinorcisplatinpemetrexed,Sintilimab+Carboplatin or Cisplatin+Pemetrexed,,False,
+local:tusamitamabravtansinesintilimab,Tusamitamab ravtansine+Sintilimab,,False,
+local:byl719,BYL719,,False,
+local:regn13089m404m2980,REGN13089-M404-M2980,,False,
+C000630785,tomivosertib,C000630785,False,eFT508
+local:openlabelazd9291,Open-label AZD9291,,False,
+local:yh32364,YH32364,,False,
+C485113,vosaroxin,C485113,False,SNS-595|Voreloxin
+local:hlx43,HLX43,,False,
+local:hlx43hlx07,HLX43+HLX07,,False,
+C000609115,demcizumab,C000609115,False,
+local:gen1107,GEN1107,,False,
+local:frame001personalizedvaccine,FRAME-001 personalized vaccine,,False,
+C422910,Cilengitide,C422910,False,
+local:ro7198457,RO7198457,,False,
+local:lm103tils,LM103 TILs,,False,
+local:pd1pdl1monoclonalantibody,PD-1 / PD-L1 monoclonal antibody,,False,
+local:crossovertojyp0322,Cross-over to JYP0322,,False,
+local:eu101,EU101,,False,
+local:gen1044isanimmunoglobuling1bispecificantibodytargetingcd3and5t4,GEN1044 is an immunoglobulin G1 bispecific antibody targeting CD3 and 5T4,,False,DuoBody-CD3x5T4|IgG1
+local:ald518,ALD518,,False,
+local:of09salinewithoutald518,of 0.9% Saline without ALD518,,False,
+local:hlx10anengineeredantipd1antibody,"HLX10, an engineered anti-PD-1 antibody",,False,
+local:hlx04abevacizumabbiosimilar,"HLX04, a bevacizumab biosimilar",,False,
+local:inbrx106hexavalentox40agonistantibody,INBRX-106 - Hexavalent OX40 agonist antibody,,False,
+D012211,Rhenium,D012211,False,BAY86-5284|Re 188 P2045
+local:luvometinibanlotinib,luvometinib + anlotinib,,False,
+local:pegylatedgcsf,Pegylated G-CSF,,False,
+local:hb0025,HB0025,,False,
+local:adebrelimabshra2009,adebrelimab + SHR-A2009,,False,
+local:paclitaxelorpemetrexedcombinedwithcarboplatinadebrelimab,paclitaxel or pemetrexed combined with carboplatin +adebrelimab,,False,
+local:adebeliizumabshra2009,adebeliizumab + SHR-A2009,,False,
+local:adebeliizumabplatinumcontainingdoublechemotherapy,adebeliizumab + platinum-containing double chemotherapy,,False,
+local:almonertinibcombinedwithshra2009,almonertinib combined with SHR-A2009,,False,
+local:shra2009combinedwithalmonertinib,SHR-A2009 combined with almonertinib,,False,
+local:therapeuticegfvaccine,Therapeutic EGF Vaccine,,False,Montanide ISA 51 vaccine
+local:shra2009,SHR-A2009,,False,
+local:platinumbaseddualagentchemotherapy,platinum-based dual-agent chemotherapy,,True,
+local:betamarc,Betamarc,,False,
+local:doxorubicininhalation,Doxorubicin Inhalation,,False,
+local:azd8853,AZD8853,,False,
+local:pralatrexate,Pralatrexate,,False,(RS)-10-propargyl-10-deazaaminopterin|FOLOTYN|PDX
+local:aportp,AP or TP,,False,
+local:xp102,XP-102,,False,
+local:cisdpi,CIS-DPI,,False,
+C000720860,penpulimab,C000720860,False,
+local:tsr011,TSR-011,,False,ALKi
+local:motexafingadoliniumandpemetrexed,Motexafin gadolinium and pemetrexed,,False,MGd and Alimta
+local:thor707,THOR-707,,False,Pegenzileukin
+local:n803,N-803,,False,
+local:priorfailedcheckpointinhibitor,Prior failed checkpoint inhibitor,,False,
+C585537,vistusertib,C585537,False,
+C500926,cediranib,C500926,False,AZD2171
+local:ask120067,ASK120067,,False,
+local:hh2710,HH2710,,False,
+local:ly2523355,LY2523355,,False,
+C455861,pegfilgrastim,C455861,False,
+local:docetaxelplusbavituximaborplacebo,Docetaxel plus bavituximab or placebo,,True,
+local:placeboask120067,Placebo ASK120067,,True,
+D003622,Dapsone,D003622,False,"ACZONE Gel, 5%"
+local:vehiclecontrol,Vehicle Control,,False,
+local:shra2009bevacizumab,SHR-A2009 + bevacizumab,,False,
+local:ak104pluscarboplatinandpemetrexed,AK104 plus Carboplatin and Pemetrexed,,False,
+local:ak104pluscarboplatinandpaclitaxel,AK104 plus Carboplatin and paclitaxel,,False,
+local:carboplatinpemetrexedpembrolizumab,Carboplatin + Pemetrexed + Pembrolizumab,,True,
+D008874,Midazolam,D008874,False,
+C072379,repaglinide,C072379,False,
+C000609083,larotrectinib,C000609083,False,BAY2757556|LOXO-101|Vitrakvi
+local:sl28,SL-28,,False,
+local:palifermin,Palifermin,,False,Kepivance|rHuKGF
+local:yh42946,YH42946,,False,
+local:ap203,AP203,,False,
+local:azd7789,AZD7789,,False,

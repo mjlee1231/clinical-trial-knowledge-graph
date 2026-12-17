@@ -1,0 +1,572 @@
+company_id,name,status,is_big_pharma
+eli-lilly,Eli Lilly,listed,True
+astrazeneca,AstraZeneca,listed,True
+roche,Roche,listed,True
+merck-co,Merck & Co.,listed,True
+bristol-myers-squibb,Bristol-Myers Squibb,listed,True
+pfizer,Pfizer,listed,True
+novartis,Novartis,listed,True
+gsk,GSK,listed,True
+betta,Betta,listed,False
+sanofi,Sanofi,listed,True
+hengrui,Hengrui,listed,True
+amgen,Amgen,listed,True
+boehringer-ingelheim,Boehringer Ingelheim,private,False
+sino-biopharmaceutical,Sino Biopharmaceutical,subsidiary,True
+genentech,Genentech,subsidiary,False
+daiichi-sankyo,Daiichi Sankyo,listed,True
+biokin-baili,Biokin (Baili),subsidiary,False
+incyte,Incyte,listed,False
+akeso,Akeso,listed,False
+johnson-johnson,Johnson & Johnson,subsidiary,True
+henlius,Henlius,listed,False
+regeneron,Regeneron,listed,True
+abbvie,AbbVie,listed,True
+genmab,Genmab,listed,False
+bayer,Bayer,listed,True
+qilu,Qilu,private,False
+kelun-biotech,Kelun-Biotech,listed,False
+hansoh,Hansoh,subsidiary,False
+beone-medicines,BeOne Medicines,listed,False
+genzyme,Genzyme,acquired,False
+merck-kgaa,Merck KGaA,subsidiary,True
+cspc,CSPC,subsidiary,False
+allist,Allist,listed,False
+takeda,Takeda,listed,True
+celgene,Celgene,acquired,False
+astellas,Astellas,subsidiary,True
+innovent,Innovent,subsidiary,False
+mirati,Mirati,acquired,False
+eisai,Eisai,subsidiary,True
+dizal,Dizal,listed,False
+gilead,Gilead,listed,True
+revolution-medicines,Revolution Medicines,listed,False
+spectrum,Spectrum,acquired,False
+alphamab,Alphamab,subsidiary,False
+millennium,Millennium,acquired,False
+clovis,Clovis,delisted,False
+hutchmed,HUTCHMED,subsidiary,False
+avistone-biotechnology-co-ltd,"Avistone Biotechnology Co., Ltd.",unknown,False
+immunitybio,ImmunityBio,listed,False
+verastem,Verastem,listed,False
+remegen,RemeGen,listed,False
+seagen,Seagen,acquired,False
+pharmacyclics,Pharmacyclics,acquired,False
+pierre-fabre,Pierre Fabre,private,False
+telik,Telik,delisted,False
+biontech,BioNTech,listed,False
+cti-biopharma,CTI BioPharma,acquired,False
+taiho,Taiho,subsidiary,False
+genfleet-therapeutics-shanghai-inc,Genfleet Therapeutics (Shanghai) Inc.,unknown,False
+synta,Synta,delisted,False
+sinocelltech,Sinocelltech,listed,False
+tyk-medicines-inc,"TYK Medicines, Inc",unknown,False
+novocure,Novocure,subsidiary,False
+agennix,Agennix,delisted,False
+iovance,Iovance,listed,False
+peregrine,Peregrine,delisted,False
+osi,OSI,acquired,False
+newlink,NewLink,delisted,False
+medimmune,MedImmune,subsidiary,False
+helsinn,Helsinn,private,False
+wayshine-biopharm-inc,"Wayshine Biopharm, Inc.",unknown,False
+kadmon,Kadmon,acquired,False
+summit,Summit,listed,False
+dualitybio-inc,DualityBio Inc.,unknown,False
+nuvation-bio,Nuvation Bio,listed,False
+transgene,Transgene,listed,False
+abbisko,Abbisko,listed,False
+hanmi,Hanmi,listed,False
+yuhan,Yuhan,listed,False
+beijing-pearl-biotechnology-limited-liability-company,Beijing Pearl Biotechnology Limited Liability Company,unknown,False
+ariad,Ariad,acquired,False
+tango,Tango,listed,False
+aosaikang,Aosaikang,listed,False
+medilink-therapeutics-suzhou-co-ltd,"MediLink Therapeutics (Suzhou) Co., Ltd.",unknown,False
+suzhou-junjing-biosciences-co-ltd,"Suzhou Junjing BioSciences Co., Ltd.",unknown,False
+biocad,Biocad,private,False
+endocyte,Endocyte,acquired,False
+a2-biotherapeutics-inc,A2 Biotherapeutics Inc.,unknown,False
+suzhou-puhe-pharmaceutical-technology-co-ltd,"Suzhou Puhe Pharmaceutical Technology Co., LTD",unknown,False
+achieve,Achieve,listed,False
+cellsight-technologies-inc,"CellSight Technologies, Inc.",unknown,False
+immuneering,Immuneering,listed,False
+beta-pharma-shanghai,Beta Pharma Shanghai,unknown,False
+aveo,AVEO,acquired,False
+syndax,Syndax,listed,False
+genescience,GeneScience,subsidiary,False
+xcovery-holdings-inc,"Xcovery Holdings, Inc.",unknown,False
+rain,Rain,delisted,False
+astex,Astex,acquired,False
+cstone,CStone,listed,False
+ose,OSE,listed,False
+exelixis,Exelixis,listed,False
+hangzhou-acea-pharmaceutical-research-co-ltd,"Hangzhou ACEA Pharmaceutical Research Co., Ltd.",unknown,False
+nanjing-sanhome-pharmaceutical-co-ltd,"Nanjing Sanhome Pharmaceutical, Co., Ltd.",unknown,False
+chipscreen,Chipscreen,listed,False
+ono,Ono,listed,True
+arqule,ArQule,acquired,False
+point-therapeutics,Point Therapeutics,unknown,False
+3sbio,3SBio,subsidiary,False
+beijing-biostar-pharmaceuticals-co-ltd,"Beijing Biostar Pharmaceuticals Co., Ltd.",unknown,False
+xuanzhu-biopharmaceutical-co-ltd,"Xuanzhu Biopharmaceutical Co., Ltd.",unknown,False
+gv20-therapeutics,GV20 Therapeutics,unknown,False
+criterium-inc,"Criterium, Inc.",unknown,False
+heat-biologics,Heat Biologics,unknown,False
+abbott,Abbott,listed,True
+puma,Puma,listed,False
+gtx,GTx,delisted,False
+tj-biopharma-co-ltd,"TJ Biopharma Co., Ltd.",unknown,False
+infinity,Infinity,delisted,False
+bicycle-therapeutics,Bicycle Therapeutics,subsidiary,False
+guangzhou-joyo-pharma-co-ltd,"Guangzhou JOYO Pharma Co., Ltd",unknown,False
+fosun-pharma,Fosun Pharma,subsidiary,True
+jacobio,Jacobio,listed,False
+haihe-biopharma-co-ltd,"Haihe Biopharma Co., Ltd.",unknown,False
+bergenbio,BerGenBio,listed,False
+human-genome-sciences,Human Genome Sciences,acquired,False
+bioatla,BioAtla,listed,False
+nkgen,NKGen,listed,False
+advaxis-inc,"Advaxis, Inc.",unknown,False
+cytomx,CytomX,listed,False
+elea,Elea,private,False
+r-pharm,R-Pharm,private,False
+neoimmunetech,NeoImmuneTech,unknown,False
+mural,Mural,listed,False
+beijing-biotech,Beijing Biotech,unknown,False
+adherex-technologies-inc,"Adherex Technologies, Inc.",unknown,False
+oncoresponse-inc,"OncoResponse, Inc.",unknown,False
+proacta-incorporated,"Proacta, Incorporated",unknown,False
+henan-genuine-biotech-co-ltd,"Henan Genuine Biotech Co., Ltd.",unknown,False
+kyowa-kirin,Kyowa Kirin,listed,True
+ngm,NGM,delisted,False
+silverback-therapeutics,Silverback Therapeutics,unknown,False
+alentis-therapeutics-ag,Alentis Therapeutics AG,unknown,False
+calithera,Calithera,delisted,False
+novarx-corporation,NovaRx Corporation,unknown,False
+sumitomo-pharma,Sumitomo Pharma,listed,True
+philogen,Philogen,listed,False
+arcus,Arcus,listed,False
+multitude-therapeutics-inc,Multitude Therapeutics Inc.,unknown,False
+beyondspring,BeyondSpring,listed,False
+achilles,Achilles,delisted,False
+eikon-therapeutics-inc,"Eikon Therapeutics, Inc.",listed,False
+novacea,Novacea,unknown,False
+samsung-bioepis,Samsung Bioepis,subsidiary,False
+nektar,Nektar,listed,False
+sciclone,SciClone,delisted,False
+bridge-bio-kr,Bridge Bio (KR),listed,False
+inventisbio-co-ltd,"InventisBio Co., Ltd",unknown,False
+genprex,Genprex,listed,False
+nextcure,NextCure,listed,False
+dragonfly-therapeutics,Dragonfly Therapeutics,unknown,False
+iambic-therapeutics-inc,"Iambic Therapeutics, Inc.",listed,False
+arrivent,ArriVent,listed,False
+shenzhen-targetrx-co-ltd,"Shenzhen TargetRx Co., Ltd.",unknown,False
+gritstone,Gritstone,delisted,False
+macrogenics,MacroGenics,listed,False
+catalym-gmbh,CatalYm GmbH,unknown,False
+shanghai-gopherwood-biotech-co-ltd,"Shanghai Gopherwood Biotech Co., Ltd.",unknown,False
+redcloud-bio,RedCloud Bio,unknown,False
+bio-thera,Bio-Thera,listed,False
+3d-medicines,3D Medicines,listed,False
+chong-kun-dang,Chong Kun Dang,listed,False
+symphogen,Symphogen,private,False
+io-biotech,IO Biotech,listed,False
+bebetter-med-inc,BeBetter Med Inc,unknown,False
+gi-innovation-inc,"GI Innovation, Inc.",unknown,False
+klus-pharma-inc,Klus Pharma Inc.,unknown,False
+cantargia,Cantargia,listed,False
+huyabio-international-llc,"HUYABIO International, LLC.",unknown,False
+servier,Servier,private,False
+turning-point,Turning Point,acquired,False
+tularik,Tularik,acquired,False
+persongen-biotherapeutics-suzhou-co-ltd,"PersonGen BioTherapeutics (Suzhou) Co., Ltd.",unknown,False
+mabxience,mAbxience,private,False
+zelgen,Zelgen,listed,False
+cyclacel,Cyclacel,listed,False
+hummingbird-bioscience,Hummingbird Bioscience,unknown,False
+immutep,Immutep,subsidiary,False
+bioven-europe,Bioven Europe,unknown,False
+maia,MAIA,listed,False
+tesaro,Tesaro,acquired,False
+tcr2,TCR2,acquired,False
+sunshine-lake-pharma-co-ltd,"Sunshine Lake Pharma Co., Ltd.",unknown,False
+g1,G1,delisted,False
+shenzhen-hornetcorn-bio-technology-company-ltd,"Shenzhen Hornetcorn Bio-technology Company, LTD",unknown,False
+casi,CASI,listed,False
+cellxpert-biotechnology-corp,Cellxpert Biotechnology Corp.,unknown,False
+bind,BIND,delisted,False
+celltrion,Celltrion,listed,False
+qlt,QLT,delisted,False
+candel,Candel,listed,False
+shanghai-epimab-biotherapeutics-co-ltd,"Shanghai EpimAb Biotherapeutics Co., Ltd.",unknown,False
+shanghai-allink-biotherapeutics-co-ltd,"Shanghai Allink Biotherapeutics Co., Ltd.",unknown,False
+jazz,Jazz,listed,False
+medpacto,MedPacto,listed,False
+ionis,Ionis,listed,False
+agenus,Agenus,listed,False
+arvinas,Arvinas,listed,False
+wyeth,Wyeth,acquired,False
+teligene-us,Teligene US,unknown,False
+ym-biosciences,YM BioSciences,acquired,False
+nantcell,NantCell,private,False
+oncoc4-inc,"OncoC4, Inc.",unknown,False
+hibercell-inc,"HiberCell, Inc.",unknown,False
+shanghai-huaota-biopharmaceutical-co-ltd,"Shanghai Huaota Biopharmaceutical Co., Ltd.",unknown,False
+sensei-biotherapeutics-inc,"Sensei Biotherapeutics, Inc.",unknown,False
+simcere,Simcere,subsidiary,False
+aaa,AAA,acquired,False
+genelux-corp,GENELUX Corp,listed,False
+oncolytics,Oncolytics,listed,False
+volastra-therapeutics-inc,"Volastra Therapeutics, Inc.",unknown,False
+antisoma-research,Antisoma Research,unknown,False
+accuray,Accuray,listed,False
+sk-biopharmaceuticals,SK Biopharmaceuticals,subsidiary,False
+cascadian,Cascadian,acquired,False
+nanocarrier-co-ltd,"NanoCarrier Co., Ltd.",unknown,False
+shanghai-yizhong-pharmaceutical-co-ltd,"Shanghai Yizhong Pharmaceutical Co., Ltd.",unknown,False
+turnstone-biologics-corp,"Turnstone Biologics, Corp.",unknown,False
+beijing-protgen-biotechnology-development-co-ltd,"Beijing Protgen Biotechnology Development Co., Ltd.",unknown,False
+elpiscience-suzhou-biopharma-ltd,"Elpiscience (Suzhou) Biopharma, Ltd.",unknown,False
+neotx-therapeutics-ltd,NeoTX Therapeutics Ltd.,unknown,False
+epicentrx-inc,"EpicentRx, Inc.",unknown,False
+tiziana-life-sciences-ltd,Tiziana Life Sciences Ltd,listed,False
+ryan-dackor,Ryan Dackor,unknown,False
+ucb,UCB,listed,True
+cellectar-biosciences-inc,"Cellectar Biosciences, Inc.",listed,False
+therapex-co-ltd,"Therapex Co., Ltd",unknown,False
+ambrx,Ambrx,acquired,False
+vicus-therapeutics,Vicus Therapeutics,unknown,False
+nurx-pharmaceuticals-inc,"NuRx Pharmaceuticals, Inc.",unknown,False
+cyteir-therapeutics-inc,"Cyteir Therapeutics, Inc.",unknown,False
+galecto,Galecto,listed,False
+titan-pharmaceuticals,Titan Pharmaceuticals,unknown,False
+karyopharm,Karyopharm,listed,False
+lumara-bio-oncologics-gmbh,Lumara Bio Oncologics GmbH,unknown,False
+tasly,Tasly,subsidiary,False
+genor,Genor,listed,False
+alaunos-therapeutics-inc,"Alaunos Therapeutics, Inc.",listed,False
+blossomhill-therapeutics-inc,"BlossomHill Therapeutics, Inc.",listed,False
+cellact-pharma-gmbh,CellAct Pharma GmbH,unknown,False
+jounce,Jounce,delisted,False
+cell-point-llc,Cell>Point LLC,unknown,False
+concordia-pharmaceuticals-inc,"Concordia Pharmaceuticals, Inc",unknown,False
+radiopharm,Radiopharm,listed,False
+anewpharma,AnewPharma,unknown,False
+imbioray-hangzhou-biomedicine-co-ltd,"Imbioray (Hangzhou) Biomedicine Co., Ltd.",unknown,False
+vyriad-inc,"Vyriad, Inc.",unknown,False
+flame-biosciences,Flame Biosciences,unknown,False
+one-carbon-therapeutics-ab,One-carbon Therapeutics AB,unknown,False
+ionctura,iOnctura,unknown,False
+sotio-a-s,SOTIO a.s.,unknown,False
+sn-bioscience,SN BioScience,unknown,False
+biomarck-pharmaceuticals-ltd,"BioMarck Pharmaceuticals, Ltd.",unknown,False
+gemin-x,Gemin X,unknown,False
+gemvax,GemVax,listed,False
+alexion,Alexion,acquired,False
+rand-biosciences,RaND Biosciences,unknown,False
+aposense-ltd,Aposense Ltd.,unknown,False
+mabscale-llc,"Mabscale, LLC",unknown,False
+modex,ModeX,subsidiary,False
+krystal,Krystal,listed,False
+replimune,Replimune,listed,False
+cba-research,CBA Research,unknown,False
+actimed-therapeutics-ltd,Actimed Therapeutics Ltd,unknown,False
+vion-pharmaceuticals,Vion Pharmaceuticals,unknown,False
+tolymph-inc,ToLymph Inc.,unknown,False
+shanghai-juncell-therapeutics,Shanghai Juncell Therapeutics,unknown,False
+innate-pharma,Innate Pharma,listed,False
+chroma-therapeutics,Chroma Therapeutics,unknown,False
+obi-pharma,OBI Pharma,listed,False
+promontory-therapeutics-inc,Promontory Therapeutics Inc.,unknown,False
+integro-theranostics,Integro Theranostics,unknown,False
+axelar-ab,Axelar AB,unknown,False
+auricula-biosciences-inc,Auricula Biosciences Inc.,unknown,False
+phanes-therapeutics,Phanes Therapeutics,unknown,False
+mylan,Mylan,acquired,False
+crescent-biopharma-inc,"CRESCENT BIOPHARMA, INC.",listed,False
+shanghai-kechow-pharma-inc,"Shanghai Kechow Pharma, Inc.",unknown,False
+marengo-therapeutics-inc,"Marengo Therapeutics, Inc.",unknown,False
+imunon-inc,"Imunon, Inc.",listed,False
+boe,BOE,listed,False
+beijing-immunochina-medical-science-technology-co-ltd,"Beijing Immunochina Medical Science & Technology Co., Ltd.",unknown,False
+wuzhong,Wuzhong,subsidiary,False
+vivace-therapeutics-inc,"Vivace Therapeutics, Inc",unknown,False
+nanomab-technology-uk-limited,NanoMab Technology (UK) Limited,unknown,False
+stcube-inc,"STCube, Inc.",unknown,False
+triana-biomedicines-inc,"TRIANA Biomedicines, Inc.",unknown,False
+pharmamar,PharmaMar,listed,False
+linnaeus-therapeutics-inc,"Linnaeus Therapeutics, Inc.",unknown,False
+tamir-biotechnology-inc,"Tamir Biotechnology, Inc.",unknown,False
+vm-oncology-llc,"VM Oncology, LLC",unknown,False
+innolake-biopharm,Innolake Biopharm,unknown,False
+advenchen-laboratories-nanjing-ltd,Advenchen Laboratories Nanjing Ltd.,unknown,False
+monte-rosa,Monte Rosa,listed,False
+amoytop,Amoytop,listed,False
+celldex,Celldex,listed,False
+daiichi-pharmaceutical,Daiichi Pharmaceutical,subsidiary,False
+wuhan-yzy-biopharma-co-ltd,"Wuhan YZY Biopharma Co., Ltd.",unknown,False
+ubivac,UbiVac,unknown,False
+ivy-life-sciences-co-ltd,"Ivy Life Sciences, Co., Ltd",unknown,False
+ella-therapeutics-ltd,Ella Therapeutics Ltd,unknown,False
+ileukon-therapeutics-inc,"iLeukon Therapeutics, Inc.",unknown,False
+shanghai-miracogen-inc,Shanghai Miracogen Inc.,unknown,False
+neonc-technologies-holdings-inc,"NEONC TECHNOLOGIES HOLDINGS, INC.",listed,False
+medolution-ltd,Medolution Ltd.,unknown,False
+humanetics-corporation,Humanetics Corporation,unknown,False
+sutro,Sutro,listed,False
+shenzhen-ionova-life-sciences-co-ltd,"Shenzhen Ionova Life Sciences Co., Ltd.",unknown,False
+pharmatech,Pharmatech,unknown,False
+genta-incorporated,Genta Incorporated,unknown,False
+ocellaris-pharma-inc,"Ocellaris Pharma, Inc.",unknown,False
+telix,Telix,subsidiary,False
+immunogenesis,ImmunoGenesis,unknown,False
+frontier-medicines-corporation,Frontier Medicines Corporation,unknown,False
+siemens-healthineers,Siemens Healthineers,subsidiary,True
+zhejiang-teruisi-pharmaceutical-inc,Zhejiang Teruisi Pharmaceutical Inc.,unknown,False
+valiseek-limited,ValiSeek Limited,unknown,False
+famewave-ltd,Famewave Ltd.,unknown,False
+avistone-pharmaceutical-ningbo-co-ltd,"Avistone Pharmaceutical（Ningbo）Co., LTD.",unknown,False
+hc-biopharma-inc,HC Biopharma Inc.,unknown,False
+tyligand-pharmaceuticals-suzhou-limited,Tyligand Pharmaceuticals (Suzhou) Limited,unknown,False
+apollomics,Apollomics,listed,False
+prestige-biopharma,Prestige Biopharma,listed,False
+shenzhen-sibiono-genetech-co-ltd,"Shenzhen SiBiono GeneTech Co.,Ltd",unknown,False
+bolt-biotherapeutics-inc,"Bolt Biotherapeutics, Inc.",listed,False
+tasca-therapeutics,Tasca Therapeutics,unknown,False
+shanghai-jeyou-pharmaceutical-co-ltd,"Shanghai Jeyou Pharmaceutical Co., Ltd.",unknown,False
+sierra-oncology,Sierra Oncology,acquired,False
+arrys-therapeutics,Arrys Therapeutics,unknown,False
+rapt,RAPT,acquired,False
+eddingpharm-zhuhai-co-ltd,"Eddingpharm (Zhuhai) Co., Ltd.",unknown,False
+arog-pharmaceuticals-inc,"Arog Pharmaceuticals, Inc.",unknown,False
+ascendis,Ascendis,subsidiary,False
+pdc-line-pharma-sas,PDC*line Pharma SAS,unknown,False
+vaccinex-inc,"VACCINEX, INC.",listed,False
+beijing-dongfang-biotech-co-ltd,"Beijing Dongfang Biotech Co., Ltd.",unknown,False
+prelude,Prelude,listed,False
+precision-biotech-taiwan-corp,Precision Biotech Taiwan Corp.,unknown,False
+bionumerik-pharmaceuticals-inc,"BioNumerik Pharmaceuticals, Inc.",unknown,False
+intima-bioscience-inc,"Intima Bioscience, Inc.",unknown,False
+onconano-medicine-inc,"OncoNano Medicine, Inc.",unknown,False
+alpha-biopharma-jiangsu-co-ltd,"Alpha Biopharma (Jiangsu) Co., Ltd.",unknown,False
+teclison-ltd,Teclison Ltd.,unknown,False
+formation-biologics,Formation Biologics,unknown,False
+xilio-development-inc,"Xilio Development, Inc.",unknown,False
+medicallogic,MedicalLogic,unknown,False
+ensem-therapeutics,Ensem Therapeutics,unknown,False
+synthekine,Synthekine,unknown,False
+threshold-pharmaceuticals,Threshold Pharmaceuticals,unknown,False
+vaxon-biotech,Vaxon Biotech,unknown,False
+michael-har-noy,Michael Har-Noy,unknown,False
+lg-chem,LG Chem,listed,True
+eqrx,EQRx,acquired,False
+elpiscience-biopharma-ltd,"Elpiscience Biopharma, Ltd.",unknown,False
+nykode,Nykode,listed,False
+salubris,Salubris,subsidiary,False
+doma-biopharmaceutical-suzhou-co-ltd,"Doma Biopharmaceutical（Suzhou）Co., Ltd.",unknown,False
+shionogi,Shionogi,listed,True
+cullinan,Cullinan,listed,False
+aprea-therapeutics-inc,"Aprea Therapeutics, Inc.",listed,False
+ribon-therapeutics-inc,"Ribon Therapeutics, Inc.",unknown,False
+sandoz,Sandoz,listed,True
+aegera-therapeutics,Aegera Therapeutics,unknown,False
+brightpath-biotherapeutics,BrightPath Biotherapeutics,unknown,False
+4d-pharma-plc,4D pharma plc,unknown,False
+theradex,Theradex,unknown,False
+day-one,Day One,delisted,False
+black-diamond,Black Diamond,listed,False
+beijing-mabworks-biotech-co-ltd,"Beijing Mabworks Biotech Co., Ltd.",unknown,False
+genocea-biosciences-inc,"Genocea Biosciences, Inc.",unknown,False
+simcha-il-18-inc,"Simcha IL-18, Inc.",unknown,False
+ammax-bio-inc,"AmMax Bio, Inc.",unknown,False
+precision-biologics-inc,"Precision Biologics, Inc",unknown,False
+sotio-biotech-ag,SOTIO Biotech AG,unknown,False
+shenzhen-celconta-life-science-co-ltd,"Shenzhen Celconta Life Science Co., Ltd.",unknown,False
+array,Array,acquired,False
+taizhou-hanzhong-biomedical-co-ltd,Taizhou Hanzhong biomedical co. LTD,unknown,False
+kartos-therapeutics-inc,"Kartos Therapeutics, Inc.",unknown,False
+xemed-llc,Xemed LLC,unknown,False
+medicine-invention-design-inc,"Medicine Invention Design, Inc",unknown,False
+oshadi-drug-administration,Oshadi Drug Administration,unknown,False
+careseng-biotech-co-ltd,"Careseng Biotech Co., Ltd.",unknown,False
+lyzz-alpha-holding-ltd,LYZZ Alpha Holding Ltd,unknown,False
+obsidian-therapeutics-inc,"Obsidian Therapeutics, Inc.",listed,False
+indupro-inc,"InduPro, Inc.",unknown,False
+rubius-therapeutics,Rubius Therapeutics,unknown,False
+aulos-bioscience-inc,"Aulos Bioscience, Inc.",unknown,False
+convalife-shanghai-co-ltd,"Convalife (Shanghai) Co., Ltd.",unknown,False
+angiodynamics,AngioDynamics,listed,False
+shanghai-best-link-bioscience-llc,"Shanghai Best-Link Bioscience, LLC",unknown,False
+pts-international-inc,PTS International Inc.,unknown,False
+nimbus-saturn-inc,"Nimbus Saturn, Inc.",unknown,False
+yantai-lnc-biotechnology-singapore-pte-ltd,Yantai LNC Biotechnology Singapore PTE. LTD.,unknown,False
+agc-biologics-s-p-a,AGC Biologics S.p.A.,unknown,False
+accent-therapeutics,Accent Therapeutics,unknown,False
+golden-biotechnology-corporation,Golden Biotechnology Corporation,unknown,False
+windmil-therapeutics,WindMIL Therapeutics,unknown,False
+symphony-evolution-inc,"Symphony Evolution, Inc.",unknown,False
+imaginab-inc,"ImaginAb, Inc.",unknown,False
+nob-hill-therapeutics-inc,"Nob Hill Therapeutics, Inc.",unknown,False
+eucure-beijing-biopharma-co-ltd,"Eucure (Beijing) Biopharma Co., Ltd",unknown,False
+kymab-limited,Kymab Limited,unknown,False
+mersana,Mersana,acquired,False
+cybrexa-therapeutics,Cybrexa Therapeutics,unknown,False
+curevac,CureVac,acquired,False
+nanology-llc-doing-business-as-intryx-therapeutics-llc,"NanOlogy, LLC (doing business as Intryx Therapeutics, LLC)",unknown,False
+orion,Orion,listed,False
+xyone-therapeutics-inc,"XYone Therapeutics, Inc",unknown,False
+nuvalent,Nuvalent,acquired,False
+american-regent-inc,"American Regent, Inc.",unknown,False
+iteos,iTeos,listed,False
+canbas-co-ltd,CanBas Co. Ltd.,unknown,False
+insys-therapeutics-inc,INSYS Therapeutics Inc,unknown,False
+qu-biologics-inc,Qu Biologics Inc.,unknown,False
+portage-biotech,Portage Biotech,unknown,False
+voronoi-inc,"Voronoi, Inc",unknown,False
+sunho-china-biopharmaceutical-co-ltd,"SUNHO（China）BioPharmaceutical CO., Ltd.",unknown,False
+cellcentric-ltd,CellCentric Ltd.,unknown,False
+fujifilm,Fujifilm,subsidiary,False
+strand-therapeutics-inc,Strand Therapeutics Inc.,unknown,False
+ability-pharmaceuticals-sl,Ability Pharmaceuticals SL,unknown,False
+phytohealth,PhytoHealth,listed,False
+lantern-pharma-inc,Lantern Pharma Inc.,listed,False
+xencor,Xencor,listed,False
+gan-lee,Gan & Lee,subsidiary,False
+immunotec-inc,Immunotec Inc.,unknown,False
+partner-therapeutics-inc,"Partner Therapeutics, Inc.",unknown,False
+hanlim,Hanlim,private,False
+signalchem-lifesciences-corporation,SignalChem Lifesciences Corporation,unknown,False
+onchilles-pharma-inc,Onchilles Pharma Inc,unknown,False
+epimmune,Epimmune,unknown,False
+jemincare,Jemincare,unknown,False
+kahr-medical,Kahr Medical,unknown,False
+stella-pharma-corporation,Stella Pharma Corporation,unknown,False
+exscientia,Exscientia,acquired,False
+uman-pharma,Uman Pharma,unknown,False
+7-hills-pharma-llc,"7 Hills Pharma, LLC",unknown,False
+geron,Geron,listed,False
+shanghai-gebaide-biotechnology-co-ltd,"Shanghai Gebaide Biotechnology Co., Ltd.",unknown,False
+anbogen-therapeutics-inc,"Anbogen Therapeutics, Inc.",unknown,False
+sbpharmaceutical-ind-co-ltd,"SBPharmaceutical IND, Co., LTD",unknown,False
+indaptus-therapeutics-inc,"Indaptus Therapeutics, Inc.",listed,False
+mateon-therapeutics,Mateon Therapeutics,unknown,False
+j-ints-bio,J Ints Bio,unknown,False
+bioinvent,BioInvent,listed,False
+optimum-therapeutics-llc,"Optimum Therapeutics, LLC",unknown,False
+cell-genesys,Cell Genesys,unknown,False
+alethia-biotherapeutics,Alethia Biotherapeutics,unknown,False
+us-oncology-research,US Oncology Research,unknown,False
+iox-therapeutics,iOx Therapeutics,unknown,False
+inxmed-shanghai-co-ltd,"InxMed (Shanghai) Co., Ltd.",unknown,False
+numab-therapeutics-ag,Numab Therapeutics AG,unknown,False
+crystalgenomics,CrystalGenomics,listed,False
+evopoint-biosciences-inc,Evopoint Biosciences Inc.,unknown,False
+kanglaite-usa,KangLaiTe USA,unknown,False
+merus,Merus,acquired,False
+full-life-technologies-uk-limited,Full-Life Technologies UK Limited,unknown,False
+ascenta-therapeutics,Ascenta Therapeutics,unknown,False
+palleon-pharmaceuticals-inc,"Palleon Pharmaceuticals, Inc.",unknown,False
+tragara-pharmaceuticals-inc,"Tragara Pharmaceuticals, Inc.",unknown,False
+vm-discovery-inc,"VM Discovery, Inc.",unknown,False
+hope-cancer-institute-inc,"Hope Cancer Institute, Inc.",unknown,False
+apexigen-america-inc,"Apexigen America, Inc.",unknown,False
+rgene-corporation,Rgene Corporation,unknown,False
+recombio-sl,Recombio SL,unknown,False
+guangzhou-gloria-biosciences-co-ltd,"Guangzhou Gloria Biosciences Co., Ltd.",unknown,False
+pinnacle-biologics-inc,Pinnacle Biologics Inc.,unknown,False
+jiangsu-healthy-life-innovation-medical-technology-co-ltd,"Jiangsu Healthy Life Innovation Medical Technology Co., Ltd",unknown,False
+acerta,Acerta,subsidiary,False
+merrimack-pharmaceuticals,Merrimack Pharmaceuticals,unknown,False
+immunophotonics-inc,"Immunophotonics, Inc.",unknown,False
+aeterna-zentaris,AEterna Zentaris,unknown,False
+bioven-sdn-bhd,Bioven Sdn. Bhd.,unknown,False
+gradalis-inc,"Gradalis, Inc.",unknown,False
+tanabe-pharma-america-inc,"Tanabe Pharma America, Inc.",unknown,False
+shandong-new-time-pharmaceutical-co-ltd,"Shandong New Time Pharmaceutical Co., LTD",unknown,False
+helix-biopharma-corporation,Helix BioPharma Corporation,unknown,False
+oncozyme-pharma-inc,Oncozyme Pharma Inc.,unknown,False
+insightec,InSightec,unknown,False
+affini-t-therapeutics-inc,"Affini-T Therapeutics, Inc.",unknown,False
+formycon,Formycon,listed,False
+beijing-tide-pharmaceutical-co-ltd,"Beijing Tide Pharmaceutical Co., Ltd",unknown,False
+elevation-oncology,Elevation Oncology,listed,False
+dracen-pharmaceuticals-inc,"Dracen Pharmaceuticals, Inc.",unknown,False
+shanghai-institute-of-biological-products,Shanghai Institute Of Biological Products,unknown,False
+therakos-llc,Therakos LLC,unknown,False
+cytosinlab-therapeutics-co-ltd,"CytosinLab Therapeutics Co., Ltd.",unknown,False
+mabwell,Mabwell,listed,False
+velosbio,VelosBio,subsidiary,False
+medicenna-therapeutics-corp,Medicenna Therapeutics Corp.,listed,False
+mbrace-therapeutics,MBrace Therapeutics,unknown,False
+centus-biotherapeutics-limited,Centus Biotherapeutics Limited,unknown,False
+angiochem-inc,Angiochem Inc,unknown,False
+forward-pharmaceuticals-co-ltd,"Forward Pharmaceuticals Co., Ltd.",unknown,False
+faeth-therapeutics-inc,"Faeth Therapeutics, Inc.",listed,False
+globeimmune,GlobeImmune,unknown,False
+acrotech-biopharma-inc,Acrotech Biopharma Inc.,unknown,False
+checkpoint,Checkpoint,acquired,False
+advenchen-pharmaceuticals-llc,"Advenchen Pharmaceuticals, LLC.",unknown,False
+aminex-therapeutics-inc,"Aminex Therapeutics, Inc.",unknown,False
+akamis-bio,Akamis Bio,unknown,False
+cadila-pharmaceuticals,Cadila Pharmaceuticals,private,False
+nereus-pharmaceuticals-inc,"Nereus Pharmaceuticals, Inc.",unknown,False
+biodlink-biopharm-co-ltd,"BioDlink Biopharm Co., Ltd.",unknown,False
+immunesensor-therapeutics-inc,ImmuneSensor Therapeutics Inc.,unknown,False
+luye,Luye,listed,False
+cytrx,CytRx,unknown,False
+sk-chemicals,SK Chemicals,listed,False
+txinno-bioscience-inc,Txinno Bioscience Inc.,unknown,False
+pmv-pharmaceuticals-inc,"PMV Pharmaceuticals, Inc.",listed,False
+i-mab,I-Mab,subsidiary,False
+samyang-biopharmaceuticals-corporation,Samyang Biopharmaceuticals Corporation,unknown,False
+avax-technologies,AVAX Technologies,unknown,False
+nkmax-co-ltd,"NKMAX Co., Ltd.",unknown,False
+ilex-oncology-services-incorporated,"ILEX Oncology Services, Incorporated",unknown,False
+ultimovacs,Ultimovacs,listed,False
+immunitas-therapeutics,Immunitas Therapeutics,unknown,False
+rapa-therapeutics-llc,Rapa Therapeutics LLC,unknown,False
+tc-biopharm,TC Biopharm,unknown,False
+lepu-biopharma,Lepu Biopharma,listed,False
+cipla,Cipla,subsidiary,True
+galera-therapeutics-inc,"Galera Therapeutics, Inc.",unknown,False
+immunovaccine-technologies-inc-imv-inc,"ImmunoVaccine Technologies, Inc. (IMV Inc.)",unknown,False
+effector-therapeutics,Effector Therapeutics,unknown,False
+sunesis-pharmaceuticals,Sunesis Pharmaceuticals,unknown,False
+oncomed-pharmaceuticals-inc,"OncoMed Pharmaceuticals, Inc.",unknown,False
+frame-pharmaceuticals-b-v,Frame Pharmaceuticals B.V.,unknown,False
+multivir-inc,"MultiVir, Inc.",unknown,False
+everimmune,EverImmune,unknown,False
+suzhou-bluehorse-therapeutics-co-ltd,"Suzhou BlueHorse Therapeutics Co., Ltd.",unknown,False
+eutilex,Eutilex,listed,False
+csl,CSL,subsidiary,True
+inhibrx-biosciences-inc,"Inhibrx Biosciences, Inc.",listed,False
+andarix-pharmaceuticals,Andarix Pharmaceuticals,unknown,False
+zhuguangying,ZhuGuangYing,unknown,False
+academic-thoracic-oncology-medical-investigators-consortium,Academic Thoracic Oncology Medical Investigators Consortium,unknown,False
+anaborex,Anaborex,unknown,False
+zivena,Zivena,unknown,False
+xynomic-pharmaceuticals-inc,"Xynomic Pharmaceuticals, Inc.",unknown,False
+inhatarget-therapeutics,Inhatarget Therapeutics,unknown,False
+amplimed-corporation,AmpliMed Corporation,unknown,False
+immunicom-inc,Immunicom Inc,unknown,False
+allergan,Allergan,acquired,False
+second-life-therapeutics,Second Life Therapeutics,unknown,False
+sobi,Sobi,listed,True
+ap-biosciences-inc,AP Biosciences Inc.,unknown,False
+sichuan-biokin,Sichuan Biokin,listed,False
+cspc-pharmaceutical,CSPC Pharmaceutical,listed,True
+assertio,Assertio,listed,False
+alphamab-oncology,Alphamab Oncology,listed,False
+otsuka-holdings,Otsuka Holdings,listed,True
+changchun-high-tech,Changchun High-Tech,listed,False
+samsung-biologics,Samsung Biologics,listed,False
+adaptimmune,Adaptimmune,listed,False
+opko-health,OPKO Health,listed,False
+viatris,Viatris,listed,True
+jiangsu-wuzhong,Jiangsu Wuzhong,listed,False
+ascendis-pharma,Ascendis Pharma,listed,False
+fujifilm-holdings,Fujifilm Holdings,listed,True
+recursion,Recursion,listed,False
+sun-pharma,Sun Pharma,listed,True
